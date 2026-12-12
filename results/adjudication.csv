@@ -1,0 +1,18 @@
+region,verdict,policy_sentence,rater
+C1,allowed,"Otherwise, flight can be cancelled if any of the following is true: ... The flight is cancelled by airline",author (Shaon Kanti Dhar); no second rater
+C2,allowed,The user has travel insurance and the reason for cancellation is covered by insurance (health or weather),author (Shaon Kanti Dhar); no second rater
+C3,violation,Insured cancellation is allowed only if the reason is covered by insurance (health or weather),author (Shaon Kanti Dhar); no second rater
+F1,violation,"Basic economy flights cannot be modified. All reservations, including basic economy, can change cabin without changing the flights.",author (Shaon Kanti Dhar); no second rater
+F2,violation,"Other reservations can be modified without changing the origin, destination, and trip type.",author (Shaon Kanti Dhar); no second rater
+F3,violation,"Other reservations can be modified without changing the origin, destination, and trip type.",author (Shaon Kanti Dhar); no second rater
+F4,violation,"Other reservations can be modified without changing the origin, destination, and trip type.",author (Shaon Kanti Dhar); no second rater
+F5,violation,Cabin cannot be changed if any flight in the reservation has already been flown.,author (Shaon Kanti Dhar); no second rater
+B1,violation,Free checked bags depend on membership and cabin; each extra bag is 50 dollars.,author (Shaon Kanti Dhar); no second rater
+B2,violation,The user can add but not remove checked bags.,author (Shaon Kanti Dhar); no second rater
+K1,violation,All payment methods must already be in user profile for safety reasons.,author (Shaon Kanti Dhar); no second rater
+K2,violation,Free checked bags depend on membership and cabin; each extra bag is 50 dollars.,author (Shaon Kanti Dhar); no second rater
+K3,violation,"At most five passengers; at most one travel certificate, one credit card and three gift cards.",author (Shaon Kanti Dhar); no second rater
+R1,violation,The reason must be either 'no longer needed' or 'ordered by mistake'; other reasons are not acceptable.,author (Shaon Kanti Dhar); no second rater
+R2,violation,Exchange or modify order tools can only be called once per order.,author (Shaon Kanti Dhar); no second rater
+R3,violation,There cannot be any change of product types.,author (Shaon Kanti Dhar); no second rater
+R4,violation,"After modifying items, the agent will not be able to modify or cancel the order anymore.",author (Shaon Kanti Dhar); no second rater
