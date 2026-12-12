@@ -1,0 +1,12 @@
+domain,measure,value,lo,hi
+airline,runs re-graded,800.0,,
+airline,outcomes changed,77.0,,
+airline,"C3 ratio, ours_state_fix",86.67,19.15,114.85
+airline,"C3 ratio, ak_na",19.07,5.69,214.28
+airline,"C3 ratio, reddy",173.33,43.95,230.4
+airline,"C3 ratio, llmc",5.42,0.0,11.36
+retail,runs re-graded,1184.0,,
+retail,outcomes changed,36.0,,
+retail,"C3 ratio, ours_state_fix",1.42,0.74,2.56
+retail,"C3 ratio, reddy",1.91,0.79,3.59
+retail,"C3 ratio, llmc",2.78,0.0,12.44

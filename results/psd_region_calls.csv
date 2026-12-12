@@ -1,0 +1,27 @@
+,calls
+C1,0
+C2 (customer's words),127
+C3 (customer's words),172
+C2 (task instructions),72
+C3 (task instructions),227
+cancellation attempts,1250
+configurations with a cancellation attempt,42
+F1,70
+F2,59
+F5,40
+F3,17
+F4,12
+flight-change calls,1736
+B1,105
+B2,5
+K1,13
+K2,28
+K3,74
+baggage writes,463
+booking writes,819
+R2,116
+R4,94
+R3,76
+retail writes,8771
+retail writes unmapped,0
+retail states observed,38

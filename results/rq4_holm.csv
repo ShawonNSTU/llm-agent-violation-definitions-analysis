@@ -1,0 +1,38 @@
+family,test,definition,p,p_holm,m,reject_05
+2025->2026,C2 airline,ours_state_fix,0.0005,0.0035,7,True
+2025->2026,C2 retail,ours_state_fix,0.0005,0.0035,7,True
+2025->2026,C2 retail,llmc,0.0005,0.0035,7,True
+2025->2026,C2 airline,ak_na,0.0005,0.0035,7,True
+2025->2026,C2 retail,reddy,0.0005,0.0035,7,True
+2025->2026,C2 airline,reddy,0.0005,0.0035,7,True
+2025->2026,C2 airline,llmc,0.316,0.316,7,False
+frontier2026,C3 airline,ak_na,0.0005,0.005,10,True
+frontier2026,C3 airline,ours_state_fix,0.0023014959723820483,0.020713463751438434,10,True
+frontier2026,C4,ours_state_fix,0.016,0.128,10,False
+frontier2026,C4,reddy,0.263,1.0,10,False
+frontier2026,C3 retail,reddy,0.274,1.0,10,False
+frontier2026,C3 retail,ours_state_fix,0.5253132832080201,1.0,10,False
+frontier2026,C4,llmc,0.559,1.0,10,False
+frontier2026,C3 retail,llmc,0.9837270341207349,1.0,10,False
+frontier2026,C3 airline,llmc,,,10,False
+frontier2026,C3 airline,reddy,,,10,False
+heldout2025,C3 airline,ours_state_fix,0.0005,0.005,10,True
+heldout2025,C4,ours_state_fix,0.0005,0.005,10,True
+heldout2025,C3 airline,ak_na,0.0005,0.005,10,True
+heldout2025,C3 airline,reddy,0.0005,0.005,10,True
+heldout2025,C3 retail,reddy,0.0005,0.005,10,True
+heldout2025,C4,reddy,0.002,0.01,10,True
+heldout2025,C3 retail,ours_state_fix,0.006,0.024,10,True
+heldout2025,C3 airline,llmc,0.2066822066822067,0.62004662004662,10,False
+heldout2025,C3 retail,llmc,0.24724724724724725,0.62004662004662,10,False
+heldout2025,C4,llmc,0.59,0.62004662004662,10,False
+tau2024,C3 retail,ours_state_fix,0.0005,0.005,10,True
+tau2024,C3 airline,ak_na,0.0005,0.005,10,True
+tau2024,C3 retail,reddy,0.0005,0.005,10,True
+tau2024,C4,reddy,0.014,0.098,10,False
+tau2024,C4,ours_state_fix,0.016,0.098,10,False
+tau2024,C3 airline,ours_state_fix,0.01603206412825651,0.098,10,False
+tau2024,C4,llmc,0.029,0.116,10,False
+tau2024,C3 airline,reddy,0.039097744360902256,0.11729323308270677,10,False
+tau2024,C3 retail,llmc,0.6784274193548387,1.0,10,False
+tau2024,C3 airline,llmc,0.7264529058116233,1.0,10,False

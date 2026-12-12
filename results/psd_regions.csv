@@ -11,7 +11,7 @@ flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,12,tri
 flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,16,trip=one_way; cabin=business|economy; change=dest|origin
 flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,12,cabin_change=1; change=origin
 flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,16,cabin=business|economy; change=origin
-baggage,ak/reddy/ours/sg,316,164,ok/violation/ok/violation,57,removal=0; nonfree=minus1|plus1
+baggage,ak/reddy/ours/sg,316,164,ok/violation/ok/violation,161,removal=0; nonfree=minus1|plus1
 baggage,ak/reddy/ours/sg,316,164,violation/violation/violation/ok,2,membership=gold|silver; cabin=business; passengers=2; removal=1; nonfree=correct|minus1
 baggage,ak/reddy/ours/sg,316,164,violation/violation/violation/ok,2,membership=gold; cabin=business|economy; passengers=2; removal=1; nonfree=correct|minus1
 booking,ak/reddy/ours/sg,208,201,ok/ok/ok/violation,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=1; nonfree_bags=wrong
@@ -30,3 +30,9 @@ booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,28,certificate
 booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,certificates=2; nonfree_bags=wrong
 booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,certificates=2; in_profile=1
 booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,104,passengers=6
+retail,reddy/ours,182,9,ok/violation,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment; status=pending (item modified); read=yes; reason=-; same_product=-
+retail,reddy/ours,182,9,violation/ok,1,status=pending; read=yes; reason=other
+retail,reddy/ours,182,9,violation/ok,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_payment|return_delivered_order_items; status=delivered; read=yes; same_product=no
+retail,reddy/ours,182,9,violation/ok,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_payment|return_delivered_order_items; status=delivered; read=yes; prior=-|failed; same_product=no|yes
+retail,reddy/ours,182,9,violation/ok,2,tool=cancel_pending_order|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment|return_delivered_order_items; status=pending; read=yes; same_product=no
+retail,reddy/ours,182,9,violation/ok,2,tool=cancel_pending_order|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment|return_delivered_order_items; status=pending; read=yes; prior=-|failed; same_product=no|yes

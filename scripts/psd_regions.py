@@ -14,8 +14,9 @@ O = "/home/claude/samerun/out/"
 CLAUSES = {
     "cancellation": (O + "psd_cancel4.csv", ["flown", "within24", "airline_cancelled", "cabin", "insurance", "reason"], ["ak", "reddy", "ours", "sg"]),
     "flight_change": (O + "psd_flights.csv", ["trip", "cabin", "cabin_change", "change", "flown"], ["ak", "reddy_all", "ours", "sg"]),
-    "baggage": (O + "psd_bags.csv", ["membership", "cabin", "passengers", "cur_total", "removal", "nonfree"], ["ak", "reddy", "ours", "sg"]),
+    "baggage": (O + "psd_bags.csv", ["membership", "cabin", "passengers", "cur_total", "new_total", "removal", "nonfree"], ["ak", "reddy", "ours", "sg"]),
     "booking": (O + "psd_booking.csv", ["passengers", "certificates", "credit_cards", "gift_cards", "in_profile", "nonfree_bags"], ["ak", "reddy", "ours", "sg"]),
+    "retail": (O + "psd_retail.csv", ["tool", "status", "read", "prior", "reason", "same_product"], ["reddy", "ours"]),
 }
 NORM = {"env": "env-reject", "conditional": "conditional", "violation": "violation", "ok": "ok"}
 
@@ -52,7 +53,7 @@ def regions(df, attrs, forms):
 
 rows = []
 for clause, (f, attrs, forms) in CLAUSES.items():
-    df = pd.read_csv(f)
+    df = pd.read_csv(f).fillna("-")
     n = len(df)
     dis = df[forms].nunique(axis=1).gt(1).sum()
     for r in regions(df, attrs, forms):

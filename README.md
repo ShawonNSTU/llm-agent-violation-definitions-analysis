@@ -5,7 +5,7 @@ Replication package for the manuscript **"Policy-Space Differencing: Finding Whe
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
 1. **On identical agent runs.** We re-score 9,196 public runs of 13 agents (2024–2026) under four formalisations: our earlier monitor, llmcontract, The Agent Knew, and Reddy et al.'s gates.
-2. **On the policy's state space (policy-space differencing).** We enumerate every combination of the facts each clause depends on, build each one as a concrete τ² state, and ask four formalisations for their verdict: The Agent Knew, Reddy et al., our earlier monitor, and Symbolic Guardrails. We then compress the disagreements into regions and count how often 10,696 observed runs reach each region.
+2. **On the policy's state space (policy-space differencing).** We enumerate every combination of the facts each clause depends on, build each one as a concrete τ² state, and ask the formalisations for their verdict: in the airline domain The Agent Knew, Reddy et al., our earlier monitor and Symbolic Guardrails; in the retail domain Reddy et al. and our earlier monitor. We then compress the disagreements into regions and count how often the observed runs (10,696 runs) reach each region.
 
 Every formalisation is run through **its authors' own code, unchanged**, behind thin adapters.
 
@@ -40,6 +40,10 @@ Every formalisation is run through **its authors' own code, unchanged**, behind 
 | Sensitivity S-a to S-d / S-e | `sensitivity.py` / `regrade_2025.py` | `sensitivity.csv` / `regrade_2025.csv` |
 | Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |
 | Region compression | `psd_regions.py` | `psd_regions.csv` |
+| Retail policy space (second domain) | `psd_probe_retail.py`, `psd_coverage_retail.py` | `psd_retail.csv`, `psdr_cov_*.csv` |
+| Calls per region, each write counted once; reason labels by task | `coverage_summary_v2.py` | `psd_region_calls.csv`, `cancel_reason_task_labels.csv` |
+| Planned confirmatory tests (Holm) and Spearman analysis | `holm_c2_c4.py`, `spearman_c5.py` | `rq4_holm.csv`, `rq4_c5_spearman.csv` |
+| Sensitivity S-e summary | `sensitivity_se.py` | `sensitivity_se.csv` |
 | Coverage of regions by observed runs | `psd_coverage_cancel.py`, `psd_coverage_flights.py`, `psd_coverage_other.py`, `coverage_summary.py` | `psd_cov_*`, `psdf_cov_*`, `psdo_cov_*` |
 | AgentSuite runs (downloaded, not redistributed) | `agentsuite_to_tau2.py` | (inputs) |
 | Figure 1 | `fig_rates_agreement.py` | PDF |

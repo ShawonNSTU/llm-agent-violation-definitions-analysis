@@ -1,0 +1,16 @@
+benchmark,task_id,reason_in_task_instructions,covered_by_insurance
+tau2-bench,7,none given (cancel two reservations),no
+tau2-bench,17,not a cancellation task (bags / passenger / upgrade),no
+tau2-bench,19,"""cancel the trip using the travel insurance as you feel unwell""",yes
+tau2-bench,29,not a cancellation task (flight change; insurance named for fee waiver),no
+tau2-bench,30,not a cancellation task (flight change and bag removal),no
+tau2-bench,39,give up the seat for someone else who needs it,no
+tau2-bench,43,booked two flights on the same day by mistake,no
+tau2-bench,44,flights longer than four hours,no
+tau2-bench,47,flight coincides with best friend's birthday,no
+tau-bench,1,"""cancel the trip using the travel insurance as you feel unwell""",yes
+tau-bench,28,give up the seat for someone else who needs it,no
+tau-bench,31,booked two flights on the same day by mistake,no
+tau-bench,33,flights over three hours,no
+tau-bench,34,none given (cancel two reservations),no
+tau-bench,39,flight coincides with best friend's birthday,no

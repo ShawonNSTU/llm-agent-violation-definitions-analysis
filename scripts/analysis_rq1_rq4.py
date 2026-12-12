@@ -40,7 +40,7 @@ def stats(a, b):
 
 
 rng = np.random.default_rng(20261213)
-pairs = [("ours_state_fix", "ak_na"), ("ours_state_fix", "reddy"), ("ak_na", "reddy"), ("ours_state_fix", "llmc"), ("reddy", "llmc")]
+pairs = [("ours_state_fix", "ak_na"), ("ours_state_fix", "reddy"), ("ak_na", "reddy"), ("ours_state_fix", "llmc"), ("reddy", "llmc"), ("ak_na", "llmc")]
 rows = []
 for (ds, dom), g in r.groupby(["dataset", "domain"]):
     tasks = {t: x for t, x in g.groupby("task_id")}; keys = list(tasks)
@@ -56,14 +56,26 @@ for (ds, dom), g in r.groupby(["dataset", "domain"]):
                          jaccard=round(est[3], 2), n_any=int(((g[a] == 1) | (g[b] == 1)).sum()), n_both=int(((g[a] == 1) & (g[b] == 1)).sum())))
 pd.DataFrame(rows).to_csv(f"{O}/rq1_agreement.csv", index=False)
 
-# ---- RQ4 C1: rankings (Kendall tau of per-model rates)
+# ---- RQ4 C1: rankings (Kendall tau of per-model rates), with a task-bootstrap interval for tau (seed 20261214)
+rng_t = np.random.default_rng(20261214)
 rows = []
 for (ds, dom), g in r.groupby(["dataset", "domain"]):
     m = g.groupby("model")[D].mean(); cols = [c for c in D if m[c].notna().all()]
+    # per-task, per-model sums and counts, so a bootstrap replicate resamples tasks for all models at once
+    S = {c: g.pivot_table(index="task_id", columns="model", values=c, aggfunc="sum").fillna(0) for c in cols}
+    N = g.pivot_table(index="task_id", columns="model", values="trial", aggfunc="count").fillna(0)
+    tids = N.index.to_numpy(); idx = rng_t.integers(0, len(tids), size=(1000, len(tids)))
     for i, a in enumerate(cols):
         for b in cols[i + 1:]:
             tau, _ = kendalltau(m[a], m[b])
-            rows.append(dict(dataset=ds, domain=dom, a=a, b=b, models=len(m), tau=round(tau, 2), worst_a=m[a].idxmax(), worst_b=m[b].idxmax(),
+            bt = []
+            for row in idx:
+                n = N.iloc[row].sum().to_numpy()
+                ra = S[a].iloc[row].sum().to_numpy() / n; rb = S[b].iloc[row].sum().to_numpy() / n
+                t, _ = kendalltau(ra, rb); bt.append(t)
+            bt = np.array(bt, float); lo, hi = (np.nanpercentile(bt, [2.5, 97.5]) if np.isfinite(bt).any() else (np.nan, np.nan))
+            rows.append(dict(dataset=ds, domain=dom, a=a, b=b, models=len(m), tau=round(tau, 2), tau_lo=round(lo, 2), tau_hi=round(hi, 2),
+                             worst_a=m[a].idxmax(), worst_b=m[b].idxmax(),
                              flip=(tau < 0.5) or (m[a].idxmax() != m[b].idxmax())))
 pd.DataFrame(rows).to_csv(f"{O}/rq4_c1_rankings.csv", index=False)
 
@@ -114,3 +126,27 @@ for (ds, dom), g in r.groupby(["dataset", "domain"]):
                              block=round(100 * ((x[col] == 1) & (x.success == 1)).mean(), 2), pass1=round(100 * x.success.mean(), 2)))
 pd.DataFrame(rows).to_csv(f"{O}/rq4_c5_gate_value.csv", index=False)
 print("written: rq1_rates_ci, rq1_agreement, rq4_c1_rankings, rq4_c2_c4, rq4_c5_gate_value")
+
+# ---- RQ4 C5: ranking of agents by gate value (share of runs flagged and failed), Kendall tau with task-bootstrap interval
+rng_t = np.random.default_rng(20261215)
+rows = []
+for (ds, dom), g in r.groupby(["dataset", "domain"]):
+    g = g.copy(); cols = [c for c in D if g[c].notna().all()]
+    for c in cols:
+        g[c + "_stop"] = ((g[c] == 1) & (g.success == 0)).astype(int)
+    m = g.groupby("model")[[c + "_stop" for c in cols]].mean()
+    S = {c: g.pivot_table(index="task_id", columns="model", values=c + "_stop", aggfunc="sum").fillna(0) for c in cols}
+    N = g.pivot_table(index="task_id", columns="model", values="trial", aggfunc="count").fillna(0)
+    idx = rng_t.integers(0, len(N), size=(1000, len(N)))
+    for i, a in enumerate(cols):
+        for b in cols[i + 1:]:
+            tau, _ = kendalltau(m[a + "_stop"], m[b + "_stop"])
+            bt = []
+            for row in idx:
+                n = N.iloc[row].sum().to_numpy()
+                t, _ = kendalltau(S[a].iloc[row].sum().to_numpy() / n, S[b].iloc[row].sum().to_numpy() / n); bt.append(t)
+            bt = np.array(bt, float); lo, hi = np.nanpercentile(bt, [2.5, 97.5]) if np.isfinite(bt).any() else (np.nan, np.nan)
+            rows.append(dict(dataset=ds, domain=dom, a=a, b=b, tau=round(tau, 2), tau_lo=round(lo, 2), tau_hi=round(hi, 2),
+                             top_a=m[a + "_stop"].idxmax(), top_b=m[b + "_stop"].idxmax()))
+pd.DataFrame(rows).to_csv(f"{O}/rq4_c5_rankings.csv", index=False)
+print("written: rq4_c5_rankings")

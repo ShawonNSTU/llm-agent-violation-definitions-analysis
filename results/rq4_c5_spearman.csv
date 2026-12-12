@@ -1,0 +1,15 @@
+domain,definition,gate_value,rho,lo,hi
+airline,ours_state_fix,stop,-0.79,-0.91,-0.4
+airline,ours_state_fix,block,-0.75,-0.87,-0.03
+airline,llmc,stop,-0.51,-0.8,0.21
+airline,llmc,block,-0.73,-0.8,-0.23
+airline,ak_na,stop,-0.76,-0.92,-0.47
+airline,ak_na,block,-0.88,-0.9,-0.44
+airline,reddy,stop,-0.73,-0.91,-0.47
+airline,reddy,block,-0.77,-0.89,-0.31
+retail,ours_state_fix,stop,-0.82,-0.93,-0.25
+retail,ours_state_fix,block,-0.54,-0.79,0.1
+retail,llmc,stop,-0.32,-0.74,0.32
+retail,llmc,block,-0.28,-0.7,0.38
+retail,reddy,stop,-0.68,-0.91,-0.13
+retail,reddy,block,-0.47,-0.78,0.18

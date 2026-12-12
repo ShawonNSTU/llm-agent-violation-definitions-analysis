@@ -211,3 +211,13 @@ These are computed with the same task bootstrap.
   - **Regions:** `scripts/psd_regions.py` → `out/psd_regions.csv`, a greedy cube cover: 31 cubes in 12 verdict patterns, which form 13 regions when grouped by cause.
   - **Coverage over all runs, including AgentSuite:** `out/psd_cov_*`, `out/psdf_cov_*` and `out/psdo_cov_*`.
   - **Change to RQ2:** the planned Shapley decomposition of the cross-paper spread was dropped. It is replaced by region attribution (RQ2 of the manuscript), because attribution locates causes directly.
+
+- **2026-12-12, revision after an internal review (all changes made after the results above were known):**
+  - **Second domain.** Policy-space differencing applied to the retail order clauses with the two runnable formalisations that judge the order state (Reddy et al.'s retail bundle; our monitor's S4 and S5): `scripts/psd_probe_retail.py` → `out/psd_retail.csv` (182 states, 9 disagreeing); coverage of retail runs `scripts/psd_coverage_retail.py` → `out/psdr_cov_*.csv`. Regions R1–R4.
+  - **Bug fix in `scripts/psd_regions.py`.** The baggage clause omitted the attribute `new_total`, which made the per-cube state counts too small (B1: 57 instead of 161). The cubes and patterns are unchanged after the fix.
+  - **Exclusive counting of observed writes per region:** `scripts/coverage_summary_v2.py` → `out/psd_region_calls.csv`. Flight changes and retail writes are mapped to their exact state; the earlier counts let one write fall in several regions.
+  - **Independent classification of cancellation reasons** by the task instructions (`out/cancel_reason_task_labels.csv`), next to the classification by the customer's words with our monitor's keyword list.
+  - **Planned confirmatory tests executed:** Holm correction for C2–C4 (`scripts/holm_c2_c4.py` → `out/rq4_holm.csv`); planned Spearman analysis for C5 (`scripts/spearman_c5.py` → `out/rq4_c5_spearman.csv`). The earlier draft read intervals without the correction; under it, C4 for 2026 is not significant under any definition.
+  - **Kendall's τ with task-bootstrap intervals** for C1 and C5 (`out/rq4_c1_rankings.csv`, `out/rq4_c5_rankings.csv`); agreement now also computed for the pair The Agent Knew–llmcontract.
+  - **S-e results** written to `out/sensitivity_se.csv` by `scripts/sensitivity_se.py`.
+  - **Correction:** "43 agent configurations" in the earlier draft is 42 (29 of the 30 AgentSuite configurations attempt a cancellation).
