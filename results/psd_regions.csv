@@ -1,0 +1,32 @@
+clause,formalisations,grid_states,disagreeing_states,pattern,states,condition
+cancellation,ak/reddy/ours/sg,192,16,conditional/ok/ok/ok,4,flown=0; within24=0; airline_cancelled=0; cabin=basic_economy|economy; insurance=yes; reason=sick|unwell
+cancellation,ak/reddy/ours/sg,192,16,conditional/ok/violation/violation,4,flown=0; within24=0; airline_cancelled=0; cabin=basic_economy|economy; insurance=yes; reason=none|plans
+cancellation,ak/reddy/ours/sg,192,16,ok/violation/ok/ok,8,flown=0; within24=0; airline_cancelled=1; cabin=basic_economy|economy; insurance=no
+flight_change,ak/reddy_all/ours/sg,96,54,violation/ok/ok/violation,2,cabin=basic_economy; cabin_change=1; change=date; flown=0
+flight_change,ak/reddy_all/ours/sg,96,54,violation/ok/ok/violation,3,trip=round_trip; cabin_change=1; change=dest; flown=0
+flight_change,ak/reddy_all/ours/sg,96,54,violation/ok/ok/violation,4,trip=round_trip; cabin=business|economy; change=dest; flown=0
+flight_change,ak/reddy_all/ours/sg,96,54,violation/ok/ok/violation,4,trip=round_trip; cabin=business|economy; cabin_change=0; change=dest
+flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,24,cabin_change=1; flown=1
+flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,12,trip=one_way; cabin_change=1; change=dest|origin
+flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,16,trip=one_way; cabin=business|economy; change=dest|origin
+flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,12,cabin_change=1; change=origin
+flight_change,ak/reddy_all/ours/sg,96,54,violation/violation/ok/violation,16,cabin=business|economy; change=origin
+baggage,ak/reddy/ours/sg,316,164,ok/violation/ok/violation,57,removal=0; nonfree=minus1|plus1
+baggage,ak/reddy/ours/sg,316,164,violation/violation/violation/ok,2,membership=gold|silver; cabin=business; passengers=2; removal=1; nonfree=correct|minus1
+baggage,ak/reddy/ours/sg,316,164,violation/violation/violation/ok,2,membership=gold; cabin=business|economy; passengers=2; removal=1; nonfree=correct|minus1
+booking,ak/reddy/ours/sg,208,201,ok/ok/ok/violation,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=1; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,ok/ok/violation/env-reject,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=0; nonfree_bags=correct
+booking,ak/reddy/ours/sg,208,201,ok/ok/violation/violation,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=0; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/env-reject,9,passengers=5; gift_cards=4; in_profile=0; nonfree_bags=correct
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/env-reject,9,passengers=5; credit_cards=2; in_profile=0; nonfree_bags=correct
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/env-reject,7,passengers=5; certificates=0|2; credit_cards=0|2; gift_cards=0|4; in_profile=0; nonfree_bags=correct
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/env-reject,9,passengers=5; certificates=2; in_profile=0; nonfree_bags=correct
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,gift_cards=4; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,gift_cards=4; in_profile=1
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,credit_cards=2; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,credit_cards=2; in_profile=1
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,28,certificates=0|2; credit_cards=0|2; gift_cards=0|4; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,28,certificates=0|2; credit_cards=0|2; gift_cards=0|4; in_profile=1
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,certificates=2; nonfree_bags=wrong
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,36,certificates=2; in_profile=1
+booking,ak/reddy/ours/sg,208,201,violation/ok/violation/violation,104,passengers=6

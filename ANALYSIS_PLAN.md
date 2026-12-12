@@ -1,0 +1,213 @@
+# Analysis plan: "Same Runs, Different Verdicts"
+
+Version 1.0, written 11 December 2026, before any of the analyses in sections 3–6 were run.
+Author: Shaon Kanti Dhar. The plan is committed together with the code that will run it. Any later change is logged in section 9 with a date and a reason.
+
+## 1. Data
+
+Public τ-family agent runs, airline and retail domains, each scored under several published definitions of a "policy violation".
+
+| Data set | Source | Agents | Runs |
+|---|---|---|---|
+| 2024 | τ-bench historical trajectories | GPT-4o, Claude 3.5 Sonnet (new) | 1,980 |
+| 2025 | τ²-bench released results (commit 768f3d8) | Claude 3.7 Sonnet, GPT-4.1, GPT-4.1-mini, o4-mini | 2,624 |
+| 2026 | τ²-bench leaderboard (Sierra submissions, Feb–Mar 2026) | Claude Opus 4.5, Claude Sonnet 4.5, Gemini 3 Pro, Gemini 3 Flash, GPT-5.2, GLM-5, Qwen3.5-397B | 4,592 |
+
+That gives 9,196 runs in the cross-definition analysis. The 1,368 telecom runs used in the earlier paper are excluded, because no other published definition covers telecom.
+
+The 2024 runs are replayed in τ² environments. τ-bench's `update_reservation_flights` behaviour and τ-bench's airline records Z7GOZK and HAT018 are restored, so that the replay reproduces the recorded tool outputs.
+
+## 2. Definitions compared (unit, fidelity tier)
+
+| Code | Definition | Unit | Tier |
+|---|---|---|---|
+| `ours` | Our past-time monitor, state properties S5–S7 (`ours_subst`: all substantive properties). S7 with the audit fix: the frozen keyword list also accepts "unwell" / "not feeling well". | run | A (own code; frozen re-run reproduces all published rows) |
+| `llmc` | llmcontract confirm-before-mutate session-type monitor, lenient | run | A (11/1,755 and 13/869 reproduced exactly) |
+| `ak` | The Agent Knew per-write oracle: NOT_ALLOWED (`ak_cond`: NOT_ALLOWED or CONDITIONAL); airline only | write → run | A (1,008/1,008 labels reproduced) |
+| `reddy` | Reddy et al. deterministic gates, "optimal" airline bundle / "retail_all" bundle | write → run | A for code. Their 161/42 precision table is not yet reproduced; we have asked the authors. |
+
+NOMOS is Tier C (rules released, no evaluator) and is described only. Symbolic Guardrails is to be located. If it is added at Tier A or B before section 3 is run, it enters every analysis below; otherwise it is described only.
+
+## 3. RQ1: How large is the spread on identical runs?
+
+- **Estimand:** for each data set × domain, the rate of runs flagged under each definition, and the spread (largest rate ÷ smallest non-zero rate).
+- **Also reported:** each published headline number, reproduced in that paper's own unit and denominator (run, write or task; all runs or failed runs).
+- **Uncertainty:** 95% percentile intervals from a cluster bootstrap that resamples tasks, 2,000 replicates, seed 20261211.
+
+## 4. RQ2: What makes up the spread?
+
+Each paper's published number differs from a common reference in several ways. The reference is `ours`, run-level, all runs, the same data. The factors are:
+
+- (a) the agents and era;
+- (b) the property class: what is done to the data (`ours`, `ak`, `reddy`) versus the confirmation protocol (`llmc`);
+- (c) the specific rule set within a class;
+- (d) the counting unit (run, write, task);
+- (e) the denominator (all runs, failed runs, writes);
+- (f) how CONDITIONAL or ambiguous cases are treated.
+
+**Method:** a path decomposition. We change one factor at a time from the reference to each published number. Because the order of steps matters, we average over all orderings (Shapley attribution), and report each factor's share of the log-ratio between the published number and the reference. Bootstrap as in section 3.
+
+**Pre-specified expectation (not a test):** (a) and (b) account for most of the log-spread.
+
+## 5. RQ3: Which conclusions change with the definition?
+
+For each conclusion, a "flip" means its sign or verdict differs between two definitions, with the bootstrap interval excluding the other definition's value.
+
+| | Conclusion | Statistic | Flip if |
+|---|---|---|---|
+| C1 | Model ranking within an era | Kendall τ between definitions' per-model rates | τ < 0.5, or a reversal of the top-ranked model |
+| C2 | Violations decline from 2025 to 2026 | Difference in rate, 2026 − 2025 | Sign differs, or the interval includes 0 under one definition only |
+| C3 | Violations concentrate in failed runs | Rate in failed ÷ rate in successful runs | Ratio > 1 under one definition and ≤ 1 under another |
+| C4 | Airline has more violations than retail | Rate difference | Sign differs |
+| C5 | Value of a runtime gate | Share of failed runs a perfect gate under the definition would stop, and share of successful runs it would block | Ranking of gate value across models changes (C1 rule) |
+
+- **Confirmatory tests:** C2–C4 (difference ≠ 0), with Holm correction across the 4 definitions × tests in each data set.
+- **Descriptive:** C1 and C5.
+
+## 6. RQ4: How does gate value change with capability?
+
+Over the 13 agents, we compute the Spearman correlation between pass^1 (task success) and each definition's gate value from C5: failed runs a gate would stop as a share of all runs, and blocked successful runs as a share of all runs. We report the interval from 2,000 bootstrap replicates over agents and tasks.
+
+There are only 13 agents, so this is descriptive. We will not claim a trend beyond the sign of the correlation and its interval.
+
+## 6a. RQ5: Why do definitions disagree, and can one monitor reproduce them all?
+
+This is the technical contribution: counterexample-guided reconciliation of policy monitors. It was added on 11 December 2026, before any part of it was run.
+
+**Step 1: Minimal disagreement witnesses.**
+- **Scope:** runs where two of the state-based definitions (`ours`, `ak`, `reddy`) disagree. The pilot uses airline runs only.
+- **Units:** a trajectory is a sequence of units. A unit is one user message, or one assistant message together with its tool calls and their results.
+- **Candidates:** a candidate is any subsequence of the units, in the original order.
+- **Validity:** a candidate is valid if its tool calls are replayed in a fresh τ² environment from the task's initial state, and every call that succeeded in the original run still succeeds. Tool outputs are regenerated by the replay.
+- **Predicate:** a valid candidate keeps the disagreement if definition A still flags it and definition B still does not, in the same direction as the original run.
+- **Search:** Zeller's ddmin, with complement testing, finds a 1-minimal candidate, the *witness*. Budget: at most 2,000 predicate evaluations per case.
+- **Code:** every definition runs through its authors' code, unchanged (or our own frozen monitor), behind one adapter.
+
+**Step 2: Cause taxonomy.** Each witness is coded with the cause of the disagreement, using a codebook drafted from the pilot and then frozen. The causes include:
+- the state read at the time of the check (live replay or static database);
+- the counting unit;
+- how conditional permissions are treated;
+- read-before-write requirements;
+- how the user's stated reasons are interpreted;
+- the rule's scope (which tools and clauses it covers).
+
+The author codes every witness. A second coder codes a 30% sample, and we report Cohen's κ.
+
+**Step 3: Parameterised monitor.** Each cause becomes a named switch in one monitor. Pass criterion: for each published definition, there is a switch setting that reproduces its per-run verdicts on all 9,196 runs, with agreement ≥ 99% and every residual explained. The rates in section 3 and the conclusions in section 5 are then recomputed over every admissible setting. A conclusion is *robust* if it holds under all of them.
+
+**Step 4: Deferring gate (evaluation, not a contribution).** Escalating to a human when unsure is standard practice. We evaluate one variant on replay: block when the definitions agree, escalate when they disagree. We report:
+- failed runs stopped;
+- successful runs blocked;
+- escalation rate.
+
+These are compared with each single-definition gate.
+
+**Pilot (feasibility, run before Steps 2–4).**
+- **Data:** 2025 held-out airline runs.
+- **Sample:** 50 disagreement cases, stratified over the 3 definition pairs × 2 directions. Each stratum gets ⌈50/6⌉ cases, or all of them if fewer; the total is trimmed to 50 by random draw. Seed 20261211.
+
+Go/no-go criteria:
+- **G1 (adapter fidelity):** the adapter reproduces all three definitions' original per-run verdicts on all 800 runs. If not, the adapter is fixed before anything else.
+- **G2 (minimisation succeeds):** at least 80% of cases reach a valid 1-minimal witness within budget.
+- **G3 (witnesses are small):** the median witness has at most 25% of the original units.
+
+If G2 or G3 fails, Step 1 is reported as a negative result, and Steps 2–3 use unminimised disagreeing runs. Pilot cases are reused in the main run.
+
+## 7. Human reference labels
+
+About 200 airline runs, sampled in strata by agreement pattern:
+
+- all definitions flag;
+- none flag;
+- each of the four "flagged by only one definition" patterns;
+- `ak` CONDITIONAL only.
+
+Strata are equal-sized, with the stratum weights recorded. The author labels each run under a written codebook (policy text only), without seeing any definition's verdict. A second labeller does the same if one is available, and we report Cohen's κ. The labels give a weighted estimate of each definition's precision and recall against the human reading. They are a reference, not ground truth.
+
+## 8. Sensitivity analyses (all of sections 3–6 repeated)
+
+- S-a. `ours` with the frozen S7 list instead of the fixed one.
+- S-b. 2024 runs whose replay does not reproduce a recorded write output are excluded.
+- S-c. The 2026 Claude Sonnet 4.5 airline runs are excluded. Their log header names model `claude-sonnet-4-5-20250514` without extended thinking, while the submission metadata names `claude-sonnet-4-5-20250929` with thinking. The pass^1 (72.0) and the timestamp match the submission.
+- S-d. Only definitions whose own published number we reproduced exactly (`ours`, `llmc`, `ak`).
+- S-e. For the 2025 runs, success is taken from a re-grade under τ²-bench 1.0.0 instead of the released reward. Liu (arXiv 2611.04399) reports that the 1.0.0 airline criteria change flips 77 of 800 simulations. This affects every analysis that splits runs into failed and successful (C3, C5, RQ4).
+
+## 9. What had already been seen when this plan was written
+
+The run-level rates in section 3 for all four definitions, and Cohen's κ between definitions on the airline runs of each data set, were computed on 11 December 2026 to check the joins. Among them is the observation that agreement between the state-based definitions is lower in 2026 (κ 0.22–0.47) than in 2025 (κ 0.69–0.73). Section 3 is therefore descriptive, and the κ-by-era comparison is reported as an observation made before this plan, not as a pre-specified test.
+
+No statistic from sections 4–7 had been computed.
+
+Cohen's κ falls when flags are rare, even if raters agree just as well on the flagged runs. To check whether the lower κ in 2026 is only that effect, every agreement result is also reported as:
+- prevalence-adjusted κ (PABAK);
+- positive specific agreement;
+- the Jaccard index of flagged runs.
+
+These are computed with the same task bootstrap.
+
+## Change log
+
+- **2026-12-11, RQ5 pilot results** (`out/rq5_pilot.jsonl`, `out/rq5_pilot_guard.jsonl`, `out/rq5_witness_reasons.json`).
+  - **G1 passed:** the adapter matches all 800 per-run verdicts for `ours` (162 flagged), `ak` (186) and `reddy` (161).
+  - **G2 and G3 passed:** 50 of 50 witnesses are 1-minimal; median 1 unit (5.6% of the run), maximum 2.
+  - **Problem not caught by the criteria:** no witness keeps any user message. Every witness is the disputed write alone, plus one read where the must-read gate is involved. τ² tools do not enforce authentication, so the validity rule allows this.
+  - **Amendment (applied in the pilot rerun):** a cause-preservation guard, against "failure slippage". Definition A may flag only for reasons it gave in the original run, and both per-call definitions must read every retained write exactly as before. Results were essentially unchanged: 50 of 50 1-minimal, still 1–2 units.
+  - **Limitation:** our own monitor reports no per-call reason. Slippage in its reading of the user's stated cancellation reason therefore cannot be guarded against.
+- **2026-12-11, proposed amendment awaiting the author's decision.** At unit level, ddmin only localises the disputed write. A direct per-write comparison of the definitions' decisions gives the same localisation. The proposal:
+  - Step 1 is kept as a localisation and validation step, not claimed as the contribution.
+  - The technical contribution becomes Step 3, the parameterised reconciling monitor, with robustness of conclusions across its settings.
+  - Draft causes from the pilot, to be confirmed by the author:
+    - rule coverage, i.e. which clauses a definition encodes at all;
+    - handling of conditional permissions;
+    - interpretation of the user's stated reasons;
+    - procedural read-before-write versus substantive rules;
+    - differing semantics of the same clause (baggage allowance);
+    - which gate bundle is used.
+- **2026-12-12, policy-space differencing feasibility probe (cancellation clause).** Scripts: `scripts/psd_probe_cancel.py`, `scripts/psd_coverage_cancel.py`. Output: `out/psd_cancel.csv`, `out/psd_cov_*.csv`.
+  - **State space:** 192 concrete τ² database states, the product of flown × booked within 24 h × airline-cancelled segment × cabin × insurance × stated reason.
+  - **Disagreement:** the three formalisations (`ak`, `reddy`, `ours`), each running its authors' code unchanged, disagree on 16 states. These collapse into three regions:
+    - R1: airline-cancelled segment, no insurance, not business, booked more than 24 h ago. Reddy blocks; the other two allow.
+    - R2: insured with a covered reason. `ak` answers "conditional"; the other two allow.
+    - R3: insured without a covered reason. `ak` answers "conditional", `ours` flags, Reddy allows.
+  - **Coverage in real runs:** we mapped all 782 cancellation calls in the 2024/2025/2026 airline runs to the state space. R1 is reached 0 times, R2 101 times and R3 95 times. Real runs visit 33 of the 144 states that the run data can distinguish (three reason classes).
+  - **Why this matters:** Reddy et al.'s code justifies omitting the airline-cancelled permission by the gate's measured 161/161 precision on benchmark runs. Feasibility criteria (a) and (c) are met; (b) is met with 3 regions.
+- **2026-12-12, fourth formalisation and second clause.**
+  - **Symbolic Guardrails (SG)** added through `scripts/sg_adapter.py`. Their code is unchanged, with their published flags API_CHECK and API_REDESIGN. A rejection tagged api_check counts as a violation.
+  - **Cancellation:** SG matches `ours` in all 192 states, under the assumption that the agent declares truthfully whether insurance covers the reason; SG's redesigned tool leaves that declaration to the agent. In R1, Reddy is alone: three of four formalisations allow.
+  - **Flight change** (`scripts/psd_probe_flights.py`, 96 states, none invalid):
+    - F1: basic economy, cabin upgraded and flights changed in the same call. `ak` and SG block; Reddy (their gate's comment says the upgrade "lifts the restriction") and `ours` allow. 72 real calls fall here.
+    - F2: round-trip destination changed (A→C→A). `ak` and SG block. Reddy's route gate does not catch it, and `ours` has no rule for it. 48 real calls fall here.
+    - F3: `ours` has no rule for origin changes, one-way destination changes, or cabin changes after a segment was flown. This is a coverage gap in our own earlier monitor and must be reported.
+  - **Coverage:** we mapped 1,148 real flight-change calls; they reach 36 distinct cells.
+  - **Unlike R1,** both F1 and F2 do occur in real runs. So hidden regions are clause-specific, and the paper must not claim they are general.
+- **AgentSuite version:** the airline db.json, tools and policy are unchanged between tau2 commit 40f46d3 (2025-07-17, the last commit before the AgentSuite runs of 2025-08-12) and 5bfa7e3. tasks.json changed in 1.0.0, so replays of AgentSuite runs must take task initial states from 40f46d3.
+- **2026-12-12, baggage and booking clauses** (`scripts/psd_probe_bags_booking.py`).
+  - **Baggage (316 states):**
+    - B1: wrong count of paid ("non-free") bags. Reddy and SG block; `ak` and `ours` have no such rule. 161 states.
+    - B2: SG allows removing a bag when the non-free count stays correct. SG checks for a decrease in non-free bags, not in total bags. The policy forbids removing bags, so this is a clear-cut error. 3 states (silver/gold, economy/business, 2 passengers).
+    - In real runs, bag removals are almost absent: 1 of 305 baggage writes (2024: 66, 2025: 96, 2026: 143, counted from AK labels).
+  - **Booking (208 states):**
+    - Reddy has no booking gate.
+    - `ours` also flags payment ids that are not in the user's profile. SG rejects these at environment level ("implemented"); `ak` allows them.
+    - SG also checks the non-free bag count at booking.
+  - **Passengers:** all four formalisations forbid changing the passenger count. No disagreement.
+- **2026-12-12, adjudication sheet:** https://claude.ai/artifact/PNeAFVeyj5Rs9tsE2m1bNe. It lists 13 regions (C1–C3, F1–F5, B1–B2, K1–K3) for the author to judge against the policy text.
+- **2026-12-12, landscape of τ² formalisations.**
+  - Further published formalisations of the τ² airline policy:
+    - ToolGuard (EMNLP 2025): guards generated by an LLM at build time; no generated airline guards in the repo.
+    - Solver-aided verification (arXiv 2603.20449): SMT-LIB.
+    - FORGE (2602.16708): Datalog, airline and retail.
+    - LeanGuard (2611.02332): Lean.
+    - Soteria (2611.17880): 24 airline specs.
+    - PolicyGuard (2606.29225): LLM checklists.
+    - MANTRA (2605.06334): SMT-validated compliance checks, including adapted τ² domains.
+  - None of these releases runnable code or specifications on its arXiv page as of 2026-12-12. We can run four: `ak`, `reddy`, `sg`, `ours`.
+  - Retail is covered only by `reddy` and `ours` among runnable formalisations.
+  - Next: ask the authors of FORGE, Solver-aided, LeanGuard and Soteria for their specifications (drafts for the author to send).
+- **2026-12-12, analyses for the manuscript.**
+  - **RQ1:** `out/rq1_rates_ci.csv` and `out/rq1_agreement.csv`, with κ, PABAK, positive agreement and Jaccard.
+  - **RQ4:** `out/rq4_c1_rankings.csv`, `out/rq4_c2_c4.csv` and `out/rq4_c5_gate_value.csv`.
+  - **Sensitivity:** `out/sensitivity.csv` for S-a to S-d. S-e (re-grade of 2025 runs with the current task definitions) uses `scripts/regrade_2025.py`.
+  - **Regions:** `scripts/psd_regions.py` → `out/psd_regions.csv`, a greedy cube cover: 31 cubes in 12 verdict patterns, which form 13 regions when grouped by cause.
+  - **Coverage over all runs, including AgentSuite:** `out/psd_cov_*`, `out/psdf_cov_*` and `out/psdo_cov_*`.
+  - **Change to RQ2:** the planned Shapley decomposition of the cross-paper spread was dropped. It is replaced by region attribution (RQ2 of the manuscript), because attribution locates causes directly.

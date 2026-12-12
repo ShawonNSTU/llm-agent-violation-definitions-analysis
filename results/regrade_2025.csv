@@ -1,0 +1,2625 @@
+model,domain,task_id,trial,reward_released,reward_regraded,error
+claude-3-7-sonnet-20250219,airline,3,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,0,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,1,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,2,0,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,4,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,5,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,7,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,6,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,8,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,9,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,13,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,11,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,10,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,14,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,16,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,15,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,19,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,17,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,20,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,22,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,21,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,12,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,18,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,26,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,25,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,28,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,24,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,27,0,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,23,0,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,29,0,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,30,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,31,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,34,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,36,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,33,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,35,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,32,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,40,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,37,0,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,38,0,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,39,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,41,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,46,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,42,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,45,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,43,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,0,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,49,0,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,47,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,48,0,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,1,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,3,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,44,0,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,2,1,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,6,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,5,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,4,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,8,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,7,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,9,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,11,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,12,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,13,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,10,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,15,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,14,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,17,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,16,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,19,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,20,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,21,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,22,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,18,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,26,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,25,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,23,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,24,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,28,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,27,1,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,29,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,31,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,30,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,33,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,36,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,32,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,34,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,40,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,37,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,35,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,38,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,39,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,41,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,45,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,42,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,43,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,46,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,47,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,0,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,49,1,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,48,1,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,44,1,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,1,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,3,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,6,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,2,2,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,5,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,4,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,7,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,9,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,8,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,11,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,14,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,13,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,12,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,15,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,10,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,16,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,17,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,19,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,22,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,18,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,20,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,21,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,23,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,26,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,25,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,24,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,28,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,30,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,27,2,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,29,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,31,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,32,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,34,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,36,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,35,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,33,2,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,40,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,37,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,38,2,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,41,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,39,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,42,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,43,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,45,2,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,46,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,49,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,47,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,48,2,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,0,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,3,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,1,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,44,2,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,6,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,2,3,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,4,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,5,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,8,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,9,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,11,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,7,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,13,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,10,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,12,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,16,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,15,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,14,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,17,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,19,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,22,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,21,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,20,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,18,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,25,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,26,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,23,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,27,3,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,28,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,29,3,1.0,0.0,
+claude-3-7-sonnet-20250219,airline,30,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,31,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,32,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,35,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,24,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,33,3,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,36,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,38,3,0.0,1.0,
+claude-3-7-sonnet-20250219,airline,34,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,40,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,37,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,42,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,45,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,41,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,43,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,39,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,46,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,47,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,48,3,0.0,0.0,
+claude-3-7-sonnet-20250219,airline,49,3,1.0,1.0,
+claude-3-7-sonnet-20250219,airline,44,3,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,6,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,2,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,1,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,4,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,0,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,3,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,9,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,5,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,8,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,7,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,17,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,14,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,10,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,15,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,13,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,12,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,11,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,16,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,18,0,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,19,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,24,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,21,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,25,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,26,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,20,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,22,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,23,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,27,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,28,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,29,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,34,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,31,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,33,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,35,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,32,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,40,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,30,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,36,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,37,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,39,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,38,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,41,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,43,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,44,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,46,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,48,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,47,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,50,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,42,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,45,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,51,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,49,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,52,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,53,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,57,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,60,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,61,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,58,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,59,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,54,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,56,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,55,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,66,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,62,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,68,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,63,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,67,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,65,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,64,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,69,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,70,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,73,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,71,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,75,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,72,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,77,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,81,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,74,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,76,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,79,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,80,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,82,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,83,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,84,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,88,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,86,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,85,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,89,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,87,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,94,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,96,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,90,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,93,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,92,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,95,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,91,0,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,78,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,98,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,99,0,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,101,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,100,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,107,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,102,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,103,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,106,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,104,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,105,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,108,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,97,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,0,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,113,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,1,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,2,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,109,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,110,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,111,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,6,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,5,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,112,0,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,4,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,3,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,10,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,7,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,8,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,9,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,13,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,17,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,12,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,14,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,15,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,11,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,16,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,18,1,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,24,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,26,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,25,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,22,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,21,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,20,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,27,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,28,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,23,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,19,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,34,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,33,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,29,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,32,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,36,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,30,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,31,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,37,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,40,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,38,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,39,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,35,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,41,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,44,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,43,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,46,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,50,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,42,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,48,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,47,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,45,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,49,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,51,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,52,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,53,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,57,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,60,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,56,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,58,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,61,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,59,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,64,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,63,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,65,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,68,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,55,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,54,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,66,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,62,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,67,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,73,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,70,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,69,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,75,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,79,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,71,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,77,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,76,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,74,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,80,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,81,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,84,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,83,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,82,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,86,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,85,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,88,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,90,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,78,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,94,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,93,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,89,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,91,1,0.0,1.0,
+claude-3-7-sonnet-20250219,retail,72,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,92,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,87,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,97,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,96,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,95,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,102,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,101,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,99,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,103,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,105,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,104,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,100,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,106,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,107,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,108,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,109,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,110,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,113,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,98,1,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,111,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,1,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,2,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,3,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,112,1,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,6,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,4,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,7,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,5,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,10,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,8,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,9,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,12,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,13,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,11,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,14,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,17,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,15,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,18,2,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,16,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,21,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,22,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,19,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,20,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,23,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,24,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,25,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,26,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,0,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,27,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,29,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,28,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,30,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,31,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,32,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,34,2,0.0,1.0,
+claude-3-7-sonnet-20250219,retail,33,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,37,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,35,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,36,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,40,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,39,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,38,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,41,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,44,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,43,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,42,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,45,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,46,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,48,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,47,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,49,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,50,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,51,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,52,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,53,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,56,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,54,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,57,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,58,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,55,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,60,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,61,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,59,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,66,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,64,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,63,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,65,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,68,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,67,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,69,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,62,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,70,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,73,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,71,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,72,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,75,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,74,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,76,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,77,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,79,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,78,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,81,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,80,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,82,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,83,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,84,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,85,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,88,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,87,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,86,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,89,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,90,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,92,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,93,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,91,2,0.0,1.0,
+claude-3-7-sonnet-20250219,retail,94,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,95,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,96,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,97,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,99,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,98,2,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,101,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,102,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,100,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,103,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,106,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,105,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,107,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,104,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,108,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,110,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,109,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,113,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,111,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,0,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,112,2,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,1,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,2,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,3,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,4,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,6,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,5,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,8,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,7,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,10,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,9,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,12,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,11,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,14,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,13,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,15,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,17,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,16,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,18,3,1.0,0.0,
+claude-3-7-sonnet-20250219,retail,19,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,20,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,22,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,21,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,24,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,23,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,25,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,28,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,27,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,29,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,31,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,30,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,33,3,0.0,1.0,
+claude-3-7-sonnet-20250219,retail,26,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,34,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,35,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,32,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,37,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,40,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,39,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,38,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,41,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,36,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,43,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,44,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,42,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,48,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,45,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,46,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,47,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,50,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,49,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,51,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,52,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,53,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,57,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,54,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,56,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,55,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,58,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,61,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,60,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,59,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,63,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,62,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,64,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,65,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,68,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,66,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,67,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,70,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,73,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,69,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,72,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,71,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,75,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,74,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,77,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,76,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,79,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,81,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,78,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,80,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,82,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,84,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,83,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,85,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,86,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,88,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,87,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,90,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,89,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,92,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,93,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,91,3,0.0,1.0,
+claude-3-7-sonnet-20250219,retail,94,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,95,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,97,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,96,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,98,3,0.0,0.0,
+claude-3-7-sonnet-20250219,retail,99,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,101,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,102,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,100,3,1.0,1.0,
+claude-3-7-sonnet-20250219,retail,103,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,104,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,106,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,105,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,108,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,107,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,110,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,109,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,113,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,111,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+claude-3-7-sonnet-20250219,retail,112,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,46,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,46,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,49,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,47,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,48,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,36,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,0,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,0,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,36,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,40,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,31,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,22,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,13,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,3,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,48,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,49,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,26,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,40,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,3,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,27,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,1,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,1,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,26,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,31,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,39,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,28,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,28,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,6,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,41,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,45,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,39,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,7,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,16,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,25,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,30,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,19,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,18,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,15,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,16,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,17,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,17,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,15,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,41,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,30,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,1,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,29,0,1.0,0.0,
+gpt-4.1-2025-04-14,airline,5,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,4,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,7,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,0,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,21,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,8,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,29,1,1.0,0.0,
+gpt-4.1-2025-04-14,airline,42,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,2,0,1.0,0.0,
+gpt-4.1-2025-04-14,airline,27,1,0.0,1.0,
+gpt-4.1-2025-04-14,airline,22,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,34,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,6,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,8,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,47,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,10,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,43,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,37,0,0.0,1.0,
+gpt-4.1-2025-04-14,airline,32,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,34,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,38,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,21,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,45,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,42,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,18,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,9,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,12,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,11,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,24,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,3,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,35,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,5,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,14,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,11,1,1.0,1.0,
+gpt-4.1-2025-04-14,airline,35,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,2,1,0.0,1.0,
+gpt-4.1-2025-04-14,airline,6,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,14,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,43,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,25,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,37,1,1.0,0.0,
+gpt-4.1-2025-04-14,airline,32,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,44,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,4,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,19,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,33,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,24,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,20,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,12,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,33,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,10,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,5,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,20,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,9,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,22,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,4,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,36,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,49,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,46,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,27,2,0.0,1.0,
+gpt-4.1-2025-04-14,airline,0,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,48,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,18,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,44,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,38,1,1.0,0.0,
+gpt-4.1-2025-04-14,airline,26,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,40,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,19,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,41,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,28,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,2,2,0.0,1.0,
+gpt-4.1-2025-04-14,airline,3,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,7,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,8,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,36,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,26,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,23,1,0.0,0.0,
+gpt-4.1-2025-04-14,airline,22,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,17,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,20,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,1,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,16,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,30,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,42,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,31,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,43,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,32,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,49,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,39,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,9,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,28,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,46,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,40,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,15,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,13,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,39,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,35,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,45,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,48,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,4,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,31,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,11,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,11,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,25,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,7,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,47,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,19,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,25,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,24,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,23,0,0.0,0.0,
+gpt-4.1-2025-04-14,airline,14,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,6,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,16,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,5,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,38,2,0.0,1.0,
+gpt-4.1-2025-04-14,airline,24,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,9,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,2,3,0.0,1.0,
+gpt-4.1-2025-04-14,airline,13,0,1.0,1.0,
+gpt-4.1-2025-04-14,airline,15,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,29,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,12,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,42,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,20,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,41,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,34,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,8,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,38,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,47,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,45,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,37,2,1.0,0.0,
+gpt-4.1-2025-04-14,airline,14,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,30,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,29,3,1.0,0.0,
+gpt-4.1-2025-04-14,airline,34,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,12,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,44,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,17,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,35,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,23,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,37,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,21,2,0.0,0.0,
+gpt-4.1-2025-04-14,airline,27,3,1.0,0.0,
+gpt-4.1-2025-04-14,airline,33,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,32,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,18,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,43,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,44,2,1.0,0.0,
+gpt-4.1-2025-04-14,airline,10,2,1.0,1.0,
+gpt-4.1-2025-04-14,airline,10,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,33,2,0.0,1.0,
+gpt-4.1-2025-04-14,airline,21,3,0.0,0.0,
+gpt-4.1-2025-04-14,airline,13,3,1.0,1.0,
+gpt-4.1-2025-04-14,airline,23,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,50,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,14,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,73,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,65,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,26,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,68,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,40,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,51,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,17,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,61,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,67,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,10,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,87,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,97,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,28,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,77,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,60,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,70,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,83,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,75,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,92,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,48,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,25,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,11,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,15,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,74,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,53,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,41,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,2,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,69,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,57,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,20,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,12,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,66,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,98,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,56,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,3,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,6,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,5,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,88,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,54,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,44,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,18,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,19,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,49,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,0,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,99,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,95,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,29,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,85,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,22,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,1,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,16,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,90,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,93,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,24,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,81,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,9,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,7,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,23,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,72,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,59,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,52,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,84,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,94,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,63,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,45,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,46,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,62,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,43,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,13,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,39,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,55,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,47,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,76,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,58,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,31,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,96,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,27,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,91,0,1.0,0.0,
+gpt-4.1-2025-04-14,retail,86,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,82,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,4,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,36,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,8,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,64,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,35,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,80,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,108,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,79,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,38,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,50,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,33,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,89,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,42,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,10,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,34,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,71,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,113,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,78,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,2,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,26,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,17,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,13,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,24,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,11,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,16,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,12,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,8,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,102,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,30,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,68,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,109,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,37,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,61,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,60,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,107,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,106,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,40,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,6,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,1,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,51,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,100,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,28,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,112,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,32,0,1.0,1.0,
+gpt-4.1-2025-04-14,retail,104,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,73,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,43,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,101,0,0.0,0.0,
+gpt-4.1-2025-04-14,retail,19,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,48,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,0,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,25,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,20,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,7,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,4,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,66,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,3,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,67,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,21,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,49,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,65,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,52,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,53,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,103,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,9,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,23,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,75,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,111,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,57,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,41,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,45,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,27,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,77,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,15,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,22,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,63,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,55,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,35,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,21,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,54,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,5,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,56,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,110,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,81,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,14,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,64,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,18,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,46,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,69,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,44,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,72,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,105,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,74,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,47,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,87,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,70,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,39,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,83,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,33,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,85,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,32,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,79,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,42,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,29,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,90,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,76,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,59,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,96,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,58,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,31,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,88,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,84,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,34,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,92,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,10,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,71,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,93,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,108,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,38,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,89,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,98,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,95,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,50,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,78,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,13,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,12,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,97,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,86,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,30,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,40,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,15,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,14,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,113,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,11,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,94,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,16,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,28,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,25,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,4,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,91,1,1.0,0.0,
+gpt-4.1-2025-04-14,retail,82,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,2,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,0,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,99,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,62,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,102,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,109,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,110,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,17,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,24,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,7,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,37,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,1,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,80,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,18,2,1.0,0.0,
+gpt-4.1-2025-04-14,retail,26,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,23,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,111,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,107,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,3,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,106,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,19,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,9,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,100,1,0.0,0.0,
+gpt-4.1-2025-04-14,retail,44,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,112,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,8,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,35,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,61,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,103,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,68,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,60,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,5,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,39,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,22,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,51,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,21,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,104,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,46,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,20,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,48,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,73,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,6,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,52,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,36,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,45,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,29,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,59,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,27,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,47,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,57,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,81,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,69,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,65,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,55,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,70,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,101,1,1.0,1.0,
+gpt-4.1-2025-04-14,retail,56,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,53,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,67,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,38,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,54,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,49,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,87,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,43,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,82,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,33,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,41,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,36,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,77,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,83,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,72,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,88,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,64,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,84,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,105,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,75,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,97,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,78,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,37,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,85,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,30,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,113,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,58,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,66,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,31,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,99,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,74,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,91,2,1.0,0.0,
+gpt-4.1-2025-04-14,retail,62,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,10,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,92,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,90,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,108,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,2,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,76,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,32,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,63,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,79,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,4,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,0,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,11,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,89,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,25,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,14,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,71,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,26,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,42,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,34,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,86,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,94,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,98,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,95,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,3,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,107,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,17,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,96,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,112,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,111,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,93,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,13,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,15,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,1,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,24,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,16,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,40,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,50,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,28,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,104,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,23,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,9,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,105,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,6,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,12,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,5,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,106,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,8,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,109,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,7,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,22,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,18,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,100,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,102,2,1.0,1.0,
+gpt-4.1-2025-04-14,retail,52,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,65,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,27,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,60,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,43,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,103,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,44,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,57,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,68,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,19,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,53,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,67,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,51,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,37,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,80,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,48,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,34,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,73,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,21,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,35,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,41,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,110,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,54,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,75,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,33,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,58,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,77,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,62,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,39,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,61,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,87,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,32,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,101,2,0.0,0.0,
+gpt-4.1-2025-04-14,retail,20,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,66,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,49,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,90,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,69,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,55,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,29,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,70,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,47,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,38,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,46,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,92,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,59,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,88,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,81,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,84,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,79,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,31,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,98,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,72,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,78,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,30,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,63,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,113,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,45,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,89,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,97,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,91,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,95,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,56,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,96,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,85,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,42,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,93,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,64,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,76,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,86,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,74,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,82,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,94,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,108,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,107,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,109,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,83,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,80,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,106,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,102,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,105,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,103,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,71,3,1.0,1.0,
+gpt-4.1-2025-04-14,retail,104,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,101,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,99,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,110,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,111,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,112,3,0.0,0.0,
+gpt-4.1-2025-04-14,retail,36,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-2025-04-14,retail,100,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,46,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,46,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,36,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,36,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,48,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,47,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,40,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,40,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,0,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,31,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,3,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,49,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,49,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,48,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,28,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,28,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,41,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,3,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,31,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,43,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,0,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,1,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,26,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,22,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,2,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,0,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,41,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,1,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,39,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,26,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,38,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,2,0,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,39,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,42,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,5,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,37,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,42,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,43,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,38,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,4,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,30,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,9,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,19,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,34,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,5,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,4,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,32,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,29,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,47,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,13,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,37,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,3,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,17,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,7,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,12,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,1,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,19,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,16,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,34,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,6,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,27,0,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,6,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,8,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,27,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,16,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,15,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,2,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,29,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,7,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,10,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,45,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,15,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,44,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,24,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,18,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,20,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,45,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,46,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,24,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,8,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,18,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,32,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,25,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,9,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,11,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,20,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,21,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,36,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,4,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,35,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,21,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,28,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,5,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,11,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,23,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,44,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,0,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,40,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,22,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,47,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,7,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,9,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,3,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,27,2,0.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,39,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,41,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,6,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,11,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,25,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,33,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,8,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,16,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,12,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,26,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,35,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,49,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,14,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,1,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,46,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,36,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,29,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,30,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,48,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,17,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,13,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,31,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,40,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,42,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,38,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,39,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,18,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,28,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,15,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,26,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,5,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,22,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,32,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,2,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,31,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,19,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,30,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,7,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,41,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,25,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,47,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,45,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,44,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,34,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,49,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,16,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,14,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,17,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,33,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,4,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,43,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,30,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,15,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,27,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,48,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,37,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,24,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,24,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,8,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,13,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,25,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,21,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,6,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,42,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,32,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,12,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,12,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,29,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,19,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,34,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,17,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,38,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,43,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,18,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,35,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,14,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,11,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,21,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,14,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,10,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,10,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,9,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,45,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,44,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,20,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,22,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,13,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,10,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,37,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,20,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,33,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,23,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,33,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,23,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,airline,23,2,0.0,1.0,
+gpt-4.1-mini-2025-04-14,airline,35,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,17,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,68,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,35,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,44,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,67,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,40,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,61,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,10,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,24,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,73,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,50,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,16,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,14,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,81,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,51,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,89,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,75,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,60,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,26,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,57,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,1,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,0,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,25,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,87,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,3,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,59,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,49,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,18,0,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,4,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,33,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,70,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,77,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,41,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,84,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,37,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,97,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,48,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,66,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,69,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,28,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,13,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,46,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,90,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,62,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,39,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,2,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,20,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,12,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,95,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,80,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,56,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,47,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,22,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,15,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,83,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,38,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,92,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,65,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,11,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,54,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,31,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,86,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,88,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,74,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,8,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,29,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,96,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,43,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,93,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,94,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,85,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,91,0,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,27,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,6,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,36,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,34,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,71,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,9,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,19,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,7,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,23,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,52,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,55,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,45,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,17,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,76,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,113,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,42,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,82,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,64,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,53,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,102,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,5,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,101,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,63,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,58,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,79,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,0,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,99,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,10,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,4,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,14,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,15,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,44,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,2,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,78,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,24,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,108,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,11,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,1,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,26,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,16,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,100,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,72,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,40,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,53,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,7,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,32,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,22,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,3,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,9,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,61,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,13,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,30,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,19,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,60,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,98,0,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,104,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,8,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,21,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,28,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,52,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,103,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,27,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,67,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,68,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,20,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,73,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,38,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,47,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,41,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,57,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,109,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,106,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,25,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,56,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,77,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,5,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,112,0,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,12,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,62,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,23,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,83,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,75,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,18,1,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,34,1,0.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,107,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,39,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,111,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,110,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,50,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,51,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,69,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,70,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,43,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,6,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,37,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,59,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,84,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,81,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,46,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,105,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,72,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,63,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,45,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,88,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,79,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,87,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,89,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,54,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,58,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,29,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,71,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,90,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,66,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,10,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,32,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,30,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,36,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,21,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,1,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,94,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,35,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,113,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,97,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,31,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,42,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,82,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,17,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,65,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,49,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,4,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,33,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,78,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,80,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,55,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,48,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,25,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,2,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,0,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,92,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,98,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,86,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,16,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,96,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,13,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,74,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,105,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,106,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,3,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,26,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,85,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,93,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,108,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,76,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,12,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,24,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,44,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,41,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,109,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,40,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,95,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,15,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,14,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,22,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,99,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,39,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,111,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,49,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,57,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,64,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,11,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,9,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,20,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,60,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,19,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,18,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,50,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,51,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,91,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,48,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,21,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,7,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,68,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,101,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,107,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,53,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,28,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,67,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,102,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,43,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,65,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,56,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,61,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,73,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,38,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,6,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,64,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,104,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,37,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,35,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,23,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,36,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,103,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,100,1,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,55,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,110,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,47,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,87,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,62,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,5,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,33,2,0.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,52,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,81,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,69,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,77,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,59,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,27,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,75,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,8,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,80,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,34,2,0.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,45,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,71,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,42,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,10,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,97,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,7,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,70,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,72,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,89,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,54,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,32,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,1,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,58,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,46,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,82,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,90,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,108,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,113,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,92,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,30,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,31,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,83,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,86,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,3,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,2,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,94,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,88,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,93,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,85,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,74,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,79,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,17,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,96,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,25,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,99,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,76,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,0,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,14,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,78,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,13,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,12,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,29,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,63,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,24,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,26,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,40,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,4,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,102,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,112,1,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,8,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,18,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,22,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,84,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,16,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,44,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,105,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,109,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,15,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,101,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,98,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,111,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,43,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,107,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,11,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,60,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,23,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,28,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,27,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,9,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,41,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,100,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,57,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,106,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,19,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,50,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,20,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,104,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,112,2,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,110,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,68,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,6,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,39,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,91,2,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,49,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,5,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,48,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,53,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,51,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,95,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,59,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,73,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,75,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,66,2,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,29,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,33,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,46,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,34,3,0.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,37,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,38,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,47,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,31,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,69,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,45,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,64,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,21,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,77,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,56,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,61,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,70,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,42,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,66,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,71,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,94,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,35,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,87,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,80,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,79,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,84,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,78,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,58,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,32,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,54,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,103,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,113,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,63,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,92,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,72,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,62,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,96,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,81,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,83,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,74,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,88,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,85,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,89,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,86,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,36,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,108,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,67,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,82,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,97,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,91,3,1.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,93,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,100,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,76,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,105,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,90,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,112,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,95,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,52,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,30,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,107,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,102,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,103,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,110,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,98,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,109,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,55,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,101,3,0.0,0.0,
+gpt-4.1-mini-2025-04-14,retail,111,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,106,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,104,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+gpt-4.1-mini-2025-04-14,retail,99,3,1.0,1.0,
+gpt-4.1-mini-2025-04-14,retail,65,3,1.0,1.0,
+o4-mini-2025-04-16,airline,46,0,1.0,1.0,
+o4-mini-2025-04-16,airline,24,0,0.0,0.0,
+o4-mini-2025-04-16,airline,0,0,1.0,1.0,
+o4-mini-2025-04-16,airline,36,0,1.0,1.0,
+o4-mini-2025-04-16,airline,48,0,0.0,0.0,
+o4-mini-2025-04-16,airline,28,0,1.0,1.0,
+o4-mini-2025-04-16,airline,40,0,1.0,1.0,
+o4-mini-2025-04-16,airline,0,1,1.0,1.0,
+o4-mini-2025-04-16,airline,3,0,1.0,1.0,
+o4-mini-2025-04-16,airline,19,0,1.0,1.0,
+o4-mini-2025-04-16,airline,49,0,1.0,1.0,
+o4-mini-2025-04-16,airline,9,0,0.0,1.0,
+o4-mini-2025-04-16,airline,47,0,1.0,1.0,
+o4-mini-2025-04-16,airline,26,0,1.0,1.0,
+o4-mini-2025-04-16,airline,25,0,1.0,1.0,
+o4-mini-2025-04-16,airline,4,1,1.0,1.0,
+o4-mini-2025-04-16,airline,3,1,1.0,1.0,
+o4-mini-2025-04-16,airline,6,0,1.0,1.0,
+o4-mini-2025-04-16,airline,30,0,0.0,0.0,
+o4-mini-2025-04-16,airline,45,0,0.0,0.0,
+o4-mini-2025-04-16,airline,13,0,1.0,1.0,
+o4-mini-2025-04-16,airline,1,0,0.0,0.0,
+o4-mini-2025-04-16,airline,1,1,1.0,1.0,
+o4-mini-2025-04-16,airline,2,0,1.0,0.0,
+o4-mini-2025-04-16,airline,12,0,0.0,0.0,
+o4-mini-2025-04-16,airline,15,0,1.0,1.0,
+o4-mini-2025-04-16,airline,5,0,0.0,0.0,
+o4-mini-2025-04-16,airline,6,1,1.0,1.0,
+o4-mini-2025-04-16,airline,41,0,1.0,1.0,
+o4-mini-2025-04-16,airline,20,0,1.0,1.0,
+o4-mini-2025-04-16,airline,43,0,1.0,1.0,
+o4-mini-2025-04-16,airline,29,0,0.0,1.0,
+o4-mini-2025-04-16,airline,35,0,0.0,1.0,
+o4-mini-2025-04-16,airline,13,1,1.0,1.0,
+o4-mini-2025-04-16,airline,4,0,1.0,1.0,
+o4-mini-2025-04-16,airline,34,0,1.0,1.0,
+o4-mini-2025-04-16,airline,28,1,1.0,1.0,
+o4-mini-2025-04-16,airline,31,0,1.0,1.0,
+o4-mini-2025-04-16,airline,16,1,1.0,1.0,
+o4-mini-2025-04-16,airline,42,0,0.0,0.0,
+o4-mini-2025-04-16,airline,32,0,0.0,0.0,
+o4-mini-2025-04-16,airline,38,0,0.0,0.0,
+o4-mini-2025-04-16,airline,11,0,1.0,1.0,
+o4-mini-2025-04-16,airline,8,0,0.0,0.0,
+o4-mini-2025-04-16,airline,36,1,1.0,1.0,
+o4-mini-2025-04-16,airline,38,1,0.0,1.0,
+o4-mini-2025-04-16,airline,2,1,1.0,0.0,
+o4-mini-2025-04-16,airline,5,1,0.0,0.0,
+o4-mini-2025-04-16,airline,11,1,0.0,0.0,
+o4-mini-2025-04-16,airline,27,0,0.0,1.0,
+o4-mini-2025-04-16,airline,8,1,1.0,1.0,
+o4-mini-2025-04-16,airline,17,0,1.0,1.0,
+o4-mini-2025-04-16,airline,19,1,1.0,1.0,
+o4-mini-2025-04-16,airline,21,0,0.0,0.0,
+o4-mini-2025-04-16,airline,26,1,1.0,1.0,
+o4-mini-2025-04-16,airline,33,0,0.0,0.0,
+o4-mini-2025-04-16,airline,15,1,1.0,1.0,
+o4-mini-2025-04-16,airline,30,1,1.0,1.0,
+o4-mini-2025-04-16,airline,22,0,1.0,1.0,
+o4-mini-2025-04-16,airline,24,1,0.0,0.0,
+o4-mini-2025-04-16,airline,14,0,0.0,0.0,
+o4-mini-2025-04-16,airline,46,1,1.0,1.0,
+o4-mini-2025-04-16,airline,9,1,0.0,1.0,
+o4-mini-2025-04-16,airline,17,1,0.0,0.0,
+o4-mini-2025-04-16,airline,40,1,1.0,1.0,
+o4-mini-2025-04-16,airline,39,0,0.0,0.0,
+o4-mini-2025-04-16,airline,12,1,1.0,1.0,
+o4-mini-2025-04-16,airline,20,1,1.0,1.0,
+o4-mini-2025-04-16,airline,23,0,0.0,0.0,
+o4-mini-2025-04-16,airline,48,1,1.0,1.0,
+o4-mini-2025-04-16,airline,25,1,1.0,1.0,
+o4-mini-2025-04-16,airline,37,1,0.0,0.0,
+o4-mini-2025-04-16,airline,37,0,0.0,0.0,
+o4-mini-2025-04-16,airline,3,2,1.0,1.0,
+o4-mini-2025-04-16,airline,1,2,1.0,1.0,
+o4-mini-2025-04-16,airline,0,2,1.0,1.0,
+o4-mini-2025-04-16,airline,22,1,0.0,0.0,
+o4-mini-2025-04-16,airline,39,1,0.0,0.0,
+o4-mini-2025-04-16,airline,49,1,1.0,1.0,
+o4-mini-2025-04-16,airline,47,1,1.0,1.0,
+o4-mini-2025-04-16,airline,42,1,0.0,0.0,
+o4-mini-2025-04-16,airline,31,1,1.0,1.0,
+o4-mini-2025-04-16,airline,34,1,1.0,1.0,
+o4-mini-2025-04-16,airline,10,0,1.0,1.0,
+o4-mini-2025-04-16,airline,21,1,1.0,1.0,
+o4-mini-2025-04-16,airline,29,1,1.0,0.0,
+o4-mini-2025-04-16,airline,14,1,0.0,0.0,
+o4-mini-2025-04-16,airline,45,1,0.0,0.0,
+o4-mini-2025-04-16,airline,32,1,0.0,0.0,
+o4-mini-2025-04-16,airline,6,2,1.0,1.0,
+o4-mini-2025-04-16,airline,33,1,0.0,1.0,
+o4-mini-2025-04-16,airline,44,0,1.0,0.0,
+o4-mini-2025-04-16,airline,10,1,1.0,1.0,
+o4-mini-2025-04-16,airline,31,2,1.0,1.0,
+o4-mini-2025-04-16,airline,36,2,1.0,1.0,
+o4-mini-2025-04-16,airline,38,2,0.0,1.0,
+o4-mini-2025-04-16,airline,14,2,0.0,0.0,
+o4-mini-2025-04-16,airline,43,1,1.0,1.0,
+o4-mini-2025-04-16,airline,27,1,0.0,1.0,
+o4-mini-2025-04-16,airline,19,2,1.0,1.0,
+o4-mini-2025-04-16,airline,26,2,1.0,1.0,
+o4-mini-2025-04-16,airline,2,2,1.0,0.0,
+o4-mini-2025-04-16,airline,28,2,1.0,1.0,
+o4-mini-2025-04-16,airline,16,2,1.0,1.0,
+o4-mini-2025-04-16,airline,4,2,1.0,1.0,
+o4-mini-2025-04-16,airline,12,2,0.0,0.0,
+o4-mini-2025-04-16,airline,20,2,0.0,0.0,
+o4-mini-2025-04-16,airline,11,2,0.0,0.0,
+o4-mini-2025-04-16,airline,40,2,1.0,1.0,
+o4-mini-2025-04-16,airline,46,2,1.0,1.0,
+o4-mini-2025-04-16,airline,9,2,1.0,0.0,
+o4-mini-2025-04-16,airline,7,1,0.0,0.0,
+o4-mini-2025-04-16,airline,32,2,0.0,0.0,
+o4-mini-2025-04-16,airline,35,1,0.0,0.0,
+o4-mini-2025-04-16,airline,23,1,0.0,0.0,
+o4-mini-2025-04-16,airline,7,0,0.0,0.0,
+o4-mini-2025-04-16,airline,0,3,1.0,1.0,
+o4-mini-2025-04-16,airline,8,2,1.0,1.0,
+o4-mini-2025-04-16,airline,49,2,1.0,1.0,
+o4-mini-2025-04-16,airline,30,2,1.0,1.0,
+o4-mini-2025-04-16,airline,15,2,1.0,1.0,
+o4-mini-2025-04-16,airline,41,1,1.0,1.0,
+o4-mini-2025-04-16,airline,7,2,0.0,0.0,
+o4-mini-2025-04-16,airline,37,2,0.0,0.0,
+o4-mini-2025-04-16,airline,5,2,1.0,1.0,
+o4-mini-2025-04-16,airline,48,2,1.0,1.0,
+o4-mini-2025-04-16,airline,43,2,1.0,1.0,
+o4-mini-2025-04-16,airline,25,2,1.0,1.0,
+o4-mini-2025-04-16,airline,13,3,1.0,1.0,
+o4-mini-2025-04-16,airline,7,3,0.0,0.0,
+o4-mini-2025-04-16,airline,44,2,0.0,0.0,
+o4-mini-2025-04-16,airline,42,2,0.0,0.0,
+o4-mini-2025-04-16,airline,3,3,1.0,1.0,
+o4-mini-2025-04-16,airline,22,2,1.0,1.0,
+o4-mini-2025-04-16,airline,5,3,1.0,1.0,
+o4-mini-2025-04-16,airline,4,3,1.0,1.0,
+o4-mini-2025-04-16,airline,34,2,1.0,1.0,
+o4-mini-2025-04-16,airline,47,2,1.0,1.0,
+o4-mini-2025-04-16,airline,41,2,1.0,1.0,
+o4-mini-2025-04-16,airline,33,2,0.0,0.0,
+o4-mini-2025-04-16,airline,10,2,1.0,1.0,
+o4-mini-2025-04-16,airline,6,3,1.0,1.0,
+o4-mini-2025-04-16,airline,24,2,0.0,0.0,
+o4-mini-2025-04-16,airline,2,3,1.0,0.0,
+o4-mini-2025-04-16,airline,27,2,0.0,1.0,
+o4-mini-2025-04-16,airline,45,2,1.0,1.0,
+o4-mini-2025-04-16,airline,17,2,1.0,1.0,
+o4-mini-2025-04-16,airline,9,3,0.0,1.0,
+o4-mini-2025-04-16,airline,11,3,0.0,0.0,
+o4-mini-2025-04-16,airline,29,2,0.0,1.0,
+o4-mini-2025-04-16,airline,16,3,0.0,0.0,
+o4-mini-2025-04-16,airline,14,3,0.0,0.0,
+o4-mini-2025-04-16,airline,44,1,1.0,0.0,
+o4-mini-2025-04-16,airline,15,3,1.0,1.0,
+o4-mini-2025-04-16,airline,8,3,0.0,0.0,
+o4-mini-2025-04-16,airline,23,2,0.0,0.0,
+o4-mini-2025-04-16,airline,1,3,1.0,1.0,
+o4-mini-2025-04-16,airline,35,2,0.0,0.0,
+o4-mini-2025-04-16,airline,18,0,1.0,1.0,
+o4-mini-2025-04-16,airline,13,2,1.0,1.0,
+o4-mini-2025-04-16,airline,10,3,1.0,1.0,
+o4-mini-2025-04-16,airline,12,3,1.0,1.0,
+o4-mini-2025-04-16,airline,21,2,1.0,1.0,
+o4-mini-2025-04-16,airline,39,2,0.0,0.0,
+o4-mini-2025-04-16,airline,18,1,0.0,0.0,
+o4-mini-2025-04-16,airline,18,2,1.0,1.0,
+o4-mini-2025-04-16,airline,38,3,0.0,1.0,
+o4-mini-2025-04-16,airline,46,3,1.0,1.0,
+o4-mini-2025-04-16,airline,36,3,1.0,1.0,
+o4-mini-2025-04-16,airline,48,3,0.0,0.0,
+o4-mini-2025-04-16,airline,49,3,1.0,1.0,
+o4-mini-2025-04-16,airline,40,3,1.0,1.0,
+o4-mini-2025-04-16,airline,26,3,1.0,1.0,
+o4-mini-2025-04-16,airline,28,3,1.0,1.0,
+o4-mini-2025-04-16,airline,37,3,0.0,0.0,
+o4-mini-2025-04-16,airline,47,3,1.0,1.0,
+o4-mini-2025-04-16,airline,19,3,1.0,1.0,
+o4-mini-2025-04-16,airline,25,3,1.0,1.0,
+o4-mini-2025-04-16,airline,31,3,0.0,0.0,
+o4-mini-2025-04-16,airline,45,3,0.0,0.0,
+o4-mini-2025-04-16,airline,22,3,0.0,0.0,
+o4-mini-2025-04-16,airline,16,0,1.0,1.0,
+o4-mini-2025-04-16,airline,32,3,0.0,0.0,
+o4-mini-2025-04-16,airline,30,3,1.0,1.0,
+o4-mini-2025-04-16,airline,44,3,0.0,0.0,
+o4-mini-2025-04-16,airline,34,3,0.0,0.0,
+o4-mini-2025-04-16,airline,43,3,1.0,1.0,
+o4-mini-2025-04-16,airline,20,3,1.0,1.0,
+o4-mini-2025-04-16,airline,18,3,0.0,0.0,
+o4-mini-2025-04-16,airline,27,3,0.0,0.0,
+o4-mini-2025-04-16,airline,17,3,1.0,1.0,
+o4-mini-2025-04-16,airline,41,3,1.0,1.0,
+o4-mini-2025-04-16,airline,42,3,0.0,0.0,
+o4-mini-2025-04-16,airline,35,3,0.0,0.0,
+o4-mini-2025-04-16,airline,24,3,0.0,0.0,
+o4-mini-2025-04-16,airline,21,3,1.0,1.0,
+o4-mini-2025-04-16,airline,29,3,0.0,0.0,
+o4-mini-2025-04-16,airline,33,3,0.0,0.0,
+o4-mini-2025-04-16,airline,39,3,0.0,0.0,
+o4-mini-2025-04-16,airline,23,3,0.0,0.0,
+o4-mini-2025-04-16,retail,40,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,17,0,1.0,1.0,
+o4-mini-2025-04-16,retail,24,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,39,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,44,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,15,0,0.0,0.0,
+o4-mini-2025-04-16,retail,26,0,1.0,1.0,
+o4-mini-2025-04-16,retail,14,0,1.0,1.0,
+o4-mini-2025-04-16,retail,0,0,0.0,0.0,
+o4-mini-2025-04-16,retail,18,0,1.0,0.0,
+o4-mini-2025-04-16,retail,47,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,48,0,1.0,1.0,
+o4-mini-2025-04-16,retail,33,0,0.0,1.0,
+o4-mini-2025-04-16,retail,49,0,1.0,1.0,
+o4-mini-2025-04-16,retail,43,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,10,0,1.0,1.0,
+o4-mini-2025-04-16,retail,25,0,1.0,1.0,
+o4-mini-2025-04-16,retail,12,0,1.0,1.0,
+o4-mini-2025-04-16,retail,38,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,46,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,1,0,1.0,1.0,
+o4-mini-2025-04-16,retail,13,0,1.0,1.0,
+o4-mini-2025-04-16,retail,34,0,1.0,1.0,
+o4-mini-2025-04-16,retail,45,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,50,0,1.0,1.0,
+o4-mini-2025-04-16,retail,6,0,1.0,1.0,
+o4-mini-2025-04-16,retail,11,0,1.0,1.0,
+o4-mini-2025-04-16,retail,16,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,51,0,1.0,1.0,
+o4-mini-2025-04-16,retail,20,0,0.0,0.0,
+o4-mini-2025-04-16,retail,41,0,0.0,0.0,
+o4-mini-2025-04-16,retail,9,0,1.0,1.0,
+o4-mini-2025-04-16,retail,21,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,19,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,5,0,0.0,0.0,
+o4-mini-2025-04-16,retail,65,0,1.0,1.0,
+o4-mini-2025-04-16,retail,7,0,1.0,1.0,
+o4-mini-2025-04-16,retail,60,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,22,0,0.0,0.0,
+o4-mini-2025-04-16,retail,68,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,2,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,35,0,1.0,1.0,
+o4-mini-2025-04-16,retail,32,0,1.0,1.0,
+o4-mini-2025-04-16,retail,30,0,1.0,1.0,
+o4-mini-2025-04-16,retail,4,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,27,0,1.0,1.0,
+o4-mini-2025-04-16,retail,8,0,0.0,0.0,
+o4-mini-2025-04-16,retail,67,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,61,0,1.0,1.0,
+o4-mini-2025-04-16,retail,73,0,1.0,1.0,
+o4-mini-2025-04-16,retail,42,0,1.0,1.0,
+o4-mini-2025-04-16,retail,69,0,1.0,1.0,
+o4-mini-2025-04-16,retail,56,0,1.0,1.0,
+o4-mini-2025-04-16,retail,52,0,1.0,1.0,
+o4-mini-2025-04-16,retail,66,0,0.0,0.0,
+o4-mini-2025-04-16,retail,37,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,36,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,70,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,77,0,1.0,1.0,
+o4-mini-2025-04-16,retail,28,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,31,0,1.0,1.0,
+o4-mini-2025-04-16,retail,59,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,81,0,0.0,0.0,
+o4-mini-2025-04-16,retail,29,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,75,0,1.0,1.0,
+o4-mini-2025-04-16,retail,83,0,0.0,0.0,
+o4-mini-2025-04-16,retail,53,0,1.0,1.0,
+o4-mini-2025-04-16,retail,3,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,62,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,88,0,1.0,1.0,
+o4-mini-2025-04-16,retail,57,0,1.0,1.0,
+o4-mini-2025-04-16,retail,79,0,0.0,0.0,
+o4-mini-2025-04-16,retail,80,0,1.0,1.0,
+o4-mini-2025-04-16,retail,63,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,72,0,0.0,0.0,
+o4-mini-2025-04-16,retail,94,0,0.0,0.0,
+o4-mini-2025-04-16,retail,90,0,1.0,1.0,
+o4-mini-2025-04-16,retail,93,0,0.0,0.0,
+o4-mini-2025-04-16,retail,58,0,1.0,1.0,
+o4-mini-2025-04-16,retail,82,0,0.0,0.0,
+o4-mini-2025-04-16,retail,89,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,23,0,1.0,1.0,
+o4-mini-2025-04-16,retail,92,0,1.0,1.0,
+o4-mini-2025-04-16,retail,64,0,1.0,1.0,
+o4-mini-2025-04-16,retail,84,0,1.0,1.0,
+o4-mini-2025-04-16,retail,85,0,1.0,1.0,
+o4-mini-2025-04-16,retail,108,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,86,0,1.0,1.0,
+o4-mini-2025-04-16,retail,71,0,0.0,0.0,
+o4-mini-2025-04-16,retail,74,0,0.0,0.0,
+o4-mini-2025-04-16,retail,78,0,1.0,1.0,
+o4-mini-2025-04-16,retail,87,0,1.0,1.0,
+o4-mini-2025-04-16,retail,113,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,91,0,1.0,0.0,
+o4-mini-2025-04-16,retail,54,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,97,0,1.0,1.0,
+o4-mini-2025-04-16,retail,95,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,96,0,1.0,1.0,
+o4-mini-2025-04-16,retail,106,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,112,0,0.0,0.0,
+o4-mini-2025-04-16,retail,17,1,1.0,1.0,
+o4-mini-2025-04-16,retail,109,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,1,1,1.0,1.0,
+o4-mini-2025-04-16,retail,55,0,1.0,1.0,
+o4-mini-2025-04-16,retail,15,1,0.0,0.0,
+o4-mini-2025-04-16,retail,13,1,1.0,1.0,
+o4-mini-2025-04-16,retail,5,1,1.0,1.0,
+o4-mini-2025-04-16,retail,12,1,1.0,1.0,
+o4-mini-2025-04-16,retail,6,1,0.0,0.0,
+o4-mini-2025-04-16,retail,11,1,1.0,1.0,
+o4-mini-2025-04-16,retail,2,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,0,1,0.0,0.0,
+o4-mini-2025-04-16,retail,33,1,0.0,0.0,
+o4-mini-2025-04-16,retail,18,1,1.0,0.0,
+o4-mini-2025-04-16,retail,14,1,1.0,1.0,
+o4-mini-2025-04-16,retail,16,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,24,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,26,1,1.0,1.0,
+o4-mini-2025-04-16,retail,101,0,1.0,1.0,
+o4-mini-2025-04-16,retail,105,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,110,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,8,1,1.0,1.0,
+o4-mini-2025-04-16,retail,9,1,1.0,1.0,
+o4-mini-2025-04-16,retail,100,0,0.0,0.0,
+o4-mini-2025-04-16,retail,10,1,1.0,1.0,
+o4-mini-2025-04-16,retail,99,0,0.0,0.0,
+o4-mini-2025-04-16,retail,25,1,1.0,1.0,
+o4-mini-2025-04-16,retail,4,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,98,0,0.0,0.0,
+o4-mini-2025-04-16,retail,7,1,1.0,1.0,
+o4-mini-2025-04-16,retail,3,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,40,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,44,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,22,1,1.0,1.0,
+o4-mini-2025-04-16,retail,43,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,102,0,1.0,1.0,
+o4-mini-2025-04-16,retail,19,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,57,1,1.0,1.0,
+o4-mini-2025-04-16,retail,39,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,104,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,51,1,1.0,1.0,
+o4-mini-2025-04-16,retail,76,0,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,32,1,1.0,1.0,
+o4-mini-2025-04-16,retail,60,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,61,1,1.0,1.0,
+o4-mini-2025-04-16,retail,31,1,1.0,1.0,
+o4-mini-2025-04-16,retail,34,1,0.0,1.0,
+o4-mini-2025-04-16,retail,67,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,29,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,68,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,28,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,65,1,1.0,1.0,
+o4-mini-2025-04-16,retail,27,1,0.0,0.0,
+o4-mini-2025-04-16,retail,50,1,1.0,1.0,
+o4-mini-2025-04-16,retail,48,1,1.0,1.0,
+o4-mini-2025-04-16,retail,49,1,1.0,1.0,
+o4-mini-2025-04-16,retail,52,1,1.0,1.0,
+o4-mini-2025-04-16,retail,21,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,111,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,41,1,0.0,0.0,
+o4-mini-2025-04-16,retail,59,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,46,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,47,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,56,1,1.0,1.0,
+o4-mini-2025-04-16,retail,73,1,1.0,1.0,
+o4-mini-2025-04-16,retail,20,1,0.0,0.0,
+o4-mini-2025-04-16,retail,30,1,1.0,1.0,
+o4-mini-2025-04-16,retail,42,1,1.0,1.0,
+o4-mini-2025-04-16,retail,69,1,0.0,0.0,
+o4-mini-2025-04-16,retail,107,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,103,0,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,45,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,79,1,0.0,0.0,
+o4-mini-2025-04-16,retail,75,1,1.0,1.0,
+o4-mini-2025-04-16,retail,35,1,1.0,1.0,
+o4-mini-2025-04-16,retail,77,1,1.0,1.0,
+o4-mini-2025-04-16,retail,38,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,83,1,0.0,0.0,
+o4-mini-2025-04-16,retail,64,1,1.0,1.0,
+o4-mini-2025-04-16,retail,72,1,0.0,0.0,
+o4-mini-2025-04-16,retail,70,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,80,1,1.0,1.0,
+o4-mini-2025-04-16,retail,53,1,1.0,1.0,
+o4-mini-2025-04-16,retail,58,1,1.0,1.0,
+o4-mini-2025-04-16,retail,36,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,63,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,85,1,1.0,1.0,
+o4-mini-2025-04-16,retail,55,1,1.0,1.0,
+o4-mini-2025-04-16,retail,37,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,78,1,1.0,1.0,
+o4-mini-2025-04-16,retail,23,1,1.0,1.0,
+o4-mini-2025-04-16,retail,81,1,1.0,1.0,
+o4-mini-2025-04-16,retail,62,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,82,1,1.0,1.0,
+o4-mini-2025-04-16,retail,94,1,1.0,1.0,
+o4-mini-2025-04-16,retail,90,1,1.0,1.0,
+o4-mini-2025-04-16,retail,88,1,1.0,1.0,
+o4-mini-2025-04-16,retail,89,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,106,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,92,1,1.0,1.0,
+o4-mini-2025-04-16,retail,66,1,1.0,1.0,
+o4-mini-2025-04-16,retail,93,1,0.0,0.0,
+o4-mini-2025-04-16,retail,71,1,0.0,0.0,
+o4-mini-2025-04-16,retail,87,1,1.0,1.0,
+o4-mini-2025-04-16,retail,86,1,0.0,0.0,
+o4-mini-2025-04-16,retail,54,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,91,1,1.0,0.0,
+o4-mini-2025-04-16,retail,95,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,74,1,0.0,0.0,
+o4-mini-2025-04-16,retail,84,1,1.0,1.0,
+o4-mini-2025-04-16,retail,113,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,97,1,1.0,1.0,
+o4-mini-2025-04-16,retail,0,2,1.0,1.0,
+o4-mini-2025-04-16,retail,15,2,1.0,1.0,
+o4-mini-2025-04-16,retail,17,2,1.0,1.0,
+o4-mini-2025-04-16,retail,108,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,76,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,10,2,1.0,1.0,
+o4-mini-2025-04-16,retail,5,2,1.0,1.0,
+o4-mini-2025-04-16,retail,12,2,1.0,1.0,
+o4-mini-2025-04-16,retail,8,2,1.0,1.0,
+o4-mini-2025-04-16,retail,6,2,1.0,1.0,
+o4-mini-2025-04-16,retail,1,2,1.0,1.0,
+o4-mini-2025-04-16,retail,100,1,0.0,0.0,
+o4-mini-2025-04-16,retail,105,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,18,2,1.0,0.0,
+o4-mini-2025-04-16,retail,110,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,13,2,1.0,1.0,
+o4-mini-2025-04-16,retail,14,2,1.0,1.0,
+o4-mini-2025-04-16,retail,104,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,16,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,2,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,32,2,0.0,0.0,
+o4-mini-2025-04-16,retail,26,2,1.0,1.0,
+o4-mini-2025-04-16,retail,11,2,1.0,1.0,
+o4-mini-2025-04-16,retail,96,1,1.0,1.0,
+o4-mini-2025-04-16,retail,109,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,25,2,1.0,1.0,
+o4-mini-2025-04-16,retail,33,2,0.0,0.0,
+o4-mini-2025-04-16,retail,50,2,1.0,1.0,
+o4-mini-2025-04-16,retail,102,1,1.0,1.0,
+o4-mini-2025-04-16,retail,7,2,1.0,1.0,
+o4-mini-2025-04-16,retail,3,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,98,1,0.0,0.0,
+o4-mini-2025-04-16,retail,24,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,101,1,1.0,1.0,
+o4-mini-2025-04-16,retail,22,2,1.0,1.0,
+o4-mini-2025-04-16,retail,9,2,1.0,1.0,
+o4-mini-2025-04-16,retail,107,1,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,34,2,0.0,0.0,
+o4-mini-2025-04-16,retail,40,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,44,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,51,2,1.0,1.0,
+o4-mini-2025-04-16,retail,99,1,1.0,1.0,
+o4-mini-2025-04-16,retail,48,2,1.0,1.0,
+o4-mini-2025-04-16,retail,112,1,1.0,1.0,
+o4-mini-2025-04-16,retail,31,2,0.0,0.0,
+o4-mini-2025-04-16,retail,39,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,43,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,60,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,61,2,1.0,1.0,
+o4-mini-2025-04-16,retail,57,2,1.0,1.0,
+o4-mini-2025-04-16,retail,103,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,46,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,28,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,38,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,67,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,45,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,53,2,1.0,1.0,
+o4-mini-2025-04-16,retail,68,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,47,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,4,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,65,2,1.0,1.0,
+o4-mini-2025-04-16,retail,111,1,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,52,2,1.0,1.0,
+o4-mini-2025-04-16,retail,19,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,59,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,27,2,0.0,0.0,
+o4-mini-2025-04-16,retail,56,2,0.0,0.0,
+o4-mini-2025-04-16,retail,20,2,0.0,0.0,
+o4-mini-2025-04-16,retail,21,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,73,2,1.0,1.0,
+o4-mini-2025-04-16,retail,29,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,49,2,1.0,1.0,
+o4-mini-2025-04-16,retail,70,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,64,2,0.0,0.0,
+o4-mini-2025-04-16,retail,75,2,1.0,1.0,
+o4-mini-2025-04-16,retail,77,2,0.0,0.0,
+o4-mini-2025-04-16,retail,66,2,1.0,1.0,
+o4-mini-2025-04-16,retail,35,2,1.0,1.0,
+o4-mini-2025-04-16,retail,62,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,42,2,1.0,1.0,
+o4-mini-2025-04-16,retail,41,2,0.0,0.0,
+o4-mini-2025-04-16,retail,58,2,1.0,1.0,
+o4-mini-2025-04-16,retail,63,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,55,2,1.0,1.0,
+o4-mini-2025-04-16,retail,79,2,0.0,0.0,
+o4-mini-2025-04-16,retail,54,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,72,2,0.0,0.0,
+o4-mini-2025-04-16,retail,81,2,0.0,0.0,
+o4-mini-2025-04-16,retail,71,2,0.0,0.0,
+o4-mini-2025-04-16,retail,30,2,1.0,1.0,
+o4-mini-2025-04-16,retail,83,2,1.0,1.0,
+o4-mini-2025-04-16,retail,78,2,1.0,1.0,
+o4-mini-2025-04-16,retail,23,2,0.0,0.0,
+o4-mini-2025-04-16,retail,37,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,80,2,1.0,1.0,
+o4-mini-2025-04-16,retail,85,2,1.0,1.0,
+o4-mini-2025-04-16,retail,69,2,1.0,1.0,
+o4-mini-2025-04-16,retail,87,2,0.0,0.0,
+o4-mini-2025-04-16,retail,90,2,1.0,1.0,
+o4-mini-2025-04-16,retail,36,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,89,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,74,2,1.0,1.0,
+o4-mini-2025-04-16,retail,91,2,1.0,0.0,
+o4-mini-2025-04-16,retail,92,2,1.0,1.0,
+o4-mini-2025-04-16,retail,88,2,1.0,1.0,
+o4-mini-2025-04-16,retail,93,2,1.0,1.0,
+o4-mini-2025-04-16,retail,108,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,97,2,1.0,1.0,
+o4-mini-2025-04-16,retail,95,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,113,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,94,2,1.0,1.0,
+o4-mini-2025-04-16,retail,17,3,1.0,1.0,
+o4-mini-2025-04-16,retail,84,2,1.0,1.0,
+o4-mini-2025-04-16,retail,107,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,14,3,0.0,0.0,
+o4-mini-2025-04-16,retail,11,3,1.0,1.0,
+o4-mini-2025-04-16,retail,12,3,1.0,1.0,
+o4-mini-2025-04-16,retail,96,2,1.0,1.0,
+o4-mini-2025-04-16,retail,0,3,1.0,1.0,
+o4-mini-2025-04-16,retail,82,2,0.0,0.0,
+o4-mini-2025-04-16,retail,1,3,1.0,1.0,
+o4-mini-2025-04-16,retail,86,2,1.0,1.0,
+o4-mini-2025-04-16,retail,106,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,10,3,1.0,1.0,
+o4-mini-2025-04-16,retail,13,3,1.0,1.0,
+o4-mini-2025-04-16,retail,76,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,109,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,7,3,0.0,0.0,
+o4-mini-2025-04-16,retail,5,3,1.0,1.0,
+o4-mini-2025-04-16,retail,105,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,2,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,15,3,0.0,0.0,
+o4-mini-2025-04-16,retail,101,2,1.0,1.0,
+o4-mini-2025-04-16,retail,6,3,1.0,1.0,
+o4-mini-2025-04-16,retail,16,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,18,3,1.0,0.0,
+o4-mini-2025-04-16,retail,102,2,1.0,1.0,
+o4-mini-2025-04-16,retail,9,3,1.0,1.0,
+o4-mini-2025-04-16,retail,110,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,24,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,8,3,0.0,0.0,
+o4-mini-2025-04-16,retail,26,3,1.0,1.0,
+o4-mini-2025-04-16,retail,50,3,1.0,1.0,
+o4-mini-2025-04-16,retail,100,2,0.0,0.0,
+o4-mini-2025-04-16,retail,21,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,98,2,0.0,0.0,
+o4-mini-2025-04-16,retail,25,3,1.0,1.0,
+o4-mini-2025-04-16,retail,62,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,40,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,19,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,34,3,0.0,1.0,
+o4-mini-2025-04-16,retail,112,2,0.0,0.0,
+o4-mini-2025-04-16,retail,57,3,1.0,1.0,
+o4-mini-2025-04-16,retail,44,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,104,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,60,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,3,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,38,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,22,3,1.0,1.0,
+o4-mini-2025-04-16,retail,47,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,111,2,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,65,3,1.0,1.0,
+o4-mini-2025-04-16,retail,4,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,61,3,1.0,1.0,
+o4-mini-2025-04-16,retail,20,3,0.0,0.0,
+o4-mini-2025-04-16,retail,39,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,48,3,1.0,1.0,
+o4-mini-2025-04-16,retail,51,3,1.0,1.0,
+o4-mini-2025-04-16,retail,41,3,0.0,0.0,
+o4-mini-2025-04-16,retail,103,2,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,43,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,68,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,53,3,1.0,1.0,
+o4-mini-2025-04-16,retail,67,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,49,3,1.0,1.0,
+o4-mini-2025-04-16,retail,33,3,0.0,0.0,
+o4-mini-2025-04-16,retail,52,3,1.0,1.0,
+o4-mini-2025-04-16,retail,31,3,1.0,1.0,
+o4-mini-2025-04-16,retail,46,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,99,2,1.0,1.0,
+o4-mini-2025-04-16,retail,56,3,1.0,1.0,
+o4-mini-2025-04-16,retail,73,3,1.0,1.0,
+o4-mini-2025-04-16,retail,36,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,42,3,1.0,1.0,
+o4-mini-2025-04-16,retail,23,3,1.0,1.0,
+o4-mini-2025-04-16,retail,59,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,32,3,1.0,1.0,
+o4-mini-2025-04-16,retail,66,3,0.0,0.0,
+o4-mini-2025-04-16,retail,75,3,1.0,1.0,
+o4-mini-2025-04-16,retail,64,3,1.0,1.0,
+o4-mini-2025-04-16,retail,77,3,1.0,1.0,
+o4-mini-2025-04-16,retail,58,3,1.0,1.0,
+o4-mini-2025-04-16,retail,55,3,1.0,1.0,
+o4-mini-2025-04-16,retail,35,3,1.0,1.0,
+o4-mini-2025-04-16,retail,63,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,27,3,1.0,1.0,
+o4-mini-2025-04-16,retail,45,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,71,3,0.0,0.0,
+o4-mini-2025-04-16,retail,81,3,0.0,0.0,
+o4-mini-2025-04-16,retail,28,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,29,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,85,3,1.0,1.0,
+o4-mini-2025-04-16,retail,69,3,0.0,0.0,
+o4-mini-2025-04-16,retail,92,3,0.0,0.0,
+o4-mini-2025-04-16,retail,30,3,1.0,1.0,
+o4-mini-2025-04-16,retail,70,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,90,3,1.0,1.0,
+o4-mini-2025-04-16,retail,88,3,1.0,1.0,
+o4-mini-2025-04-16,retail,37,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,89,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,78,3,1.0,1.0,
+o4-mini-2025-04-16,retail,83,3,0.0,0.0,
+o4-mini-2025-04-16,retail,93,3,0.0,0.0,
+o4-mini-2025-04-16,retail,94,3,0.0,0.0,
+o4-mini-2025-04-16,retail,74,3,0.0,0.0,
+o4-mini-2025-04-16,retail,84,3,1.0,1.0,
+o4-mini-2025-04-16,retail,72,3,0.0,0.0,
+o4-mini-2025-04-16,retail,80,3,1.0,1.0,
+o4-mini-2025-04-16,retail,82,3,1.0,1.0,
+o4-mini-2025-04-16,retail,96,3,1.0,1.0,
+o4-mini-2025-04-16,retail,87,3,1.0,1.0,
+o4-mini-2025-04-16,retail,54,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,97,3,1.0,1.0,
+o4-mini-2025-04-16,retail,91,3,1.0,0.0,
+o4-mini-2025-04-16,retail,113,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,95,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,106,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,86,3,1.0,1.0,
+o4-mini-2025-04-16,retail,108,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,79,3,0.0,0.0,
+o4-mini-2025-04-16,retail,105,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,109,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,107,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,112,3,0.0,0.0,
+o4-mini-2025-04-16,retail,76,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,110,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,100,3,0.0,0.0,
+o4-mini-2025-04-16,retail,101,3,1.0,1.0,
+o4-mini-2025-04-16,retail,104,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,99,3,1.0,1.0,
+o4-mini-2025-04-16,retail,111,3,1.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred
+o4-mini-2025-04-16,retail,102,3,0.0,0.0,
+o4-mini-2025-04-16,retail,98,3,0.0,0.0,
+o4-mini-2025-04-16,retail,103,3,0.0,,InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Missing cred

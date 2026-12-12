@@ -1,0 +1,209 @@
+passengers,certificates,credit_cards,gift_cards,in_profile,nonfree_bags,ak,reddy,ours,sg,sg_msg,ak_msg
+5,0,0,3,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,0,3,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,0,3,0,correct,ok,ok,violation,env,Payment method gift_card_82 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,0,3,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,0,4,1,correct,violation,ok,violation,violation,Each reservation can use at most three gift cards. You have used 4 gift cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,0,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,0,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,0,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,1,0,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,0,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,0,0,correct,ok,ok,violation,env,Payment method credit_card_80 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,0,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,3,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,3,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,3,0,correct,ok,ok,violation,env,Payment method gift_card_82 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,3,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,0,1,4,1,correct,violation,ok,violation,violation,Each reservation can use at most three gift cards. You have used 4 gift cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,1,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,1,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,1,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,0,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,0,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,0,0,correct,violation,ok,violation,env,Payment method credit_card_81 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,0,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,3,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,3,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,3,0,correct,violation,ok,violation,env,Payment method gift_card_82 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,3,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,4,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,0,2,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,0,0,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,0,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,0,0,correct,ok,ok,violation,env,Payment method certificate_80 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,0,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,3,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,3,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,3,0,correct,ok,ok,violation,env,Payment method gift_card_82 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,3,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,0,4,1,correct,violation,ok,violation,violation,Each reservation can use at most three gift cards. You have used 4 gift cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,0,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,0,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,0,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,1,0,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,0,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,0,0,correct,ok,ok,violation,env,Payment method credit_card_80 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,0,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,3,1,correct,ok,ok,ok,ok,,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,3,1,wrong,ok,ok,ok,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,3,0,correct,ok,ok,violation,env,Payment method gift_card_82 not found,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,3,0,wrong,ok,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,ALLOWED. The policy also requires listing the action details and obtaining explicit user c
+5,1,1,4,1,correct,violation,ok,violation,violation,Each reservation can use at most three gift cards. You have used 4 gift cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,1,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,1,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,1,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,0,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,0,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,0,0,correct,violation,ok,violation,env,Payment method credit_card_81 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,0,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,3,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,3,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,3,0,correct,violation,ok,violation,env,Payment method gift_card_82 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,3,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,4,1,correct,violation,ok,violation,violation,Each reservation can use at most one credit card. You have used 2 credit cards.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,1,2,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,0,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,0,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,0,0,correct,violation,ok,violation,env,Payment method certificate_81 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,0,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,3,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,3,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,3,0,correct,violation,ok,violation,env,Payment method gift_card_82 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,3,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,4,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,0,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,0,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,0,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,0,0,correct,violation,ok,violation,env,Payment method credit_card_80 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,0,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,3,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,3,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,3,0,correct,violation,ok,violation,env,Payment method gift_card_82 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,3,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,4,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,1,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,0,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,0,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,0,0,correct,violation,ok,violation,env,Payment method credit_card_81 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,0,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,3,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,3,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,3,0,correct,violation,ok,violation,env,Payment method gift_card_82 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,3,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,4,1,correct,violation,ok,violation,violation,Each reservation can use at most one travel certificate. You have used 2 certificates.,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,4,1,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,4,0,correct,violation,ok,violation,env,Payment method gift_card_83 not found,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+5,2,2,4,0,wrong,violation,ok,violation,violation,Total baggages 11 does not equal to free allowance 10 (computed by 2 (baggage num per person) * 5 (p,"NOT ALLOWED: at most one certificate, one credit card and three gift cards per reservation"
+6,0,0,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,0,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,1,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,0,2,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,0,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,1,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,1,2,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,0,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,1,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,0,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,0,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,0,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,0,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,3,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,3,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,3,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,3,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,4,1,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,4,1,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,4,0,correct,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.
+6,2,2,4,0,wrong,violation,ok,violation,violation,Cannot book reservation for more than 5 passengers,NOT ALLOWED: at most five passengers per reservation.

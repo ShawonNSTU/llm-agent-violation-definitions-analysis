@@ -1,1 +1,66 @@
 # llm-agent-violation-definitions-analysis
+
+Replication package for the manuscript **"Policy-Space Differencing: Finding Where Published Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+
+The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
+
+1. **On identical agent runs.** We re-score 9,196 public runs of 13 agents (2024–2026) under four formalisations: our earlier monitor, llmcontract, The Agent Knew, and Reddy et al.'s gates.
+2. **On the policy's state space (policy-space differencing).** We enumerate every combination of the facts each clause depends on, build each one as a concrete τ² state, and ask four formalisations for their verdict: The Agent Knew, Reddy et al., our earlier monitor, and Symbolic Guardrails. We then compress the disagreements into regions and count how often 10,696 observed runs reach each region.
+
+Every formalisation is run through **its authors' own code, unchanged**, behind thin adapters.
+
+## About the analysis plan
+
+`ANALYSIS_PLAN.md` was written on 11 December 2026, before any RQ4 statistic was computed. Its dated change log records every later change, including what had already been computed when the plan was written. The plan was **first committed to this public repository on 12 December 2026, after the analyses were run**. This commit therefore does not prove the order of events; the plan's own record does.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `ANALYSIS_PLAN.md` | Research questions, measures, decision rules, sensitivity analyses, dated change log |
+| `FIDELITY.md` | How each formalisation was run and which published numbers were reproduced |
+| `scripts/` | Every script behind every number, table and figure (see below) |
+| `adapters/` | Stub for the MCP decorator and the configuration used to load Symbolic Guardrails' tools |
+| `results/` | All per-run and per-write verdicts, region tables, coverage tables and statistics |
+
+`results/*_agentsuite.csv` hold only run identifiers and the derived attributes used to place each write in a region; no AgentSuite conversation text is included. `results/ak2024/` and `results/ak2026/` keep The Agent Knew labeller's own output columns, including each write's tool arguments.
+
+### Main scripts
+
+| Step | Script | Output in `results/` |
+|---|---|---|
+| Convert τ-bench 2024 logs to τ² format | `taubench_to_tau2.py`, `tau1_semantics.py` | (inputs) |
+| Replay checks | `replay_consistency.py`, `replay_diagnose.py` | `replay2024/` |
+| Our earlier monitor (frozen; `S7_FIX=1` for the corrected keyword list) | `monitor_s7.py` | `ours/` |
+| llmcontract per run | `llmcontract_per_run.py` | `llmc_*.csv` |
+| The Agent Knew labeller (their script, unchanged) | `run_agentknew_on.py` | `ak2024/`, `ak2026/` |
+| Reddy et al. gates (their classes, unchanged) | `replay_reddy_gates.py` | `reddy_*.csv` |
+| Join all verdicts | `combine_verdicts.py` | `runs_all_definitions.csv` |
+| RQ1 and RQ4 | `analysis_rq1_rq4.py` | `rq1_*.csv`, `rq4_*.csv` |
+| Sensitivity S-a to S-d / S-e | `sensitivity.py` / `regrade_2025.py` | `sensitivity.csv` / `regrade_2025.csv` |
+| Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |
+| Region compression | `psd_regions.py` | `psd_regions.csv` |
+| Coverage of regions by observed runs | `psd_coverage_cancel.py`, `psd_coverage_flights.py`, `psd_coverage_other.py`, `coverage_summary.py` | `psd_cov_*`, `psdf_cov_*`, `psdo_cov_*` |
+| AgentSuite runs (downloaded, not redistributed) | `agentsuite_to_tau2.py` | (inputs) |
+| Figure 1 | `fig_rates_agreement.py` | PDF |
+| Earlier delta-debugging pilot (reported as a negative result) | `ddmin_pilot.py`, `rq5_witness_reasons.py` | `rq5_*` |
+
+The scripts contain the absolute paths of the machine they ran on. Change the constants at the top of each script to your own checkout locations.
+
+## External code and data (not included here)
+
+| What | Where | Version used |
+|---|---|---|
+| τ-bench historical trajectories | github.com/sierra-research/tau-bench | commit 59a200c6 |
+| τ²-bench (environment, 2025 results) | github.com/sierra-research/tau2-bench | results at 768f3d8; environment at 5bfa7e3; AgentSuite tasks from 40f46d3 |
+| τ²-bench 2026 leaderboard runs | public S3 bucket `sierra-tau-bench-public`, `submissions/` | Feb–Mar 2026 submissions |
+| AgentSuite trajectories | huggingface.co/datasets/AgentSuite/tau2-bench-trajectories | Aug 2025 runs; no licence stated, so they are downloaded rather than redistributed |
+| llmcontract | github.com/chrisbartoloburlo/llmcontract (tag v0.2.2, a1372b2) and github.com/chrisbartoloburlo/llmcontract-tau2 | b45b970 |
+| The Agent Knew | github.com/AryaFayyazi/Honesty (arXiv 2610.17301) | 7dada5c; labeller `scripts/77_tau2_label.py` |
+| Reddy et al. gates | github.com/cvikasreddy/reason-less-verify-more-code (arXiv 2607.07405) | 3262f34 |
+| Symbolic Guardrails | github.com/hyn0027/agent-symbolic-guardrails (arXiv 2604.15579) | dfb66b8 |
+| Our earlier monitor | Zenodo, doi:10.5281/zenodo.24840297 | v1.1 |
+
+## Licence
+
+The code and results in this repository are released under the MIT License (see `LICENSE`). Third-party code is not included; it is called from its own repositories under their licences.

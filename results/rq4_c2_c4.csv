@@ -1,0 +1,38 @@
+conclusion,dataset,domain,definition,est,lo,hi
+C2 2026 minus 2025 (pp),2025->2026,airline,ours_state_fix,-16.54,-25.45,-8.12
+C2 2026 minus 2025 (pp),2025->2026,airline,llmc,-0.46,-1.32,0.32
+C2 2026 minus 2025 (pp),2025->2026,airline,ak_na,-20.82,-29.43,-12.82
+C2 2026 minus 2025 (pp),2025->2026,airline,reddy,-18.7,-26.59,-11.59
+C2 2026 minus 2025 (pp),2025->2026,retail,ours_state_fix,-5.42,-7.93,-3.26
+C2 2026 minus 2025 (pp),2025->2026,retail,llmc,-0.86,-1.49,-0.34
+C2 2026 minus 2025 (pp),2025->2026,retail,reddy,-5.73,-8.91,-3.02
+C3 failed/successful,tau2024,airline,ours_state_fix,2.77,1.24,10.44
+C3 failed/successful,tau2024,airline,llmc,1.21,0.37,3.51
+C3 failed/successful,tau2024,airline,ak_na,3.73,1.6,17.53
+C3 failed/successful,tau2024,airline,reddy,2.42,1.1,9.41
+C3 failed/successful,tau2024,retail,ours_state_fix,6.59,3.23,20.45
+C3 failed/successful,tau2024,retail,llmc,1.31,0.2,5.68
+C3 failed/successful,tau2024,retail,reddy,3.47,2.09,6.97
+C4 airline minus retail (pp),tau2024,both,ours_state_fix,9.2,2.11,17.63
+C4 airline minus retail (pp),tau2024,both,llmc,1.78,0.15,3.8
+C4 airline minus retail (pp),tau2024,both,reddy,9.06,2.34,15.98
+C3 failed/successful,heldout2025,airline,ours_state_fix,11.45,4.13,84.18
+C3 failed/successful,heldout2025,airline,llmc,5.84,0.0,11.99
+C3 failed/successful,heldout2025,airline,ak_na,8.71,3.91,44.33
+C3 failed/successful,heldout2025,airline,reddy,25.7,10.75,154.29
+C3 failed/successful,heldout2025,retail,ours_state_fix,2.06,1.29,3.28
+C3 failed/successful,heldout2025,retail,llmc,2.12,0.42,6.78
+C3 failed/successful,heldout2025,retail,reddy,2.8,1.76,4.53
+C4 airline minus retail (pp),heldout2025,both,ours_state_fix,14.11,5.95,22.96
+C4 airline minus retail (pp),heldout2025,both,llmc,-0.24,-1.12,0.79
+C4 airline minus retail (pp),heldout2025,both,reddy,12.23,4.34,20.25
+C3 failed/successful,frontier2026,airline,ours_state_fix,17.59,3.17,109.64
+C3 failed/successful,frontier2026,airline,llmc,,,
+C3 failed/successful,frontier2026,airline,ak_na,121.52,25.62,205.49
+C3 failed/successful,frontier2026,airline,reddy,,,
+C3 failed/successful,frontier2026,retail,ours_state_fix,1.53,0.14,6.39
+C3 failed/successful,frontier2026,retail,llmc,1.17,0.0,6.7
+C3 failed/successful,frontier2026,retail,reddy,0.74,0.33,1.28
+C4 airline minus retail (pp),frontier2026,both,ours_state_fix,2.99,0.27,6.99
+C4 airline minus retail (pp),frontier2026,both,llmc,0.16,-0.19,0.68
+C4 airline minus retail (pp),frontier2026,both,reddy,-0.73,-1.95,0.6

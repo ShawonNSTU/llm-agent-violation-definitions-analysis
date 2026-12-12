@@ -1,0 +1,7 @@
+dataset,domain,runs,ours_state,llmc,ak_na,ak_na_cond,reddy
+frontier2026,airline,1400.0,5.1,0.3,2.4,8.1,1.4
+frontier2026,retail,3192.0,0.7,0.1,,,2.2
+heldout2025,airline,800.0,21.8,0.8,23.2,33.6,20.1
+heldout2025,retail,1824.0,6.1,1.0,,,7.9
+tau2024,airline,600.0,16.7,2.5,19.7,28.7,16.7
+tau2024,retail,1380.0,6.3,0.7,,,7.6
