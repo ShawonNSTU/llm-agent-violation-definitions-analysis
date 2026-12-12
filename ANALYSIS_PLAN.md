@@ -221,3 +221,8 @@ These are computed with the same task bootstrap.
   - **Kendall's τ with task-bootstrap intervals** for C1 and C5 (`out/rq4_c1_rankings.csv`, `out/rq4_c5_rankings.csv`); agreement now also computed for the pair The Agent Knew–llmcontract.
   - **S-e results** written to `out/sensitivity_se.csv` by `scripts/sensitivity_se.py`.
   - **Correction:** "43 agent configurations" in the earlier draft is 42 (29 of the 30 AgentSuite configurations attempt a cancellation).
+
+- **2026-12-13, second internal review:**
+  - `scripts/review_round2.py` → `out/review_round2.csv`: disagreeing states split into differences of meaning and missing rules; per formalisation, states that contradict the author's verdicts and how many no observed write reaches; Kendall's tau-b between two bootstrap replicates of the same formalisation (chance baseline for C1); overlap of flagged runs (2026 airline: 67 by one formalisation, 0 by two, 13 by three).
+  - `scripts/psd_probe_cancel_ext.py` → `out/psd_cancel_ext.csv`: cancellation clause with finer values (booking age 2 / 23.9 / 24.1 / 72 h; airline cancelled none / one / all flights), 480 states; no new region.
+  - Author's adjudication of all 17 regions recorded in `results/adjudication.csv` (no second rater).

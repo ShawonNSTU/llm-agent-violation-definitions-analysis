@@ -1,0 +1,36 @@
+analysis,clause,states,disagreeing,no_rule,meaning,formalisation,never_reached,share,median,p025,p25,one,two,three,ours,ak,reddy,wrong
+meaning vs no rule,cancellation,192.0,16.0,0.0,16.0,,,,,,,,,,,,,
+meaning vs no rule,flight change,96.0,54.0,45.0,9.0,,,,,,,,,,,,,
+meaning vs no rule,baggage,316.0,164.0,161.0,3.0,,,,,,,,,,,,,
+meaning vs no rule,booking,208.0,201.0,187.0,14.0,,,,,,,,,,,,,
+meaning vs no rule,retail,182.0,9.0,3.0,6.0,,,,,,,,,,,,,
+never reached,cancellation,,16.0,,,ak,8.0,0.5,,,,,,,,,,
+never reached,cancellation,,16.0,,,reddy,8.0,0.5,,,,,,,,,,
+never reached,cancellation,,16.0,,,ours,8.0,0.5,,,,,,,,,,
+never reached,cancellation,,16.0,,,sg,8.0,0.5,,,,,,,,,,
+never reached,flight change,,54.0,,,ak,32.0,0.59,,,,,,,,,,
+never reached,flight change,,54.0,,,reddy_all,32.0,0.59,,,,,,,,,,
+never reached,flight change,,54.0,,,ours,32.0,0.59,,,,,,,,,,
+never reached,flight change,,54.0,,,sg,32.0,0.59,,,,,,,,,,
+never reached,retail,,9.0,,,reddy,1.0,0.11,,,,,,,,,,
+never reached,retail,,9.0,,,ours,1.0,0.11,,,,,,,,,,
+tau-b within formalisation,airline,,,,,ours_state_fix,,,0.69,0.22,0.54,,,,,,,
+tau-b within formalisation,airline,,,,,ak_na,,,0.58,0.06,0.39,,,,,,,
+tau-b within formalisation,airline,,,,,reddy,,,0.69,0.19,0.53,,,,,,,
+tau-b within formalisation,retail,,,,,ours_state_fix,,,0.81,0.34,0.7,,,,,,,
+tau-b within formalisation,retail,,,,,reddy,,,0.9,0.63,0.82,,,,,,,
+2026 airline flagged by k of 3,airline,,,,,,,,,,,67.0,0.0,13.0,52.0,34.0,20.0,
+wrong states never reached,cancellation,,,,,ak,0.0,,,,,,,,,,,0.0
+wrong states never reached,cancellation,,,,,reddy,8.0,0.67,,,,,,,,,,12.0
+wrong states never reached,cancellation,,,,,ours,0.0,,,,,,,,,,,0.0
+wrong states never reached,cancellation,,,,,sg,0.0,,,,,,,,,,,0.0
+wrong states never reached,flight change,,,,,ak,0.0,,,,,,,,,,,0.0
+wrong states never reached,flight change,,,,,reddy,2.0,0.22,,,,,,,,,,9.0
+wrong states never reached,flight change,,,,,ours,32.0,0.59,,,,,,,,,,54.0
+wrong states never reached,flight change,,,,,sg,0.0,,,,,,,,,,,0.0
+wrong states never reached,retail,,,,,reddy,0.0,0.0,,,,,,,,,,2.0
+wrong states never reached,retail,,,,,ours,1.0,0.14,,,,,,,,,,7.0
+wrong states never reached,all three,,,,,ak,0.0,,,,,,,,,,,0.0
+wrong states never reached,all three,,,,,ours,33.0,0.54,,,,,,,,,,61.0
+wrong states never reached,all three,,,,,reddy,10.0,0.43,,,,,,,,,,23.0
+wrong states never reached,all three,,,,,sg,0.0,,,,,,,,,,,0.0
