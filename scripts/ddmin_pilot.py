@@ -13,7 +13,7 @@ Usage:
 import os, sys, json, copy, random, importlib.util, glob, time
 from pathlib import Path
 
-os.environ["S7_FIX"] = "1"
+os.environ.setdefault("S7_FIX", "1")  # S7_FIX="" runs the frozen keyword list
 os.environ["AIR_DB"] = "/home/claude/ext_repro/tau2-bench/data/tau2/domains/airline/db.json"
 RES = "/home/claude/ext_repro/tau2-bench/data/tau2/results/final"
 REDDY = "/home/claude/ext_repro/reason-less-verify-more-code"
