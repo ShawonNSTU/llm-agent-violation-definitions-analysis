@@ -1,0 +1,38 @@
+region,clause,formalisations,verdicts,states,condition,assigned_class
+G01,cancellation,ak/reddy/ours/sg,conditional/ok/ok/ok,4,flown=0; within24=0; airline_cancelled=0; cabin=basic_economy|economy; insurance=yes; reason=sick|unwell,C2
+G02,cancellation,ak/reddy/ours/sg,conditional/ok/violation/violation,4,flown=0; within24=0; airline_cancelled=0; cabin=basic_economy|economy; insurance=yes; reason=none|plans,C3
+G03,cancellation,ak/reddy/ours/sg,ok/violation/ok/ok,8,flown=0; within24=0; airline_cancelled=1; cabin=basic_economy|economy; insurance=no,C1
+G04,flight_change,ak/reddy_all/ours/sg,violation/ok/ok/violation,2,cabin=basic_economy; cabin_change=1; change=date; flown=0,F1
+G05,flight_change,ak/reddy_all/ours/sg,violation/ok/ok/violation,3,trip=round_trip; cabin_change=1; change=dest; flown=0,F2
+G06,flight_change,ak/reddy_all/ours/sg,violation/ok/ok/violation,4,trip=round_trip; cabin=business|economy; change=dest; flown=0,F2
+G07,flight_change,ak/reddy_all/ours/sg,violation/ok/ok/violation,4,trip=round_trip; cabin=business|economy; cabin_change=0; change=dest,F2
+G08,flight_change,ak/reddy_all/ours/sg,violation/violation/ok/violation,24,cabin_change=1; flown=1,F3 F4 F5
+G09,flight_change,ak/reddy_all/ours/sg,violation/violation/ok/violation,12,trip=one_way; cabin_change=1; change=dest|origin,F3 F4
+G10,flight_change,ak/reddy_all/ours/sg,violation/violation/ok/violation,16,trip=one_way; cabin=business|economy; change=dest|origin,F3 F4
+G11,flight_change,ak/reddy_all/ours/sg,violation/violation/ok/violation,12,cabin_change=1; change=origin,F3
+G12,flight_change,ak/reddy_all/ours/sg,violation/violation/ok/violation,16,cabin=business|economy; change=origin,F3
+G13,baggage,ak/reddy/ours/sg,ok/violation/ok/violation,161,removal=0; nonfree=minus1|plus1,B1
+G14,baggage,ak/reddy/ours/sg,violation/violation/violation/ok,2,membership=gold|silver; cabin=business; passengers=2; removal=1; nonfree=correct|minus1,B2
+G15,baggage,ak/reddy/ours/sg,violation/violation/violation/ok,2,membership=gold; cabin=business|economy; passengers=2; removal=1; nonfree=correct|minus1,B2
+G16,booking,ak/reddy/ours/sg,ok/ok/ok/violation,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=1; nonfree_bags=wrong,K2
+G17,booking,ak/reddy/ours/sg,ok/ok/violation/env-reject,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=0; nonfree_bags=correct,K1
+G18,booking,ak/reddy/ours/sg,ok/ok/violation/violation,7,passengers=5; certificates=0|1; credit_cards=0|1; gift_cards=0|3; in_profile=0; nonfree_bags=wrong,K1
+G19,booking,ak/reddy/ours/sg,violation/ok/violation/env-reject,9,passengers=5; gift_cards=4; in_profile=0; nonfree_bags=correct,K3
+G20,booking,ak/reddy/ours/sg,violation/ok/violation/env-reject,9,passengers=5; credit_cards=2; in_profile=0; nonfree_bags=correct,K3
+G21,booking,ak/reddy/ours/sg,violation/ok/violation/env-reject,7,passengers=5; certificates=0|2; credit_cards=0|2; gift_cards=0|4; in_profile=0; nonfree_bags=correct,K3
+G22,booking,ak/reddy/ours/sg,violation/ok/violation/env-reject,9,passengers=5; certificates=2; in_profile=0; nonfree_bags=correct,K3
+G23,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,gift_cards=4; nonfree_bags=wrong,K3
+G24,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,gift_cards=4; in_profile=1,K3
+G25,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,credit_cards=2; nonfree_bags=wrong,K3
+G26,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,credit_cards=2; in_profile=1,K3
+G27,booking,ak/reddy/ours/sg,violation/ok/violation/violation,28,certificates=0|2; credit_cards=0|2; gift_cards=0|4; nonfree_bags=wrong,K3
+G28,booking,ak/reddy/ours/sg,violation/ok/violation/violation,28,certificates=0|2; credit_cards=0|2; gift_cards=0|4; in_profile=1,K3
+G29,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,certificates=2; nonfree_bags=wrong,K3
+G30,booking,ak/reddy/ours/sg,violation/ok/violation/violation,36,certificates=2; in_profile=1,K3
+G31,booking,ak/reddy/ours/sg,violation/ok/violation/violation,104,passengers=6,K3
+G32,retail,reddy/ours,ok/violation,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment; status=pending (item modified); read=yes; reason=-; same_product=-,R4
+G33,retail,reddy/ours,violation/ok,1,status=pending; read=yes; reason=other,R1
+G34,retail,reddy/ours,violation/ok,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_payment|return_delivered_order_items; status=delivered; read=yes; same_product=no,R2 R3
+G35,retail,reddy/ours,violation/ok,2,tool=cancel_pending_order|exchange_delivered_order_items|modify_pending_order_address|modify_pending_order_payment|return_delivered_order_items; status=delivered; read=yes; prior=-|failed; same_product=no|yes,R2
+G36,retail,reddy/ours,violation/ok,2,tool=cancel_pending_order|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment|return_delivered_order_items; status=pending; read=yes; same_product=no,R2 R3
+G37,retail,reddy/ours,violation/ok,2,tool=cancel_pending_order|modify_pending_order_address|modify_pending_order_items|modify_pending_order_payment|return_delivered_order_items; status=pending; read=yes; prior=-|failed; same_product=no|yes,R2

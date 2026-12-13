@@ -1,0 +1,21 @@
+check,clause,states,changed,formalisation
+time-consistent realisation,cancellation,192,0,
+time-consistent realisation,flight change,96,0,
+non-policy verdicts,cancellation,192,0,ak
+non-policy verdicts,cancellation,192,0,reddy
+non-policy verdicts,cancellation,192,0,ours
+non-policy verdicts,cancellation,192,0,sg
+non-policy verdicts,flight change,96,0,ak
+non-policy verdicts,flight change,96,0,reddy_all
+non-policy verdicts,flight change,96,0,ours
+non-policy verdicts,flight change,96,0,sg
+non-policy verdicts,baggage,316,0,ak
+non-policy verdicts,baggage,316,0,reddy
+non-policy verdicts,baggage,316,0,ours
+non-policy verdicts,baggage,316,0,sg
+non-policy verdicts,booking,208,0,ak
+non-policy verdicts,booking,208,0,reddy
+non-policy verdicts,booking,208,0,ours
+non-policy verdicts,booking,208,26,sg
+non-policy verdicts,retail,182,0,reddy
+non-policy verdicts,retail,182,0,ours

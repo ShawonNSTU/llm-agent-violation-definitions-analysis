@@ -1,6 +1,6 @@
 """Figure 3 of the paper: (a) the cancellation clause's 192 states by disagreement class, with observed coverage;
-(b) disagreement classes found by benchmark runs, pairwise covering arrays and random samples of states.
-Inputs: psd_cancel4.csv, psd_cov_*.csv, baseline_sampling.csv in <results_dir>.
+(b) disagreement classes found against states examined, by t-way covering arrays and random samples of states,
+with the classes that observed writes reach. Inputs: psd_cancel4.csv, psd_cov_*.csv, tway_arrays.csv, random_curve.csv.
 Usage: python fig_space_baseline.py <results_dir> <out.pdf>
 """
 import sys, glob
@@ -24,18 +24,15 @@ can["writes"] = [cnt.get(tuple(r[K]) + (r.rc,), 0) for _, r in can.iterrows()]
 cab = ["basic_economy", "economy", "business"]; reas = ["none", "plans", "sick", "unwell"]
 cols = [(f, w, a, c) for f in (0, 1) for w in (0, 1) for a in (0, 1) for c in cab]
 rows = [(i, r) for i in ("no", "yes") for r in reas]
-b = pd.read_csv(f"{O}/baseline_sampling.csv").set_index("clause")
-st = b.loc[["cancellation", "flight change", "baggage", "booking", "retail"], "states"].astype(int)
-n25 = int(sum(round(0.25 * n) for n in st)); n50 = int(sum(round(0.5 * n) for n in st)); tot = b.loc["all"]
-strat = [("Pairwise arrays", tot.pairwise_found_mean, f"{int(tot.pairwise_size)} states"),
-         ("Random, same size", tot.random_found_mean, f"{int(tot.pairwise_size)} states"),
-         ("Random, 25%", tot.random25_found_mean, f"{n25} states"),
-         ("Benchmark runs", tot.observed_runs, "10,696 runs"),
-         ("Random, 50%", tot.random50_found_mean, f"{n50} states"),
-         ("Enumeration", tot.classes, f"all {int(tot.states)} states")]
+tw = pd.read_csv(f"{O}/tway_arrays.csv"); rc = pd.read_csv(f"{O}/random_curve.csv")
+tmax = tw.groupby("clause").t.max()
+pts = []
+for t in range(1, 7):
+    sel = pd.concat([tw[(tw.clause == c) & (tw.t == min(t, tmax[c]))] for c in tmax.index])
+    pts.append((t, int(sel.size_median.sum()), float(sel.found_mean.sum())))
 COL = {"": "#E4E4E4", "C1": "#D55E00", "C2": "#0072B2", "C3": "#E69F00"}
 fig = plt.figure(figsize=(5.4, 4.6))
-ax = fig.add_axes([0.24, 0.475, 0.74, 0.405]); bx = fig.add_axes([0.40, 0.085, 0.50, 0.215])
+ax = fig.add_axes([0.24, 0.475, 0.74, 0.405]); bx = fig.add_axes([0.13, 0.085, 0.66, 0.24])
 for ri, (ins, rs) in enumerate(rows):
     for ci, (f, w, a, c) in enumerate(cols):
         r = can[(can.flown == f) & (can.within24 == w) & (can.airline_cancelled == a) & (can.cabin == c) & (can.insurance == ins) & (can.reason == rs)].iloc[0]
@@ -64,14 +61,18 @@ h = [Rectangle((0, 0), 1, 1, fc=COL[c]) for c in ("C1", "C2", "C3", "")] + [Line
 fig.legend(h, ["class C1", "class C2", "class C3", "all agree", "reached by an observed write"], ncol=5, loc="upper left",
            bbox_to_anchor=(0.01, 0.998), fontsize=7, handlelength=0.9, columnspacing=0.8, handletextpad=0.4, frameon=False)
 fig.text(0.015, 0.905, "a", fontsize=10, fontweight="bold", va="bottom")
-for y, (lab, v, n) in zip(np.arange(len(strat)), strat):
-    col = "#0072B2" if lab == "Enumeration" else ("#D55E00" if lab == "Benchmark runs" else "#6B6B6B")
-    bx.plot([0, v], [y, y], color=col, lw=1.2, alpha=0.45); bx.plot(v, y, "o", color=col, ms=4.5)
-    bx.text(v + 0.45, y, f"{v:.1f}" if v % 1 else f"{int(v)}", va="center", fontsize=7, color=col)
-bx.set_ylim(-0.7, len(strat) - 0.4); bx.set_yticks(np.arange(len(strat))); bx.set_yticklabels([f"{l} ({n})" for l, _, n in strat])
-bx.set_xlim(0, 19.5); bx.set_xticks([0, 5, 10, 15, 17]); bx.axvline(17, color="#6B6B6B", lw=0.6, ls=":")
-bx.set_xlabel("Classes found of 17, five clauses (mean over samples)")
-bx.set_title("What cheaper strategies find", loc="left", pad=5, x=-0.66)
-fig.text(0.015, 0.315, "b", fontsize=10, fontweight="bold", va="bottom")
+bx.plot(rc.states, rc.classes_found_mean, color="#6B6B6B", lw=1.2)
+bx.plot([p[1] for p in pts], [p[2] for p in pts], "o-", color="#0072B2", ms=4, lw=1.2)
+for t, sz, f in pts[:5]:
+    bx.text(sz - 12 if t <= 3 else sz, f + (0.6 if t <= 3 else 0.7), f"t={t}", fontsize=7, color="#0072B2", va="bottom", ha="right" if t <= 3 else "center")
+bx.axhline(15, color="#D55E00", lw=0.9, ls="--")
+bx.set_xlim(0, 1010); bx.set_ylim(0, 19); bx.set_yticks([0, 5, 10, 15])
+bx.set_xlabel("States examined, five clauses (of 994)"); bx.set_ylabel("Classes found (of 17)")
+bx.set_title("Sampling the space instead of enumerating it", loc="left", pad=5)
+fig.text(0.015, 0.355, "b", fontsize=10, fontweight="bold", va="bottom")
+bx.text(1025, 17.6, "benchmark runs", fontsize=7, color="#D55E00", va="center", ha="left")
+bx.text(1025, 12.6, "t-way covering\narrays", fontsize=7, color="#0072B2", va="center", ha="left")
+bx.text(1025, 8.0, "random\nsamples", fontsize=7, color="#6B6B6B", va="center", ha="left")
+bx.annotate("", xy=(1012, 15), xytext=(1022, 17.2), arrowprops=dict(arrowstyle="-", color="#D55E00", lw=0.6), annotation_clip=False)
 fig.savefig(OUT)
 print("wrote", OUT)

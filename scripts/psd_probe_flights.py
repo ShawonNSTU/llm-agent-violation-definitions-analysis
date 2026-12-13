@@ -71,6 +71,22 @@ def new_flights(r, change, C, Dd):
     return [{"flight_number": avail[l][0][0], "date": avail[l][0][1]} for l in legs]
 
 
+import os as _os2
+CONSISTENT = _os2.environ.get("PSD_CONSISTENT_TIME", "") not in ("", "0")
+PAST = "2024-05-10"   # before the environment's fixed "now" (2024-05-15 15:00 EST)
+
+
+def landed_on(d, seg, ex_landed):
+    """Validity variant: realise a flown segment by moving it to a past date with a landed record on that date,
+    instead of giving its (future) date a landed status."""
+    st = copy.deepcopy(ex_landed)
+    for k in ("actual_departure_time_est", "actual_arrival_time_est"):
+        if k in st and isinstance(st[k], str):
+            st[k] = PAST + st[k][10:]
+    d["flights"][seg["flight_number"]]["dates"][PAST] = st
+    seg["date"] = PAST
+
+
 UPGRADE = {"basic_economy": "economy", "economy": "business", "business": "economy"}
 GRID = dict(trip=["one_way", "round_trip"], cabin=["basic_economy", "economy", "business"],
             cabin_change=[0, 1], change=["none", "date", "dest", "origin"], flown=[0, 1])
@@ -83,6 +99,9 @@ for vals in itertools.product(*GRID.values()):
     r = d["reservations"][rid]
     r["cabin"] = a["cabin"]
     for i, f in enumerate(r["flights"]):
+        if CONSISTENT and a["flown"] and i == 0:
+            landed_on(d, f, ex["landed"])
+            continue
         st = copy.deepcopy(ex["landed"] if (a["flown"] and i == 0) else ex["available"])
         d["flights"][f["flight_number"]]["dates"][f["date"]] = st
     nf = new_flights(r, a["change"], C, Dd)

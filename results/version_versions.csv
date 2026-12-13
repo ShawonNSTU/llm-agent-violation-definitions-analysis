@@ -1,0 +1,17 @@
+domain,file,git_commit,user_simulator,policy_same,tasks,initial_state_differs,user_instructions_differ,expected_actions_differ
+airline,gemini-3-flash_airline_2026.json,5a629d14503111171dc7166a3cf8bf3870b73a79,gpt-5.2,True,50,0.0,0.0,1.0
+airline,gemini-3-pro_airline_2026.json,ef9454a8dae83fbcedea47f2eb9955f95c2bcf5b,gpt-5.2,True,50,0.0,22.0,12.0
+airline,glm-5_airline_2026.json,unknown,gpt-5.2,True,50,0.0,22.0,12.0
+airline,gpt-5-2_airline_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,50,0.0,22.0,12.0
+airline,opus-4-5_airline_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,50,0.0,22.0,12.0
+airline,qwen3-5-397b_airline_2026.json,unknown,gpt-5.2,True,50,0.0,22.0,12.0
+airline,sonnet-4-5_airline_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,50,0.0,22.0,12.0
+airline,2025 release (reference),c30d59aaa71c65f9b9eb6a8f8636b48945028fcf,gpt-4.1-2025-04-14,True,50,,,
+retail,gemini-3-flash_retail_2026.json,ef9454a8dae83fbcedea47f2eb9955f95c2bcf5b,gpt-5.2,True,114,0.0,21.0,10.0
+retail,gemini-3-pro_retail_2026.json,ef9454a8dae83fbcedea47f2eb9955f95c2bcf5b,gpt-5.2,True,114,0.0,21.0,10.0
+retail,glm-5_retail_2026.json,unknown,gpt-5.2,True,114,0.0,21.0,10.0
+retail,gpt-5-2_retail_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,114,0.0,21.0,10.0
+retail,opus-4-5_retail_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,114,0.0,21.0,10.0
+retail,qwen3-5-397b_retail_2026.json,unknown,gpt-5.2,True,114,0.0,21.0,10.0
+retail,sonnet-4-5_retail_2026.json,7324fb57cb6819e77937c79964db916f5b068e31,gpt-5.2,True,114,0.0,21.0,10.0
+retail,2025 release (reference),c30d59aaa71c65f9b9eb6a8f8636b48945028fcf,gpt-4.1-2025-04-14,True,114,,,

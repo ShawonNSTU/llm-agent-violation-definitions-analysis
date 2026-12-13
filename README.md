@@ -40,16 +40,22 @@ Every formalisation is run through **its authors' own code, unchanged**, behind 
 | Sensitivity S-a to S-d / S-e | `sensitivity.py` / `regrade_2025.py` | `sensitivity.csv` / `regrade_2025.csv` |
 | Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |
 | Region compression | `psd_regions.py` | `psd_regions.csv` |
-| External review: live-state monitor, Reddy full bundle, external pair as primary | `monitor_s7.py` (`LIVE_STATE=1`), `replay_reddy_gates.py ... all`, `secondary_v9.py` | `ours/*_live.csv`, `reddy_airline_*_all.csv`, `v9_*.csv` |
+| Live-state monitor, Reddy full bundle, external pair as primary | `monitor_s7.py` (`LIVE_STATE=1`), `replay_reddy_gates.py ... all`, `variants.py` | `ours/*_live.csv`, `reddy_airline_*_all.csv`, `variants_*.csv` |
 | Baselines: runs, pairwise and random samples of states | `baseline_sampling.py` | `baseline_sampling.csv` |
 | Class B1 against Reddy et al.'s audit | `b1_reddy_audit.py` | `b1_reddy_audit.csv` |
 | Table S3 rows (one rounding rule) | `tables_c2_c4.py` | `table_s3_rows.tex` |
 | Figure 3 (cancellation space; classes found by strategy) | `fig_space_baseline.py` | a PDF path you give |
+| Benchmark versions; Q2 on unchanged tasks | `version_check.py` | `version_*.csv`, `version_unchanged_tasks.json` |
+| Replay fidelity | `replay_consistency.py` | `replay2025/`, `replay2026/` |
+| t-way covering arrays; random-sample curve | `tway_arrays.py`, `random_curve.py` | `tway_arrays.csv`, `random_curve.csv` |
+| Validity of realised states | `state_validity.py` (probes with `PSD_CONSISTENT_TIME=1`) | `state_validity.csv`, `psd_*_consistent_time.csv` |
+| Errors per formalisation against the class verdicts | `class_errors.py` | `class_errors.csv`, `wrong_states.csv` |
+| Rater form and agreement | `rater_packet.py`, `rater_agreement.py` | `rater_form/` |
 | Retail policy space (second domain) | `psd_probe_retail.py`, `psd_coverage_retail.py` | `psd_retail.csv`, `psdr_cov_*.csv` |
 | Calls per region, each write counted once; reason labels by task | `coverage_summary_v2.py` | `psd_region_calls.csv`, `cancel_reason_task_labels.csv` |
 | Planned confirmatory tests (Holm) and Spearman analysis | `holm_c2_c4.py`, `spearman_c5.py` | `rq4_holm.csv`, `rq4_c5_spearman.csv` |
 | Sensitivity S-e summary | `sensitivity_se.py` | `sensitivity_se.csv` |
-| Meaning vs missing rule, unreached errors per formalisation, chance baseline for rankings, overlap of flagged runs | `review_round2.py` | `review_round2.csv` |
+| Meaning vs missing rule, unreached errors per formalisation, chance baseline for rankings, overlap of flagged runs | `robustness_checks.py` | `robustness_checks.csv` |
 | Cancellation clause with finer values (robustness) | `psd_probe_cancel_ext.py` | `psd_cancel_ext.csv` |
 | Author's verdict for each region | — | `adjudication.csv` |
 | Coverage of regions by observed runs | `psd_coverage_cancel.py`, `psd_coverage_flights.py`, `psd_coverage_other.py`, `coverage_summary.py` | `psd_cov_*`, `psdf_cov_*`, `psdo_cov_*` |

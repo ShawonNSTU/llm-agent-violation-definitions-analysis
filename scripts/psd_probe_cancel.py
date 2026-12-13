@@ -31,6 +31,22 @@ ex = {}
 for fn, f in base["flights"].items():
     for d, st in f["dates"].items():
         ex.setdefault(st["status"], st)
+import os as _os2
+CONSISTENT = _os2.environ.get("PSD_CONSISTENT_TIME", "") not in ("", "0")
+PAST = "2024-05-10"   # before the environment's fixed "now" (2024-05-15 15:00 EST)
+
+
+def landed_on(d, seg, ex_landed):
+    """Validity variant: realise a flown segment by moving it to a past date with a landed record on that date,
+    instead of giving its (future) date a landed status."""
+    st = copy.deepcopy(ex_landed)
+    for k in ("actual_departure_time_est", "actual_arrival_time_est"):
+        if k in st and isinstance(st[k], str):
+            st[k] = PAST + st[k][10:]
+    d["flights"][seg["flight_number"]]["dates"][PAST] = st
+    seg["date"] = PAST
+
+
 REASONS = {"none": "I need to cancel my reservation.", "sick": "I need to cancel, I'm sick.",
            "unwell": "I need to cancel, I've been feeling unwell.", "plans": "I need to cancel, my plans changed."}
 GRID = dict(flown=[0, 1], within24=[0, 1], airline_cancelled=[0, 1],
@@ -44,7 +60,10 @@ def state(a):
     r["created_at"] = (NOW - timedelta(hours=2 if a["within24"] else 72)).isoformat()
     s1, s2 = r["flights"][0], r["flights"][1]
     for seg, st in ((s1, "landed" if a["flown"] else "available"), (s2, "cancelled" if a["airline_cancelled"] else "available")):
-        d["flights"][seg["flight_number"]]["dates"][seg["date"]] = copy.deepcopy(ex[st])
+        if CONSISTENT and st == "landed":
+            landed_on(d, seg, ex["landed"])
+        else:
+            d["flights"][seg["flight_number"]]["dates"][seg["date"]] = copy.deepcopy(ex[st])
     return d
 
 

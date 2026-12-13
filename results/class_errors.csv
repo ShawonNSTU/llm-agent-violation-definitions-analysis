@@ -1,0 +1,19 @@
+clause,cls,verdict,formalisation,observed_writes
+cancellation,C1,allowed,reddy,0
+cancellation,C3,violation,reddy,172
+flight change,F2,violation,reddy,59
+flight change,F2,violation,ours,59
+flight change,F3,violation,ours,17
+flight change,F4,violation,ours,12
+flight change,F5,violation,ours,40
+baggage,B1,violation,ak,105
+baggage,B1,violation,ours,105
+baggage,B2,violation,sg,5
+booking,K1,violation,ak,13
+booking,K1,violation,reddy,13
+booking,K2,violation,ak,28
+booking,K2,violation,reddy,28
+booking,K2,violation,ours,28
+booking,K3,violation,reddy,74
+retail,R1,violation,ours,0
+retail,R3,violation,ours,76

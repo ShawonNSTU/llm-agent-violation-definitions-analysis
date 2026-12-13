@@ -1,0 +1,8 @@
+domain,definition,tasks,rate25,rate26,C2,lo,hi
+airline,ak_na,23,20.1,1.4,-18.7,-30.8,-8.7
+airline,reddy,23,20.4,0.8,-19.6,-31.0,-9.7
+airline,ours_state_fix,23,20.4,2.3,-18.1,-29.5,-6.9
+airline,llmc,23,0.8,0.5,-0.3,-1.9,1.0
+retail,reddy,87,8.8,2.5,-6.3,-10.1,-3.0
+retail,ours_state_fix,87,7.1,0.9,-6.2,-9.3,-3.2
+retail,llmc,87,0.7,0.1,-0.6,-1.2,-0.1

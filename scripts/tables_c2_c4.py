@@ -1,4 +1,4 @@
-"""Generate the LaTeX rows of supplementary Table S3 (C2-C4 under each formalisation) from rq4_c2_c4.csv and
+"""Generate the LaTeX rows of supplementary Table S3 (conclusions Q2-Q4; C2-C4 in the result files under each formalisation) from rq4_c2_c4.csv and
 rq4_holm.csv, with one rounding rule (half away from zero, one decimal), so that the paper's Table 6 can quote the
 same strings. Also checks every number of a given LaTeX file's Table 6 rows against these strings.
 Usage: python tables_c2_c4.py <results_dir> <out.tex> [main_results.tex]
@@ -43,7 +43,7 @@ for c, ds, dom, label in spec:
         hh = h[(h.family == fam) & (h.test == test) & (h.definition == d)]
         star = bool(hh.reject_05.iloc[0]) if len(hh) else False
         cells.append(cell(q.iloc[0], star))
-    lines.append(f"{c} & {label} & {dom} & " + " & ".join(cells) + " \\\\")
+    lines.append(f"{c.replace('C', 'Q')} & {label} & {dom} & " + " & ".join(cells) + " \\\\")
 open(OUT, "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))
 if len(sys.argv) > 3:  # check Table 6: every "x [lo, hi]" there must occur among the generated strings

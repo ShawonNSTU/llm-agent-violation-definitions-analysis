@@ -1,0 +1,30 @@
+clause,states,classes,t,size_median,found_mean,share_all_found
+cancellation,192,3,1,4,0.4,0.0
+cancellation,192,3,2,14,1.04,0.03
+cancellation,192,3,3,32,1.9,0.24
+cancellation,192,3,4,70,2.74,0.77
+cancellation,192,3,5,109,2.98,0.98
+cancellation,192,3,6,192,3.0,1.0
+flight change,96,5,1,4,2.22,0.0
+flight change,96,5,2,14,4.06,0.26
+flight change,96,5,3,30,4.65,0.66
+flight change,96,5,4,53,5.0,1.0
+flight change,96,5,5,96,5.0,1.0
+baggage,316,2,1,7,1.11,0.11
+baggage,316,2,2,23,1.2,0.2
+baggage,316,2,3,77,1.6,0.6
+baggage,316,2,4,177,1.97,0.97
+baggage,316,2,5,316,2.0,1.0
+baggage,316,2,6,316,2.0,1.0
+booking,208,3,1,3,1.31,0.0
+booking,208,3,2,12,1.99,0.17
+booking,208,3,3,30,2.66,0.67
+booking,208,3,4,70,3.0,1.0
+booking,208,3,5,117,3.0,1.0
+booking,208,3,6,208,3.0,1.0
+retail,182,4,1,7,0.35,0.0
+retail,182,4,2,49,1.92,0.01
+retail,182,4,3,112,3.58,0.6
+retail,182,4,4,142,3.86,0.86
+retail,182,4,5,182,4.0,1.0
+retail,182,4,6,182,4.0,1.0

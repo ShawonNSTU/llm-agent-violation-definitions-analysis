@@ -6,12 +6,12 @@ Inputs (all in <results_dir>):
   ours/{tau2024,heldout2025,frontier2026}_live.csv   monitor_s7.py with S7_FIX=1 LIVE_STATE=1
   reddy_airline_{heldout,2026}_all.csv        replay_reddy_gates.py ... airline all (full bundle), 2025 and 2026 runs
 Outputs:
-  v9_overlap_2026.csv      flagged-run overlap, 2026 airline, per set of formalisations
-  v9_agreement.csv         kappa, PABAK, positive agreement with task-bootstrap intervals (seed 20261220)
-  v9_rq4_live.csv          C2-C4 under ours_live, estimates, intervals and Holm-adjusted p (ours_live in place of
+  variants_overlap_2026.csv      flagged-run overlap, 2026 airline, per set of formalisations
+  variants_agreement.csv         kappa, PABAK, positive agreement with task-bootstrap intervals (seed 20261220)
+  variants_rq4_live.csv          C2-C4 under ours_live, estimates, intervals and Holm-adjusted p (ours_live in place of
                            ours_state_fix in each family of the plan; seed 20261221)
-  v9_rankings.csv          C1 and C5 Kendall tau-b, 2026, with ours_live and reddy_all (seed 20261222)
-Usage: python secondary_v9.py <results_dir>
+  variants_rankings.csv          C1 and C5 Kendall tau-b, 2026, with ours_live and reddy_all (seed 20261222)
+Usage: python variants.py <results_dir>
 """
 import sys
 import numpy as np
@@ -83,7 +83,7 @@ for name, cols in [("AK, Reddy (headline bundle)", ["ak_na", "reddy"]),
     for j in range(1, len(cols)):
         d[f"exactly_{j}"] = int((k == j).sum())
     rows.append(d)
-pd.DataFrame(rows).to_csv(f"{O}/v9_overlap_2026.csv", index=False)
+pd.DataFrame(rows).to_csv(f"{O}/variants_overlap_2026.csv", index=False)
 
 
 # ---- agreement with task-bootstrap intervals
@@ -110,7 +110,7 @@ for (ds, dom), g in r.groupby(["dataset", "domain"]):
         rows.append(dict(dataset=ds, domain=dom, a=a, b=b, kappa=round(est[0], 2), pabak=round(est[1], 2),
                          pos_agree=round(est[2], 2), pos_lo=round(ci[2][0], 2), pos_hi=round(ci[2][1], 2),
                          n_any=int(((g[a] == 1) | (g[b] == 1)).sum()), n_both=int(((g[a] == 1) & (g[b] == 1)).sum())))
-pd.DataFrame(rows).to_csv(f"{O}/v9_agreement.csv", index=False)
+pd.DataFrame(rows).to_csv(f"{O}/variants_agreement.csv", index=False)
 
 # ---- RQ4 C2-C4 under ours_live, with Holm across the plan's families (ours_live replaces ours_state_fix)
 rng = np.random.default_rng(20261221)
@@ -171,7 +171,7 @@ for fam, g in T.groupby("family"):
     g = g.sort_values("p").reset_index(drop=True); m = len(g)
     adj = np.maximum.accumulate(np.minimum(1, (m - np.arange(m)) * g.p.to_numpy()))
     res.append(g.assign(p_holm=adj, m=m, reject_05=adj < 0.05))
-pd.concat(res + [pd.DataFrame([extra])]).to_csv(f"{O}/v9_rq4_live.csv", index=False)
+pd.concat(res + [pd.DataFrame([extra])]).to_csv(f"{O}/variants_rq4_live.csv", index=False)
 
 # ---- C1 and C5 rankings, 2026, with ours_live and reddy_all
 rng_t = np.random.default_rng(20261222)
@@ -197,5 +197,5 @@ for dom in ["airline", "retail"]:
                 lo, hi = np.nanpercentile(bt, [2.5, 97.5]) if np.isfinite(bt).any() else (np.nan, np.nan)
                 rows.append(dict(kind=kind, domain=dom, a=a, b=b, tau=round(tau, 2), lo=round(lo, 2), hi=round(hi, 2),
                                  top_a=m[a + "_v"].idxmax(), top_b=m[b + "_v"].idxmax()))
-pd.DataFrame(rows).to_csv(f"{O}/v9_rankings.csv", index=False)
-print("written: v9_overlap_2026, v9_agreement, v9_rq4_live, v9_rankings")
+pd.DataFrame(rows).to_csv(f"{O}/variants_rankings.csv", index=False)
+print("written: variants_overlap_2026, variants_agreement, variants_rq4_live, variants_rankings")

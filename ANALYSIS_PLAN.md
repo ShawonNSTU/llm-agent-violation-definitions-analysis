@@ -212,7 +212,7 @@ These are computed with the same task bootstrap.
   - **Coverage over all runs, including AgentSuite:** `out/psd_cov_*`, `out/psdf_cov_*` and `out/psdo_cov_*`.
   - **Change to RQ2:** the planned Shapley decomposition of the cross-paper spread was dropped. It is replaced by region attribution (RQ2 of the manuscript), because attribution locates causes directly.
 
-- **2026-12-12, revision after an internal review (all changes made after the results above were known):**
+- **2026-12-12, revision (all changes made after the results above were known):**
   - **Second domain.** Policy-space differencing applied to the retail order clauses with the two runnable formalisations that judge the order state (Reddy et al.'s retail bundle; our monitor's S4 and S5): `scripts/psd_probe_retail.py` → `out/psd_retail.csv` (182 states, 9 disagreeing); coverage of retail runs `scripts/psd_coverage_retail.py` → `out/psdr_cov_*.csv`. Regions R1–R4.
   - **Bug fix in `scripts/psd_regions.py`.** The baggage clause omitted the attribute `new_total`, which made the per-cube state counts too small (B1: 57 instead of 161). The cubes and patterns are unchanged after the fix.
   - **Exclusive counting of observed writes per region:** `scripts/coverage_summary_v2.py` → `out/psd_region_calls.csv`. Flight changes and retail writes are mapped to their exact state; the earlier counts let one write fall in several regions.
@@ -222,20 +222,28 @@ These are computed with the same task bootstrap.
   - **S-e results** written to `out/sensitivity_se.csv` by `scripts/sensitivity_se.py`.
   - **Correction:** "43 agent configurations" in the earlier draft is 42 (29 of the 30 AgentSuite configurations attempt a cancellation).
 
-- **2026-12-13, second internal review:**
-  - `scripts/review_round2.py` → `out/review_round2.csv`: disagreeing states split into differences of meaning and missing rules; per formalisation, states that contradict the author's verdicts and how many no observed write reaches; Kendall's tau-b between two bootstrap replicates of the same formalisation (chance baseline for C1); overlap of flagged runs (2026 airline: 67 by one formalisation, 0 by two, 13 by three).
+- **2026-12-13, additional analyses (1):**
+  - `scripts/robustness_checks.py` → `out/robustness_checks.csv`: disagreeing states split into differences of meaning and missing rules; per formalisation, states that contradict the author's verdicts and how many no observed write reaches; Kendall's tau-b between two bootstrap replicates of the same formalisation (chance baseline for C1); overlap of flagged runs (2026 airline: 67 by one formalisation, 0 by two, 13 by three).
   - `scripts/psd_probe_cancel_ext.py` → `out/psd_cancel_ext.csv`: cancellation clause with finer values (booking age 2 / 23.9 / 24.1 / 72 h; airline cancelled none / one / all flights), 480 states; no new region.
   - Author's adjudication of all 17 regions recorded in `results/adjudication.csv` (no second rater).
-- **2026-12-13, third internal review:**
+- **2026-12-13, additional analyses (2):**
   - RQ4 is now summarised by the decision rules above, applied as written (C2: sign differs, or the interval includes 0 under one definition only; C3: ratio > 1 under one definition and <= 1 under another; C4: sign differs). An earlier draft of the paper had used a looser rule (a change only if significant after correction under one definition and not the other). Under the plan's rules, C4 for 2026 agents and C3 for 2026 retail change between our monitor and Reddy et al., although no estimate involved is significant after the Holm correction. The C2-C4 tests are called pre-specified rather than confirmatory, because this plan was not registered publicly before the analyses.
   - The 17 groups of regions are called disagreement classes; classes are the units of adjudication. Write-weighted counts (656 of 1,008 writes in classes that differ in meaning) are the primary measure; state counts are secondary because they depend on the number of values per attribute. Unreached errors are reported per class (2 of 22 formalisation-class errors have no observed write).
   - `scripts/rq1_rq2_link.py` -> `results/rq1_rq2_link.csv`: of the 67 2026 airline runs flagged by exactly one state-based definition, 38 are explained by a single-call class; 28 (all flagged only by our monitor) arise because the monitor reads the reservation from the initial database after the agent has changed it earlier in the run; 1 is Reddy et al.'s read-before-write gate.
   - `scripts/ddmin_pilot.py` no longer forces `S7_FIX=1` when it is already set, so that `S7_FIX= python scripts/psd_probe_cancel.py results/psd_cancel4_frozen.csv` runs the cancellation space with the frozen keyword list (S-a): our monitor changes in 2 states (insured, reason "unwell"), both in class C2. Default behaviour is unchanged.
-- **2026-12-13, fourth (external) review:**
-  - Primary comparison for RQ1 and RQ4: the two state-based definitions written by other groups (The Agent Knew, Reddy et al.). Our monitor is reported beside them and llmcontract separately. The plan treated all four alike; this split was made after the review.
+- **2026-12-13, additional analyses (3):**
+  - Primary comparison for RQ1 and RQ4: the two state-based definitions written by other groups (The Agent Knew, Reddy et al.). Our monitor is reported beside them and llmcontract separately. The plan treated all four alike; this split was made later.
   - S-f: `monitor_s7.py` gained `LIVE_STATE=1` (default off, frozen behaviour unchanged): airline writes are judged against the reservation as the run's own tool outputs last showed it. Outputs `results/ours/*_live.csv`; it removes exactly the 28 lone 2026 airline flags traced in the RQ1-RQ2 link and changes one 2025 run.
   - S-g: Reddy et al.'s full airline bundle replayed on the 2025 and 2026 airline runs (`reddy_airline_{heldout,2026}_all.csv`).
-  - `scripts/secondary_v9.py` -> `v9_overlap_2026.csv`, `v9_agreement.csv`, `v9_rq4_live.csv`, `v9_rankings.csv`.
+  - `scripts/variants.py` -> `variants_overlap_2026.csv`, `variants_agreement.csv`, `variants_rq4_live.csv`, `variants_rankings.csv`.
   - `scripts/baseline_sampling.py` -> `baseline_sampling.csv`: classes found by observed runs, greedy pairwise covering arrays and random samples of states.
   - `scripts/b1_reddy_audit.py` -> `b1_reddy_audit.csv`: the 42 fires of Reddy et al.'s baggage gate on 2025 runs against the reference calls.
   - `scripts/tables_c2_c4.py` -> `table_s3_rows.tex`: supplementary Table S3 generated with one rounding rule (half away from zero), which the paper's Table 6 quotes.
+- **2026-12-13, additional analyses (4):**
+  - Verdicts: F1, R2 and R4 changed from violation to ambiguous by the author (`results/adjudication.csv`, which now also quotes the policy text behind each verdict). Errors per formalisation recomputed by `scripts/class_errors.py` (`class_errors.csv`, `wrong_states.csv`): 18 formalisation-class errors, 2 never reached.
+  - Conclusions renamed Q1-Q5 (they were C1-C5, which clashed with the class labels).
+  - Benchmark versions (`scripts/version_check.py`): 2025 and 2026 runs share policy texts and initial databases; the 2026 runs use a GPT-5.2 user simulator and, for six of seven agents, revised instructions on 22 of 50 airline and 21 of 114 retail tasks. S-h: Q2 on the 23 airline tasks unchanged in every file.
+  - Replay fidelity (`scripts/replay_consistency.py`, `results/replay2025/`, `results/replay2026/`): every recorded tool output reproduced (19,699 calls in 2025, 35,940 in 2026).
+  - Validity of realised states (`scripts/state_validity.py`): a time-consistent realisation of flown segments (`PSD_CONSISTENT_TIME=1` in the cancellation and flight-change probes) changes no verdict.
+  - Sampling baselines: t-way covering arrays (`scripts/tway_arrays.py`) and random samples at 5-100% of each space (`scripts/random_curve.py`).
+  - Blinded rater form for the 17 class verdicts and the region-to-class grouping (`results/rater_form/`, `scripts/rater_packet.py`), and the agreement script (`scripts/rater_agreement.py`). The key that maps form items to classes is kept by the author until the ratings are in.

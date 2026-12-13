@@ -7,7 +7,7 @@
 (3) Stability baseline for rankings: Kendall's tau-b between two independent task-bootstrap replicates of the SAME
     formalisation, against the tau-b between formalisations (2026, seven agents).
 (4) Overlap of the runs flagged by the three state-based formalisations (2026 airline).
-Usage: python review_round2.py <results_dir>
+Usage: python robustness_checks.py <results_dir>
 """
 import sys, glob
 import numpy as np, pandas as pd
@@ -75,7 +75,7 @@ k = g.sum(axis=1)
 out.append(dict(analysis="2026 airline flagged by k of 3", clause="airline", one=int((k == 1).sum()), two=int((k == 2).sum()), three=int((k == 3).sum()),
                 ours=int(g.ours_state_fix.sum()), ak=int(g.ak_na.sum()), reddy=int(g.reddy.sum())))
 res = pd.DataFrame(out)
-res.to_csv(f"{O}/review_round2.csv", index=False)
+res.to_csv(f"{O}/robustness_checks.csv", index=False)
 for a, x in res.groupby("analysis", sort=False):
     print("==", a); print(x.dropna(axis=1, how="all").to_string(index=False))
 
@@ -96,5 +96,5 @@ for name, d, fs in [("cancellation", can, ["ak", "reddy", "ours", "sg"]), ("flig
 t = pd.DataFrame(rows)
 tot = t.groupby("formalisation")[["wrong", "never_reached"]].sum().reset_index(); tot["clause"] = "all three"; tot["analysis"] = "wrong states never reached"
 t = pd.concat([t, tot]); t["share"] = (t.never_reached / t.wrong).round(2)
-res = pd.concat([res, t]); res.to_csv(f"{O}/review_round2.csv", index=False)
+res = pd.concat([res, t]); res.to_csv(f"{O}/robustness_checks.csv", index=False)
 print("==", "wrong states never reached"); print(t.to_string(index=False))
