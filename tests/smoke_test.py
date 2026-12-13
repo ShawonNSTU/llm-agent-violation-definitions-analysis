@@ -54,6 +54,11 @@ check("classes all three raters agree on", int((v[["author", "R1", "R2"]].nuniqu
 ce = pd.read_csv(R / "class_errors.csv")
 check("formalisation-class errors under the majority verdicts", len(ce), 19)
 ws = pd.read_csv(R / "wrong_states.csv"); ws = ws[(ws.clause == "all three") & (ws.formalisation == "reddy")].iloc[0]
+c1 = pd.read_csv(R / "c1_reachability.csv")
+check("C1-state reservations per benchmark, and how many a task involves",
+      (c1.groupby("benchmark").size().to_dict(), int(c1.in_any_task.sum())), ({"tau-bench": 7, "tau2-bench": 7}, 0))
+r6 = pd.read_csv(R / "psd_cancel_reasons6.csv")
+check("cancellation space with two more reasons: states", len(r6), 288)
 check("Reddy et al.: wrong states, never reached", (int(ws.wrong_states), int(ws.never_reached)), (21, 10))
 print("all checks passed" if ok else "SOME CHECKS FAILED")
 sys.exit(0 if ok else 1)

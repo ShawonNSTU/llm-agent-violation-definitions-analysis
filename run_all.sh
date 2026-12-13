@@ -37,6 +37,8 @@ replay)
   # 4. join: $PY scripts/combine_verdicts.py results
   # 5. policy spaces (each a few minutes):
   $PYR -I scripts/psd_probe_cancel.py results/psd_cancel4.csv
+  PSD_MORE_REASONS=1 $PYR -I scripts/psd_probe_cancel.py results/psd_cancel_reasons6.csv
+  $PY -I scripts/c1_reachability.py results
   $PYR -I scripts/psd_probe_flights.py results/psd_flights.csv
   $PYR -I scripts/psd_probe_bags_booking.py results/psd_bags.csv results/psd_booking.csv
   $PYR -I scripts/psd_probe_retail.py results/psd_retail.csv

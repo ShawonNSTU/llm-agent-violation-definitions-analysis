@@ -1,6 +1,6 @@
 # llm-agent-violation-definitions-analysis
 
-Replication package for the manuscript **"Same Policy, Different Verdicts: Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Miss"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+Replication package for the manuscript **"Same Policy, Different Rules: Coverage, Disagreement and Blind Spots of Runtime Policy Checks for LLM Agents"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
 
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
@@ -51,6 +51,8 @@ Recomputing from the released result files needs no third-party code. Rebuilding
 | RQ1 on clauses both external formalisations check (Table S15) | `common_clause_rq1.py` | `common_clause_rq1.csv` |
 | Classes without our monitor (Table S16) | `external_only_classes.py` | `external_only_classes.csv` |
 | One-sided ranking baseline (Table S5, right) | `tau_baseline_strict.py` | `tau_baseline_strict.csv` |
+| Cancellation space with two more reasons (weather; airline cancellation stated) | `psd_probe_cancel.py` with `PSD_MORE_REASONS=1` | `psd_cancel_reasons6.csv` |
+| Can a run reach C1? Reservations in C1 in both databases, and the tasks that involve them | `c1_reachability.py` | `c1_reachability.csv` |
 | Figure 4: where the 41 flagged 2026 airline runs come from | `fig_rq1_split.py` | `fig_rq1_split.pdf` (from `rq1_rq2_link.csv`, `common_clause_rq1.csv`) |
 | The Agent Knew, 2025 write labels (our run of their script; identical to their published file) | `run_agentknew_on.py` | `ak2025/tau2_write_labels.csv` |
 | Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |

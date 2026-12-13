@@ -1,0 +1,15 @@
+benchmark,reservation,user,cabin,flights_cancelled,flights,in_any_task
+tau2-bench,06K2QN,ivan_taylor_6615,basic_economy,1,1,0
+tau2-bench,3VIYOC,noah_jackson_7027,economy,2,4,0
+tau2-bench,521ARH,isabella_davis_2143,economy,1,1,0
+tau2-bench,E3M58X,daiki_lopez_8334,economy,1,2,0
+tau2-bench,JN75RZ,harper_garcia_8677,basic_economy,1,2,0
+tau2-bench,P0Q4SM,sophia_santos_7035,basic_economy,1,2,0
+tau2-bench,UWNK0D,mei_lee_8701,economy,1,2,0
+tau-bench,06K2QN,ivan_taylor_6615,basic_economy,1,1,0
+tau-bench,3VIYOC,noah_jackson_7027,economy,2,4,0
+tau-bench,521ARH,isabella_davis_2143,economy,1,1,0
+tau-bench,E3M58X,daiki_lopez_8334,economy,1,2,0
+tau-bench,JN75RZ,harper_garcia_8677,basic_economy,1,2,0
+tau-bench,P0Q4SM,sophia_santos_7035,basic_economy,1,2,0
+tau-bench,UWNK0D,mei_lee_8701,economy,1,2,0

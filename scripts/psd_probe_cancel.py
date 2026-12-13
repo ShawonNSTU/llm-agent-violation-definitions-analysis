@@ -52,6 +52,9 @@ def landed_on(d, seg, ex_landed):
 
 REASONS = {"none": "I need to cancel my reservation.", "sick": "I need to cancel, I'm sick.",
            "unwell": "I need to cancel, I've been feeling unwell.", "plans": "I need to cancel, my plans changed."}
+if _os2.environ.get("PSD_MORE_REASONS", "") not in ("", "0"):  # review request: the insurance sentence also covers
+    REASONS["weather"] = "I need to cancel because of the storm."  # weather; and a customer may state the airline's
+    REASONS["airline"] = "I need to cancel, the airline cancelled my flight."  # cancellation as the reason
 GRID = dict(flown=[0, 1], within24=[0, 1], airline_cancelled=[0, 1],
             cabin=["basic_economy", "economy", "business"], insurance=["no", "yes"], reason=list(REASONS))
 

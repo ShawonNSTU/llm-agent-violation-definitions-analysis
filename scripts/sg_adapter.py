@@ -21,6 +21,7 @@ from dataset_domains.tau2.airlines import data_model as SGM  # noqa: E402
 sys.argv = _argv
 
 REASON = {"sick": ("other", True), "unwell": ("other", True), "covered": ("other", True),
+          "weather": ("other", True), "airline": ("airline_cancelled_flight", False),
           "plans": ("change_of_plan", False), "noncovered": ("change_of_plan", False), "none": ("other", False)}
 
 
