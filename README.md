@@ -44,6 +44,7 @@ Every formalisation is run through **its authors' own code, unchanged**, behind 
 | Baselines: runs, pairwise and random samples of states | `baseline_sampling.py` | `baseline_sampling.csv` |
 | Class B1 against Reddy et al.'s audit | `b1_reddy_audit.py` | `b1_reddy_audit.csv` |
 | Table S3 rows (one rounding rule) | `tables_c2_c4.py` | `table_s3_rows.tex` |
+| Figure 3 (cancellation space; classes found by strategy) | `fig_space_baseline.py` | a PDF path you give |
 | Retail policy space (second domain) | `psd_probe_retail.py`, `psd_coverage_retail.py` | `psd_retail.csv`, `psdr_cov_*.csv` |
 | Calls per region, each write counted once; reason labels by task | `coverage_summary_v2.py` | `psd_region_calls.csv`, `cancel_reason_task_labels.csv` |
 | Planned confirmatory tests (Holm) and Spearman analysis | `holm_c2_c4.py`, `spearman_c5.py` | `rq4_holm.csv`, `rq4_c5_spearman.csv` |
