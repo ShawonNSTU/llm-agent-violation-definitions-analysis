@@ -44,6 +44,8 @@ cc = pd.read_csv(R / "common_clause_rq1.csv")
 c26 = cc[(cc.dataset == "frontier2026") & (cc.clauses == "cancel")].iloc[0]
 check("2026 cancellation-only: flagged by both / either", (int(c26.both), int(c26.either)), (13, 13))
 ex = pd.read_csv(R / "external_only_classes.csv").set_index("variant").classes
+c25 = cc[(cc.dataset == "heldout2025") & (cc.clauses == "cancel")]
+check("2025 cancellation-only: flagged by both / either", (int(c25.both.iloc[0]), int(c25.either.iloc[0])) if len(c25) else None, (129, 129))
 check("classes without our monitor (AK, Reddy, SG)", int(ex["A: AK, Reddy, SG"]), 10)
 check("classes with AK and Reddy only", int(ex["C: AK, Reddy"]), 7)
 print("all checks passed" if ok else "SOME CHECKS FAILED")

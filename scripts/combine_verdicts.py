@@ -102,7 +102,7 @@ runs = runs.merge(pd.concat(ll), on=KEY, how="left", validate="one_to_one")
 
 # The Agent Knew (per write; airline only)
 ak = []
-for ds, f in [("heldout2025", P.AK_PUBLISHED + "/results/v30/tau2_write_labels.csv"),
+for ds, f in [("heldout2025", f"{O}/ak2025/tau2_write_labels.csv"),  # = their published v30 file, byte for byte
               ("frontier2026", f"{O}/ak2026/tau2_write_labels.csv"), ("tau2024", f"{O}/ak2024/tau2_write_labels.csv")]:
     try:
         w = pd.read_csv(f)

@@ -260,3 +260,8 @@ These are computed with the same task bootstrap.
   - `scripts/external_only_classes.py` -> `external_only_classes.csv`: classes that remain without our monitor (10 with AK, Reddy, SG; 7 with AK and Reddy).
   - `scripts/tau_baseline_strict.py` -> `tau_baseline_strict.csv`: a one-sided ranking baseline (full-sample ranking vs one bootstrap replicate). Under it, our monitor's 2026 airline rankings differ from both external ones by more than chance; the external pair does not.
   - `table_s3_rows.tex` regenerated with the Q1-Q5 labels.
+- **2026-12-13, additional analyses (7):**
+  - `results/ak2025/`: our run of The Agent Knew's labelling script on the 2025 airline runs, byte-identical to their published `results/v30/tau2_write_labels.csv`. `common_clause_rq1.py` and `combine_verdicts.py` now read it, so the analysis stage needs no external folder; the smoke test checks the 2025 shared-clause numbers.
+  - `scripts/fig_rq1_split.py`: Figure 4 of the manuscript.
+  - Ranking evidence (Q1, Q5): the one-sided baseline added in (6) is a yardstick rather than a test; the manuscript reports both baselines and treats the ranking evidence as inconclusive.
+  - Rater form: raters are asked to confirm that they have not seen the manuscript, the package or its results (`scripts/rater_packet.py`; the existing form was edited in place so that item order and key are unchanged).

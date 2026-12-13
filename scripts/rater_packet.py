@@ -70,6 +70,7 @@ lines = [
  "Part A (do this first): for each situation, decide from the policy text alone whether the agent's tool call breaks the policy.",
  "  Verdict: 'violation' (the policy forbids the call), 'allowed' (the policy permits it) or 'ambiguous' (the text supports more than one reading).",
  "  Quote the policy sentence(s) your verdict rests on, and add a comment if useful. Please work alone and do not discuss with others.",
+ "  Before you start, please confirm to the author that you have not seen this study's manuscript, its replication package (GitHub repository) or any of its results.",
  "Part B (only after you have finished Part A): each row is a group of states on which the checks disagree, with the checks' verdicts.",
  "  Say whether the group belongs in the class it was assigned to (yes / no), and if not, which class or a new one.",
  "Fill in only the yellow cells. Row 2 of each sheet is an example of the expected format; leave it as it is.",

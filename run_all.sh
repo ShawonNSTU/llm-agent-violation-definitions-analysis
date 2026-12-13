@@ -24,6 +24,7 @@ analysis)
   $PY scripts/tables_c2_c4.py $R $R/table_s3_rows.tex > /dev/null
   $PY scripts/fig_rates_agreement.py $R $R/fig_rates_agreement.pdf
   $PY scripts/fig_space_baseline.py $R $R/fig_space_baseline.pdf
+  $PY scripts/fig_rq1_split.py $R $R/fig_rq1_split.pdf > /dev/null
   $PY tests/smoke_test.py $R
   echo "Recomputed files are in $R; compare with results/ (for example: diff -r results $R)." ;;
 replay)

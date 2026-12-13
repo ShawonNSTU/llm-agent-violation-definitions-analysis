@@ -51,6 +51,8 @@ Recomputing from the released result files needs no third-party code. Rebuilding
 | RQ1 on clauses both external formalisations check (Table S15) | `common_clause_rq1.py` | `common_clause_rq1.csv` |
 | Classes without our monitor (Table S16) | `external_only_classes.py` | `external_only_classes.csv` |
 | One-sided ranking baseline (Table S5, right) | `tau_baseline_strict.py` | `tau_baseline_strict.csv` |
+| Figure 4: where the 41 flagged 2026 airline runs come from | `fig_rq1_split.py` | `fig_rq1_split.pdf` (from `rq1_rq2_link.csv`, `common_clause_rq1.csv`) |
+| The Agent Knew, 2025 write labels (our run of their script; identical to their published file) | `run_agentknew_on.py` | `ak2025/tau2_write_labels.csv` |
 | Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |
 | Region compression | `psd_regions.py` | `psd_regions.csv` |
 | Live-state monitor, Reddy full bundle, external pair as primary | `monitor_s7.py` (`LIVE_STATE=1`), `replay_reddy_gates.py ... all`, `variants.py` | `ours/*_live.csv`, `reddy_airline_*_all.csv`, `variants_*.csv` |

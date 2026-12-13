@@ -11,7 +11,7 @@ formalisations check, and Reddy et al.'s read-before-write gate, which concerns 
 Positive agreement with a 95% percentile interval from 2,000 resamples of tasks (seed 20261216); for the unrestricted
 row the interval is taken from rq1_agreement.csv, so that it is the one reported in the paper.
 Output: common_clause_rq1.csv. Usage: python common_clause_rq1.py <results_dir>
-2025 rows need The Agent Knew's published labels (AK_PUBLISHED in config.env); they are skipped if absent.
+2025 rows use results/ak2025/, our run of The Agent Knew's labelling script on the 2025 runs (byte-identical to their published file).
 """
 import os
 import sys
@@ -58,7 +58,7 @@ def pos(g):
 r = pd.read_csv(f"{O}/runs_all_definitions.csv")
 main = pd.read_csv(f"{O}/rq1_agreement.csv"); main = main[(main.a == "ak_na") & (main.b == "reddy")]
 src = {"frontier2026": (f"{O}/ak2026/tau2_write_labels.csv", f"{O}/reddy_airline_2026.csv"),
-       "heldout2025": (f"{P.AK_PUBLISHED}/results/v30/tau2_write_labels.csv", f"{O}/reddy_airline_heldout.csv")}
+       "heldout2025": (f"{O}/ak2025/tau2_write_labels.csv", f"{O}/reddy_airline_heldout.csv")}
 rng = np.random.default_rng(20261216)
 rows = []
 for ds, (fa, fr) in src.items():
