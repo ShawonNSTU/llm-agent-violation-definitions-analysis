@@ -1,6 +1,6 @@
 # llm-agent-violation-definitions-analysis
 
-Replication package for the manuscript **"Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal: An Empirical Study with Policy-Space Differencing"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+Replication package for the manuscript **"Same Policy, Different Verdicts: Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Miss"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
 
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
