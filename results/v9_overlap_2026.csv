@@ -1,0 +1,6 @@
+set,any,all,n_ak_na,n_reddy,exactly_1,n_reddy_all,n_ours_state_fix,exactly_2,n_ours_live
+"AK, Reddy (headline bundle)",41,13,34,20.0,28,,,,
+"AK, Reddy (full bundle)",41,14,34,,27,21.0,,,
+"AK, Reddy, ours (initial state)",80,13,34,20.0,67,,52.0,0.0,
+"AK, Reddy, ours (live state)",52,13,34,20.0,39,,,0.0,24.0
+"AK, Reddy (full bundle), ours (live state)",52,13,34,,38,21.0,,1.0,24.0

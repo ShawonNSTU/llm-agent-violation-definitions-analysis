@@ -1,0 +1,7 @@
+clause,states,classes,observed_runs,random25_found_mean,random50_found_mean,pairwise_size,pairwise_found_mean,pairwise_all_found,random_found_mean,random_all_found,missed_by_runs
+cancellation,192,3,2,2.29,2.86,14,1.05,0.03,1.01,0.03,C1
+flight change,96,5,5,4.24,4.74,14,3.98,0.17,3.69,0.12,
+baggage,316,2,2,1.56,1.87,23,1.2,0.2,1.21,0.21,
+booking,208,3,3,2.84,2.99,12,2.0,0.21,1.93,0.19,
+retail,182,4,3,1.82,2.94,49,1.88,0.03,1.94,0.05,R1
+all,994,17,15,12.75,15.4,112,10.11,,9.78,,C1 R1

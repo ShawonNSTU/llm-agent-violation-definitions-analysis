@@ -1,0 +1,39 @@
+family,test,definition,est,lo,hi,p,p_holm,m,reject_05
+2025->2026,C2 airline,ours_live,-18.41,-26.5,-10.43,0.0005,0.0035,7.0,True
+2025->2026,C2 retail,ours_live,-5.42,-7.93,-3.14,0.0005,0.0035,7.0,True
+2025->2026,C2 retail,llmc,-0.86,-1.47,-0.31,0.0005,0.0035,7.0,True
+2025->2026,C2 airline,ak_na,-20.82,-29.59,-12.59,0.0005,0.0035,7.0,True
+2025->2026,C2 retail,reddy,-5.73,-8.74,-3.04,0.0005,0.0035,7.0,True
+2025->2026,C2 airline,reddy,-18.7,-27.22,-10.93,0.0005,0.0035,7.0,True
+2025->2026,C2 airline,llmc,-0.46,-1.34,0.38,0.301,0.301,7.0,False
+frontier2026,C3 airline,ak_na,121.52,25.75,197.89,0.0005,0.005,10.0,True
+frontier2026,C3 airline,ours_live,8.94,1.27,16.76,0.015710919088766692,0.14139827179890024,10.0,False
+frontier2026,C4,ours_live,0.99,-0.36,2.49,0.161,1.0,10.0,False
+frontier2026,C4,reddy,-0.73,-1.97,0.53,0.255,1.0,10.0,False
+frontier2026,C3 retail,reddy,0.74,0.3,1.29,0.307,1.0,10.0,False
+frontier2026,C3 retail,ours_live,1.53,0.25,6.82,0.5388082123184778,1.0,10.0,False
+frontier2026,C4,llmc,0.16,-0.19,0.69,0.587,1.0,10.0,False
+frontier2026,C3 retail,llmc,1.17,0.0,6.67,0.9637414608512874,1.0,10.0,False
+frontier2026,C3 airline,llmc,,,,,,10.0,False
+frontier2026,C3 airline,reddy,,,,,,10.0,False
+heldout2025,C3 airline,ours_live,11.37,3.99,81.04,0.0005,0.005,10.0,True
+heldout2025,C4,ours_live,13.98,5.94,22.46,0.0005,0.005,10.0,True
+heldout2025,C3 airline,ak_na,8.71,3.87,42.31,0.0005,0.005,10.0,True
+heldout2025,C3 airline,reddy,25.7,11.43,163.27,0.0005,0.005,10.0,True
+heldout2025,C3 retail,reddy,2.8,1.72,4.48,0.0005,0.005,10.0,True
+heldout2025,C4,reddy,12.23,4.64,20.55,0.002,0.01,10.0,True
+heldout2025,C3 retail,ours_live,2.06,1.29,3.28,0.005,0.02,10.0,True
+heldout2025,C3 airline,llmc,5.84,0.0,11.74,0.2140625,0.6421874999999999,10.0,False
+heldout2025,C3 retail,llmc,2.12,0.52,6.65,0.215,0.6421874999999999,10.0,False
+heldout2025,C4,llmc,-0.24,-1.11,0.69,0.608,0.6421874999999999,10.0,False
+tau2024,C3 retail,ours_live,6.59,3.34,19.87,0.0005,0.005,10.0,True
+tau2024,C3 airline,ak_na,3.73,1.67,15.59,0.0005,0.005,10.0,True
+tau2024,C3 retail,reddy,3.47,2.07,7.04,0.0005,0.005,10.0,True
+tau2024,C4,reddy,9.06,2.27,16.06,0.004,0.028,10.0,True
+tau2024,C4,ours_live,9.2,1.52,17.13,0.015,0.09,10.0,False
+tau2024,C3 airline,ours_live,2.77,1.19,10.82,0.01603206412825651,0.09,10.0,False
+tau2024,C4,llmc,1.78,0.2,3.61,0.022,0.09,10.0,False
+tau2024,C3 airline,reddy,2.42,1.06,10.56,0.03907815631262525,0.11723446893787574,10.0,False
+tau2024,C3 retail,llmc,1.31,0.23,5.56,0.6904881731253145,1.0,10.0,False
+tau2024,C3 airline,llmc,1.21,0.35,3.5,0.7597597597597597,1.0,10.0,False
+sensitivity (not in Holm family),C2 airline,reddy_all,-21.0,-28.48,-13.25,0.0005,,,

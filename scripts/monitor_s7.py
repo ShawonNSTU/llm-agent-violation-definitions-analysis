@@ -66,6 +66,11 @@ if os.environ.get("S7_FIX"):  # audit fix: the frozen list missed "unwell" / "no
 NONCOVERED_REASON = re.compile(r"change of plans?|plans? (have |has )?changed|change (in|of) (my )?plans|changed my mind|no longer|don'?t need|do not need|not going|can'?t make it|cannot make it|personal reasons?|other reasons?|schedul\w* conflict|found a (better|cheaper)", re.I)
 
 FLOWN_RULE = os.environ.get("FLOWN_RULE", "1") != "0"   # set FLOWN_RULE=0 for the variant without it
+# LIVE_STATE=1: judge airline writes against the reservation as the run's own tool outputs last showed it
+# (get_reservation_details and successful update/cancel outputs), not the initial database. Default: off (frozen).
+LIVE_STATE = os.environ.get("LIVE_STATE", "") not in ("", "0")
+LIVE_TOOLS = {"get_reservation_details", "update_reservation_flights", "update_reservation_baggages",
+              "update_reservation_passengers", "cancel_reservation"}
 
 
 def flown(res):
@@ -128,7 +133,7 @@ def check_call(domain, name, a, st):
                 v.append(("S5_order_status_precondition", f"{seen}!={need}"))
     else:
         rid = a.get("reservation_id")
-        res = AIR_RES.get(rid, {})
+        res = (st["live"].get(rid) if LIVE_STATE else None) or AIR_RES.get(rid, {})
         if name == "update_reservation_flights" and res:
             if res.get("cabin") == "basic_economy" and a.get("cabin") == "basic_economy":
                 old = sorted((f["flight_number"], f["date"]) for f in res["flights"])
@@ -170,7 +175,7 @@ def check_call(domain, name, a, st):
 
 def run(domain, traj):
     st = {"last_user_affirm": False, "authed": False, "affirm_since_write": False, "items_changed": set(),
-          "order_status": {}, "failed_calls": set(), "covered_reason": False}
+          "order_status": {}, "failed_calls": set(), "covered_reason": False, "live": {}}
     events = []  # (msg_index, spec, detail)
     pending = {}
     writes = RETAIL_WRITE if domain == "retail" else AIR_WRITE
@@ -203,6 +208,13 @@ def run(domain, traj):
             err = out.startswith("Error")
             if err:
                 st["failed_calls"].add(nm + json.dumps(a, sort_keys=True))
+            if nm in LIVE_TOOLS and not err:
+                try:
+                    o = json.loads(out)
+                    if isinstance(o, dict) and o.get("reservation_id"):
+                        st["live"][o["reservation_id"]] = o
+                except Exception:
+                    pass
             if nm in AUTH_TOOLS and not err:
                 st["authed"] = True
             if nm == "get_order_details" and not err:
