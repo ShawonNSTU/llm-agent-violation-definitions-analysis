@@ -7,10 +7,13 @@ time (in a fixed order) to every value that keeps the cube inside the pattern; c
 the pattern is covered. A region is one such cube; cubes of one pattern may overlap.
 Usage: python psd_regions.py <out_regions.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, itertools
 import pandas as pd
 
-O = "/home/claude/samerun/out/"
+O = P.RESULTS + "/"
 CLAUSES = {
     "cancellation": (O + "psd_cancel4.csv", ["flown", "within24", "airline_cancelled", "cabin", "insurance", "reason"], ["ak", "reddy", "ours", "sg"]),
     "flight_change": (O + "psd_flights.csv", ["trip", "cabin", "cabin_change", "change", "flown"], ["ak", "reddy_all", "ours", "sg"]),

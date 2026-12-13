@@ -1,8 +1,11 @@
 """Re-evaluate each pilot witness and print every definition's reading of its writes (for the cause taxonomy)."""
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, collections
 sys.argv = [sys.argv[0]] + sys.argv[1:]
 import importlib.util
-spec = importlib.util.spec_from_file_location("ddp", "/home/claude/samerun/scripts/ddmin_pilot.py")
+spec = importlib.util.spec_from_file_location("ddp", P.SCRIPTS + "/ddmin_pilot.py")
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 sims, tasks = D.load()
 by = {s["id"]: (m, s) for m, s in sims}

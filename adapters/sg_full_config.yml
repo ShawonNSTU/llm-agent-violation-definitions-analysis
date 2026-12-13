@@ -1,9 +1,9 @@
 DATASET:
   NAME: "tau2"
   DOMAIN: "airline"
-  DOMAIN_PATH: "/home/claude/hyn0027/agent-symbolic-guardrails/experiments/data/tau2/domains/"
+  DOMAIN_PATH: "${SG_REPO}/experiments/data/tau2/domains/"
   USER_SIMULATION_PATH: "/Users/yhong3/Documents/Research/Software Security/working_repo/mcp-agent/experiments/data/tau2/user_simulator/"
-  AIRLINE_DB_PATH: "/home/claude/hyn0027/agent-symbolic-guardrails/experiments/data/tau2/domains/airline/db.json"
+  AIRLINE_DB_PATH: "${SG_REPO}/experiments/data/tau2/domains/airline/db.json"
 
 SETTINGS:
   LOG_PATH: "/tmp/sg_logs/"

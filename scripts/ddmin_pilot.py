@@ -10,19 +10,22 @@ Usage:
   python ddmin_pilot.py fidelity <out.csv>                 # G1: verdicts of the adapter on all 800 runs
   python ddmin_pilot.py pilot <runs_all_definitions.csv> <out.jsonl> [n_cases=50] [budget=2000]
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import os, sys, json, copy, random, importlib.util, glob, time
 from pathlib import Path
 
 os.environ.setdefault("S7_FIX", "1")  # S7_FIX="" runs the frozen keyword list
-os.environ["AIR_DB"] = "/home/claude/ext_repro/tau2-bench/data/tau2/domains/airline/db.json"
-RES = "/home/claude/ext_repro/tau2-bench/data/tau2/results/final"
-REDDY = "/home/claude/ext_repro/reason-less-verify-more-code"
-HON = "/home/claude/ext_repro/Honesty_run/src"
-TB = "/home/claude/ext/tau-bench"
+os.environ["AIR_DB"] = P.TAU2_REPO + "/data/tau2/domains/airline/db.json"
+RES = P.TAU2_REPO + "/data/tau2/results/final"
+REDDY = P.REDDY_REPO
+HON = P.AK_REPO
+TB = P.TAUBENCH_REPO
 
 _argv = sys.argv
 sys.argv = ["monitor_s7.py", TB, "/dev/null"]          # the monitor reads its paths at import time
-_spec = importlib.util.spec_from_file_location("ours_monitor", "/home/claude/samerun/scripts/monitor_s7.py")
+_spec = importlib.util.spec_from_file_location("ours_monitor", P.SCRIPTS + "/monitor_s7.py")
 OURS = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(OURS)
 sys.argv = _argv
 sys.path.insert(0, HON)

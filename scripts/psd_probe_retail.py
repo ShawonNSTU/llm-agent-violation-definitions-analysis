@@ -16,11 +16,14 @@ Attributes (from the retail policy's write clauses):
 Output: one row per state with both verdicts and Reddy et al.'s firing gate.
 Usage: python psd_probe_retail.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, copy, itertools, csv, importlib.util
 
-REDDY = "/home/claude/ext_repro/reason-less-verify-more-code"
-sys.argv, _argv = ["monitor_s7.py", "/home/claude/ext/tau-bench", "/dev/null"], sys.argv  # monitor reads paths at import
-_spec = importlib.util.spec_from_file_location("ours_monitor", "/home/claude/samerun/scripts/monitor_s7.py")
+REDDY = P.REDDY_REPO
+sys.argv, _argv = ["monitor_s7.py", P.TAUBENCH_REPO, "/dev/null"], sys.argv  # monitor reads paths at import
+_spec = importlib.util.spec_from_file_location("ours_monitor", P.SCRIPTS + "/monitor_s7.py")
 OURS = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(OURS)
 sys.argv = _argv
 sys.path.insert(0, REDDY)

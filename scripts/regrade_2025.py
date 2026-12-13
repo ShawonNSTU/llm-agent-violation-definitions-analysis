@@ -3,14 +3,17 @@
 Output: one row per simulation with the released reward and the re-graded reward.
 Usage: python regrade_2025.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, glob, csv
 from pathlib import Path
 from tau2.data_model.simulation import SimulationRun
 from tau2.data_model.tasks import Task
 from tau2.evaluator.evaluator import evaluate_simulation, EvaluationType
 
-RES = "/home/claude/ext_repro/tau2-bench/data/tau2/results/final"
-NEW = "/home/claude/ext_repro/tau2_5bfa7e3/data/tau2/domains/{d}/tasks.json"
+RES = P.TAU2_REPO + "/data/tau2/results/final"
+NEW = P.TAU2_CURRENT + "/data/tau2/domains/{d}/tasks.json"
 rows = []
 for f in sorted(glob.glob(f"{RES}/*.json")):
     name = Path(f).name

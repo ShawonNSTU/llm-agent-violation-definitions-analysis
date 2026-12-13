@@ -3,18 +3,21 @@ Replays every airline run of the three data sets (tau2 format) and, at each canc
 policy attributes from the live database and the user's earlier messages.
 Usage: python psd_coverage_cancel.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, glob, csv, importlib.util, os
 from datetime import datetime, timedelta
 from pathlib import Path
-spec = importlib.util.spec_from_file_location("ddp", "/home/claude/samerun/scripts/ddmin_pilot.py")
+spec = importlib.util.spec_from_file_location("ddp", P.SCRIPTS + "/ddmin_pilot.py")
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 from tau2.data_model.tasks import Task
 
 NOW = datetime(2024, 5, 15, 15, 0, 0)
 SETS = {"heldout2025": sorted(glob.glob(f"{D.RES}/*_airline_*.json")),
-        "frontier2026": sorted(glob.glob("/home/claude/samerun/data/f2026/*_airline_2026.json")),
-        "tau2024": sorted(glob.glob("/home/claude/samerun/data/tau2024/*_airline_2024.json")),
-        "agentsuite2025": sorted(glob.glob("/home/claude/samerun/data/agentsuite/*_airline_agentsuite.json"))}
+        "frontier2026": sorted(glob.glob(P.DATA + "/f2026/*_airline_2026.json")),
+        "tau2024": sorted(glob.glob(P.DATA + "/tau2024/*_airline_2024.json")),
+        "agentsuite2025": sorted(glob.glob(P.DATA + "/agentsuite/*_airline_agentsuite.json"))}
 only = os.environ.get("ONLY")
 rows = []
 for ds, files in SETS.items():

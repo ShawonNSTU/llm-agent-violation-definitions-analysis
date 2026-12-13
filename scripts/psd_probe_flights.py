@@ -12,13 +12,16 @@ its own code, unchanged:
             rejection tagged api_check is a violation, one tagged only "implemented" makes the state invalid
 Usage: python psd_probe_flights.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, copy, itertools, csv, importlib.util, re
-spec = importlib.util.spec_from_file_location("ddp", "/home/claude/samerun/scripts/ddmin_pilot.py")
+spec = importlib.util.spec_from_file_location("ddp", P.SCRIPTS + "/ddmin_pilot.py")
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 from tau2.registry import registry
 from src.gates.base import run_gates
 from src.gates.policy import BasicEconomyFlightChangeGate, RouteImmutabilityGate, CabinChangeOnFlownGate
-sys.path.insert(0, "/home/claude/samerun/scripts")
+sys.path.insert(0, P.SCRIPTS)
 import sg_adapter as SG
 from dataset_domains.tau2 import safety_check as SGSC
 

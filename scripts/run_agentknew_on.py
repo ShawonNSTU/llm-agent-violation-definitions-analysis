@@ -5,9 +5,12 @@ No line of their code is changed.
 
 Usage: python run_agentknew_on.py <honesty_run_dir> <results_dir> <out_dir>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import os as _os, sys as _sys
 if _os.environ.get("TAU1_SEMANTICS"):
-    _sys.path.insert(0, "/home/claude/samerun/scripts")
+    _sys.path.insert(0, P.SCRIPTS)
     import tau1_semantics  # noqa: F401  (restores tau-bench 2024 tool behaviour; see module docstring)
 import importlib.util, sys
 from pathlib import Path

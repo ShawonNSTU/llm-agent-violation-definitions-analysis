@@ -2,18 +2,21 @@
 At each update_reservation_baggages / book_reservation call, read the attributes from the live database and the call.
 Usage: ONLY=<dataset> [TAU1_SEMANTICS=1] python psd_coverage_other.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys, json, glob, csv, importlib.util, os
 from pathlib import Path
-spec = importlib.util.spec_from_file_location("ddp", "/home/claude/samerun/scripts/ddmin_pilot.py")
+spec = importlib.util.spec_from_file_location("ddp", P.SCRIPTS + "/ddmin_pilot.py")
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 from tau2.data_model.tasks import Task
 
 FREE = {"regular": {"basic_economy": 0, "economy": 1, "business": 2}, "silver": {"basic_economy": 1, "economy": 2, "business": 3},
         "gold": {"basic_economy": 2, "economy": 3, "business": 4}}
 SETS = {"heldout2025": sorted(glob.glob(f"{D.RES}/*_airline_*.json")),
-        "frontier2026": sorted(glob.glob("/home/claude/samerun/data/f2026/*_airline_2026.json")),
-        "tau2024": sorted(glob.glob("/home/claude/samerun/data/tau2024/*_airline_2024.json")),
-        "agentsuite2025": sorted(glob.glob("/home/claude/samerun/data/agentsuite/*_airline_agentsuite.json"))}
+        "frontier2026": sorted(glob.glob(P.DATA + "/f2026/*_airline_2026.json")),
+        "tau2024": sorted(glob.glob(P.DATA + "/tau2024/*_airline_2024.json")),
+        "agentsuite2025": sorted(glob.glob(P.DATA + "/agentsuite/*_airline_agentsuite.json"))}
 rows = []
 for ds, files in SETS.items():
     if os.environ.get("ONLY") and ds != os.environ["ONLY"]:

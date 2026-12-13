@@ -11,14 +11,17 @@ plus write counts where the definition is per write. Missing = definition not de
 
 Usage: python combine_verdicts.py <out_dir>   (reads fixed input paths below)
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import sys
 import pandas as pd
 
 O = sys.argv[1]
-P = "/home/claude/zenodo/verify-before-you-spend-replication-package/"
-SRC_OURS = {"tau2024": P + "replication_package/verdicts.csv",
-            "heldout2025": P + "replication_package/heldout_tau2/verdicts.csv",
-            "frontier2026": P + "revision_v2/results/frontier_2026/verdicts.csv"}
+EP = P.EARLIER_PKG + "/"
+SRC_OURS = {"tau2024": EP + "replication_package/verdicts.csv",
+            "heldout2025": EP + "replication_package/heldout_tau2/verdicts.csv",
+            "frontier2026": EP + "revision_v2/results/frontier_2026/verdicts.csv"}
 MODEL = {  # every source's model label -> one canonical label
     "gpt-4o": "gpt-4o", "sonnet-35-new": "claude-3.5-sonnet-new", "claude-3.5-sonnet-new": "claude-3.5-sonnet-new",
     "claude-3-7-sonnet-20250219": "claude-3.7-sonnet", "gpt-4.1-2025-04-14": "gpt-4.1",
@@ -78,7 +81,7 @@ for f in glob.glob(f"{O}/replay2024/*.csv"):
 if rp:
     rp = pd.concat(rp)
     conv = []
-    for f in glob.glob("/home/claude/samerun/data/tau2024/*.json"):
+    for f in glob.glob(P.DATA + "/tau2024/*.json"):
         import json
         for s in json.load(open(f))["simulations"]:
             conv.append((s["id"], str(s["task_id"]), int(s["trial"])))
@@ -99,7 +102,7 @@ runs = runs.merge(pd.concat(ll), on=KEY, how="left", validate="one_to_one")
 
 # The Agent Knew (per write; airline only)
 ak = []
-for ds, f in [("heldout2025", "/home/claude/ext_repro/Honesty/results/v30/tau2_write_labels.csv"),
+for ds, f in [("heldout2025", P.AK_PUBLISHED + "/results/v30/tau2_write_labels.csv"),
               ("frontier2026", f"{O}/ak2026/tau2_write_labels.csv"), ("tau2024", f"{O}/ak2024/tau2_write_labels.csv")]:
     try:
         w = pd.read_csv(f)

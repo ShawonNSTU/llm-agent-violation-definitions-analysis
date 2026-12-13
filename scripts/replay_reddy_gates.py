@@ -10,9 +10,12 @@ A write call that the suite rejects is a "would-fire". The agent's later behavio
 Usage: python replay_reddy_gates.py <reddy_repo> <results_dir> <domain> <suite> <out.csv>
   suite: optimal (headline four airline gates), all, retail_all
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import os as _os, sys as _sys
 if _os.environ.get("TAU1_SEMANTICS"):
-    _sys.path.insert(0, "/home/claude/samerun/scripts")
+    _sys.path.insert(0, P.SCRIPTS)
     import tau1_semantics  # noqa: F401  (restores tau-bench 2024 tool behaviour; see module docstring)
 import glob, json, sys, csv
 from pathlib import Path

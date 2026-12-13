@@ -9,18 +9,21 @@ policy space (scripts/psd_probe_retail.py) are read from the live database and t
   same_product  modify-items / exchange: whether every new item is a variant of the old item's product
 Usage: ONLY=<dataset> [TAU1_SEMANTICS=1] python psd_coverage_retail.py <out.csv>
 """
+import os as _p_os, sys as _p_sys
+_p_sys.path.insert(0, _p_os.path.dirname(_p_os.path.abspath(__file__)))
+import paths as P  # noqa: E402  (locations from config.env)
 import os, sys, json, glob, csv
 from pathlib import Path
 if os.environ.get("TAU1_SEMANTICS"):
-    sys.path.insert(0, "/home/claude/samerun/scripts")
+    sys.path.insert(0, P.SCRIPTS)
     import tau1_semantics  # noqa: F401
 from tau2.data_model.tasks import Task
 from tau2.registry import registry
 
-RES = "/home/claude/ext_repro/tau2-bench/data/tau2/results/final"
+RES = P.TAU2_REPO + "/data/tau2/results/final"
 SETS = {"heldout2025": sorted(glob.glob(f"{RES}/*_retail_*.json")),
-        "frontier2026": sorted(glob.glob("/home/claude/samerun/data/f2026/*_retail_2026.json")),
-        "tau2024": sorted(glob.glob("/home/claude/samerun/data/tau2024/*_retail_2024.json"))}
+        "frontier2026": sorted(glob.glob(P.DATA + "/f2026/*_retail_2026.json")),
+        "tau2024": sorted(glob.glob(P.DATA + "/tau2024/*_retail_2024.json"))}
 WRITES = {"cancel_pending_order", "modify_pending_order_address", "modify_pending_order_payment",
           "modify_pending_order_items", "return_delivered_order_items", "exchange_delivered_order_items"}
 ONCE = {"modify_pending_order_items", "exchange_delivered_order_items"}

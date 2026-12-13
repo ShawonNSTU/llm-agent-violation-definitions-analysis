@@ -1,17 +1,27 @@
 # llm-agent-violation-definitions-analysis
 
-Replication package for the manuscript **"Policy-Space Differencing: Finding Where Published Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+Replication package for the manuscript **"Policy-Space Differencing: Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
 
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
 1. **On identical agent runs.** We re-score 9,196 public runs of 13 agents (2024–2026) under four formalisations: our earlier monitor, llmcontract, The Agent Knew, and Reddy et al.'s gates.
-2. **On the policy's state space (policy-space differencing).** We enumerate every combination of the facts each clause depends on, build each one as a concrete τ² state, and ask the formalisations for their verdict: in the airline domain The Agent Knew, Reddy et al., our earlier monitor and Symbolic Guardrails; in the retail domain Reddy et al. and our earlier monitor. We then compress the disagreements into regions and count how often the observed runs (10,696 runs) reach each region.
+2. **On the policy's state space (policy-space differencing).** We enumerate every combination of the facts each clause depends on, build each one as a concrete τ² state, and ask the formalisations for their verdict: in the airline domain The Agent Knew, Reddy et al., our earlier monitor and Symbolic Guardrails; in the retail domain Reddy et al. and our earlier monitor. We then compress the disagreements into exact regions, group them by cause into disagreement classes, and count how often the observed runs (10,696 runs) reach each class.
 
 Every formalisation is run through **its authors' own code, unchanged**, behind thin adapters.
 
+## Quick start
+
+```
+pip install -r requirements-analysis.txt
+./run_all.sh smoke        # Table 1 and the RQ1 headline from the released results (seconds)
+./run_all.sh analysis     # every table, test and figure, recomputed into results_rerun/ (minutes)
+```
+
+Recomputing from the released result files needs no third-party code. Rebuilding the verdicts themselves (`./run_all.sh replay`) needs the run data and the formalisations' repositories: copy `config.env.example` to `config.env`, set the paths, and use the environment in `requirements-replay.txt` (the tau2-bench environment). All scripts read their locations from `scripts/paths.py`.
+
 ## About the analysis plan
 
-`ANALYSIS_PLAN.md` was written on 11 December 2026, before any RQ4 statistic was computed. Its dated change log records every later change, including what had already been computed when the plan was written. The plan was **first committed to this public repository on 12 December 2026, after the analyses were run**. This commit therefore does not prove the order of events; the plan's own record does.
+`ANALYSIS_PLAN.md` was written on 11 December 2026, before any RQ4 statistic was computed; the study is exploratory and its analyses ran over two days. The dated change log records later changes, including what had already been computed when the plan was written, and the manuscript's supplementary Table S13 lists every departure from the plan, including planned parts that were not carried out. The plan was **first committed to this public repository on 12 December 2026, after the analyses were run**. This commit therefore does not prove the order of events; the plan's own record does.
 
 ## Layout
 

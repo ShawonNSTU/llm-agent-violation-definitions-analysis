@@ -1,0 +1,44 @@
+"""Smoke test: rebuild Table 1 (runs per data set) and the RQ1 headline numbers from the released result files,
+and check them against the values printed in the paper. Needs only requirements-analysis.txt.
+Usage: python tests/smoke_test.py [results_dir]
+"""
+import sys, pathlib
+import pandas as pd
+from decimal import Decimal, ROUND_HALF_UP
+
+
+def r1(x):  # the paper rounds half away from zero
+    return float(Decimal(str(x)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
+
+R = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "results")
+r = pd.read_csv(R / "runs_all_definitions.csv")
+ok = True
+
+
+def check(name, got, want):
+    global ok
+    good = got == want
+    ok &= good
+    print(f"{'ok ' if good else 'FAIL'} {name}: {got} (paper: {want})")
+
+
+n = r.groupby(["dataset", "domain"]).size()
+check("2024 airline runs", int(n["tau2024", "airline"]), 600)
+check("2025 airline runs", int(n["heldout2025", "airline"]), 800)
+check("2026 airline runs", int(n["frontier2026", "airline"]), 1400)
+check("2024 retail runs", int(n["tau2024", "retail"]), 1380)
+check("2025 retail runs", int(n["heldout2025", "retail"]), 1824)
+check("2026 retail runs", int(n["frontier2026", "retail"]), 3192)
+check("runs in RQ1 and RQ4", len(r), 9196)
+g = r[(r.dataset == "frontier2026") & (r.domain == "airline")][["ak_na", "reddy"]].fillna(0).astype(int)
+both = int((g.ak_na & g.reddy).sum()); anyf = int((g.ak_na | g.reddy).sum())
+check("2026 airline flagged by The Agent Knew", int(g.ak_na.sum()), 34)
+check("2026 airline flagged by Reddy et al.", int(g.reddy.sum()), 20)
+check("2026 airline flagged by either", anyf, 41)
+check("2026 airline flagged by both", both, 13)
+check("2026 airline positive agreement", round(2 * both / (both + anyf), 2), 0.48)
+a = r[(r.dataset == "heldout2025") & (r.domain == "airline")]
+check("2025 airline rate, The Agent Knew (%)", r1(100 * a.ak_na.mean()), 23.3)
+check("2025 airline rate, Reddy et al. (%)", r1(100 * a.reddy.mean()), 20.1)
+print("all checks passed" if ok else "SOME CHECKS FAILED")
+sys.exit(0 if ok else 1)
