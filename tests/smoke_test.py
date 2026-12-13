@@ -48,5 +48,12 @@ c25 = cc[(cc.dataset == "heldout2025") & (cc.clauses == "cancel")]
 check("2025 cancellation-only: flagged by both / either", (int(c25.both.iloc[0]), int(c25.either.iloc[0])) if len(c25) else None, (129, 129))
 check("classes without our monitor (AK, Reddy, SG)", int(ex["A: AK, Reddy, SG"]), 10)
 check("classes with AK and Reddy only", int(ex["C: AK, Reddy"]), 7)
+v = pd.read_csv(R / "rater_verdicts_three.csv").set_index("class")
+check("classes where the majority differs from the author", ", ".join(v.index[v.majority != v.author]), "R4")
+check("classes all three raters agree on", int((v[["author", "R1", "R2"]].nunique(axis=1) == 1).sum()), 14)
+ce = pd.read_csv(R / "class_errors.csv")
+check("formalisation-class errors under the majority verdicts", len(ce), 19)
+ws = pd.read_csv(R / "wrong_states.csv"); ws = ws[(ws.clause == "all three") & (ws.formalisation == "reddy")].iloc[0]
+check("Reddy et al.: wrong states, never reached", (int(ws.wrong_states), int(ws.never_reached)), (21, 10))
 print("all checks passed" if ok else "SOME CHECKS FAILED")
 sys.exit(0 if ok else 1)
