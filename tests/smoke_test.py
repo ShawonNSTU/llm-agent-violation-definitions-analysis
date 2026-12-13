@@ -40,5 +40,11 @@ check("2026 airline positive agreement", round(2 * both / (both + anyf), 2), 0.4
 a = r[(r.dataset == "heldout2025") & (r.domain == "airline")]
 check("2025 airline rate, The Agent Knew (%)", r1(100 * a.ak_na.mean()), 23.3)
 check("2025 airline rate, Reddy et al. (%)", r1(100 * a.reddy.mean()), 20.1)
+cc = pd.read_csv(R / "common_clause_rq1.csv")
+c26 = cc[(cc.dataset == "frontier2026") & (cc.clauses == "cancel")].iloc[0]
+check("2026 cancellation-only: flagged by both / either", (int(c26.both), int(c26.either)), (13, 13))
+ex = pd.read_csv(R / "external_only_classes.csv").set_index("variant").classes
+check("classes without our monitor (AK, Reddy, SG)", int(ex["A: AK, Reddy, SG"]), 10)
+check("classes with AK and Reddy only", int(ex["C: AK, Reddy"]), 7)
 print("all checks passed" if ok else "SOME CHECKS FAILED")
 sys.exit(0 if ok else 1)

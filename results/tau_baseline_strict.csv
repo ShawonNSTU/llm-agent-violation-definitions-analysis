@@ -1,0 +1,10 @@
+domain,kind,a,b,tau,p025,p05,below,share_a,share_b
+airline,baseline,ours_state_fix,ours_state_fix,0.81,0.47,0.5,,,
+airline,baseline,ak_na,ak_na,0.74,0.36,0.43,,,
+airline,baseline,reddy,reddy,0.78,0.43,0.51,,,
+airline,observed,ours_state_fix,ak_na,0.22,0.36,,True,0.004,0.001
+airline,observed,ours_state_fix,reddy,0.11,0.43,,True,0.0,0.0
+airline,observed,ak_na,reddy,0.89,0.36,,False,0.898,0.783
+retail,baseline,ours_state_fix,ours_state_fix,0.87,0.4,0.6,,,
+retail,baseline,reddy,reddy,0.95,0.74,0.77,,,
+retail,observed,ours_state_fix,reddy,0.65,0.4,,False,0.096,0.013

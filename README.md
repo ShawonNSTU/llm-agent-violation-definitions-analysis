@@ -1,6 +1,6 @@
 # llm-agent-violation-definitions-analysis
 
-Replication package for the manuscript **"Policy-Space Differencing: Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+Replication package for the manuscript **"Where Runtime Policy Checks for LLM Agents Disagree, and What Benchmark Runs Cannot Reveal: An Empirical Study with Policy-Space Differencing"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
 
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
@@ -47,7 +47,10 @@ Recomputing from the released result files needs no third-party code. Rebuilding
 | Reddy et al. gates (their classes, unchanged) | `replay_reddy_gates.py` | `reddy_*.csv` |
 | Join all verdicts | `combine_verdicts.py` | `runs_all_definitions.csv` |
 | RQ1 and RQ4 | `analysis_rq1_rq4.py` | `rq1_*.csv`, `rq4_*.csv` |
-| Sensitivity S-a to S-d / S-e | `sensitivity.py` / `regrade_2025.py` | `sensitivity.csv` / `regrade_2025.csv` |
+| Sensitivity S-a to S-d and S-i / S-e | `sensitivity.py` / `regrade_2025.py` | `sensitivity.csv` / `regrade_2025.csv` |
+| RQ1 on clauses both external formalisations check (Table S15) | `common_clause_rq1.py` | `common_clause_rq1.csv` |
+| Classes without our monitor (Table S16) | `external_only_classes.py` | `external_only_classes.csv` |
+| One-sided ranking baseline (Table S5, right) | `tau_baseline_strict.py` | `tau_baseline_strict.csv` |
 | Policy-space differencing (states × formalisations) | `psd_probe_cancel.py`, `psd_probe_flights.py`, `psd_probe_bags_booking.py`, `sg_adapter.py` | `psd_cancel4.csv`, `psd_flights.csv`, `psd_bags.csv`, `psd_booking.csv` |
 | Region compression | `psd_regions.py` | `psd_regions.csv` |
 | Live-state monitor, Reddy full bundle, external pair as primary | `monitor_s7.py` (`LIVE_STATE=1`), `replay_reddy_gates.py ... all`, `variants.py` | `ours/*_live.csv`, `reddy_airline_*_all.csv`, `variants_*.csv` |

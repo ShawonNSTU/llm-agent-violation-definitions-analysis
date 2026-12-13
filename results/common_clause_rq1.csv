@@ -1,0 +1,7 @@
+dataset,clauses,runs,ak,reddy,either,both,ak_only,reddy_only,pos_agree,pos_ci
+frontier2026,all (RQ1),1400,34,20,41,13,21,7,0.48,0.13-0.75
+frontier2026,cancel,1400,13,13,13,13,0,0,1.0,1.00-1.00
+frontier2026,shared,1400,13,19,19,13,0,6,0.81,0.40-1.00
+heldout2025,all (RQ1),800,186,161,210,137,49,24,0.79,0.64-0.89
+heldout2025,cancel,800,129,129,129,129,0,0,1.0,1.00-1.00
+heldout2025,shared,800,131,159,159,131,0,28,0.9,0.77-0.98

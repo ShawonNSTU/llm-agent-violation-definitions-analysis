@@ -24,7 +24,7 @@ The 2024 runs are replayed in τ² environments. τ-bench's `update_reservation_
 | `ours` | Our past-time monitor, state properties S5–S7 (`ours_subst`: all substantive properties). S7 with the audit fix: the frozen keyword list also accepts "unwell" / "not feeling well". | run | A (own code; frozen re-run reproduces all published rows) |
 | `llmc` | llmcontract confirm-before-mutate session-type monitor, lenient | run | A (11/1,755 and 13/869 reproduced exactly) |
 | `ak` | The Agent Knew per-write oracle: NOT_ALLOWED (`ak_cond`: NOT_ALLOWED or CONDITIONAL); airline only | write → run | A (1,008/1,008 labels reproduced) |
-| `reddy` | Reddy et al. deterministic gates, "optimal" airline bundle / "retail_all" bundle | write → run | A for code. Their 161/42 precision table is not yet reproduced; we have asked the authors. |
+| `reddy` | Reddy et al. deterministic gates, "optimal" airline bundle / "retail_all" bundle | write → run | A for code. Their 161/42 precision table is not reproduced: it pools their own unreleased gated runs (see FIDELITY.md). The authors have not been asked; an earlier version of this line wrongly said they had (corrected in change-log entry (6)). |
 
 NOMOS is Tier C (rules released, no evaluator) and is described only. Symbolic Guardrails is to be located. If it is added at Tier A or B before section 3 is run, it enters every analysis below; otherwise it is described only.
 
@@ -253,3 +253,10 @@ These are computed with the same task bootstrap.
   - The class verdicts F1, R2 and R4 were revised after the results were known (entry (4)); both sets of error counts are reported.
   - Paths moved to `scripts/paths.py` and `config.env`; driver `run_all.sh`; smoke test `tests/smoke_test.py`; environments `requirements-analysis.txt`, `requirements-replay.txt`. Recomputing every result file from the released files reproduces each one byte for byte.
   - `scripts/concentration.py`: 2026 airline flags by agent and task.
+- **2026-12-13, additional analyses (6) and corrections:**
+  - Correction: the line on Reddy et al. in the definitions table said "we have asked the authors". They have not been asked. Their precision table pools their own unreleased gated runs (`results/raw/airline_2026053*` in their repository); our replay matches two of their fire counts (161, 42) but not the others (6 vs 90 read-before-write, 1 vs 9 passenger-count), so the runs differ and their audit is not reproduced. FIDELITY.md and the manuscript now say so.
+  - S-d (planned) is now computed by `scripts/sensitivity.py` as its own column, after the other variants so that their random draws and values are unchanged; the variant formerly labelled S-d is labelled S-i.
+  - `scripts/common_clause_rq1.py` -> `common_clause_rq1.csv`: RQ1 for The Agent Knew vs Reddy et al. restricted to clauses both check (cancellation; cancellation + baggage + passenger changes). On cancellation they flag the same runs (13/13 in 2026, 129/129 in 2025).
+  - `scripts/external_only_classes.py` -> `external_only_classes.csv`: classes that remain without our monitor (10 with AK, Reddy, SG; 7 with AK and Reddy).
+  - `scripts/tau_baseline_strict.py` -> `tau_baseline_strict.csv`: a one-sided ranking baseline (full-sample ranking vs one bootstrap replicate). Under it, our monitor's 2026 airline rankings differ from both external ones by more than chance; the external pair does not.
+  - `table_s3_rows.tex` regenerated with the Q1-Q5 labels.

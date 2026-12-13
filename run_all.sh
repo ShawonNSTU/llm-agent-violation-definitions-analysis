@@ -17,7 +17,8 @@ analysis)
   rm -rf results_rerun && cp -r results results_rerun
   R=results_rerun
   for s in analysis_rq1_rq4 holm_c2_c4 sensitivity robustness_checks variants spearman_c5 coverage_summary_v2 concentration \
-           baseline_sampling tway_arrays random_curve class_errors state_validity; do
+           baseline_sampling tway_arrays random_curve class_errors state_validity \
+           common_clause_rq1 external_only_classes tau_baseline_strict; do
     echo "== $s"; $PY scripts/$s.py $R > $R/$s.log
   done
   $PY scripts/tables_c2_c4.py $R $R/table_s3_rows.tex > /dev/null
