@@ -92,7 +92,7 @@ The scripts contain the absolute paths of the machine they ran on. Change the co
 | The Agent Knew | github.com/AryaFayyazi/Honesty (arXiv 2610.17301) | 7dada5c; labeller `scripts/77_tau2_label.py` |
 | Reddy et al. gates | github.com/cvikasreddy/reason-less-verify-more-code (arXiv 2607.07405) | 3262f34 |
 | Symbolic Guardrails | github.com/hyn0027/agent-symbolic-guardrails (arXiv 2604.15579) | dfb66b8 |
-| Our earlier monitor | Zenodo, doi:10.5281/zenodo.24840297 | v1.1 |
+| Our earlier monitor | Zenodo, doi:10.5281/zenodo.24841684 | v1.1 |
 
 ## Licence
 
