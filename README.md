@@ -64,15 +64,15 @@ Recomputing from the released result files needs no third-party code. Rebuilding
 | Replay fidelity | `replay_consistency.py` | `replay2025/`, `replay2026/` |
 | t-way covering arrays; random-sample curve | `tway_arrays.py`, `random_curve.py` | `tway_arrays.csv`, `random_curve.csv` |
 | Validity of realised states | `state_validity.py` (probes with `PSD_CONSISTENT_TIME=1`) | `state_validity.csv`, `psd_*_consistent_time.csv` |
-| Errors per formalisation against the class verdicts | `class_errors.py` | `class_errors.csv`, `wrong_states.csv` |
-| Rater form and agreement | `rater_packet.py`, `rater_agreement.py` | `rater_form/` |
+| Errors per formalisation against the class verdicts (majority of three raters; `author` as second argument for the author's) | `class_errors.py` | `class_errors.csv`, `wrong_states.csv` |
+| Rater form; independent ratings, agreement and majority verdicts | `rater_packet.py`, `rater_agreement.py` | `rater_form/` (form as sent, both raters' returned forms, key), `rater_agreement.txt`, `rater_verdicts_three.csv` |
 | Retail policy space (second domain) | `psd_probe_retail.py`, `psd_coverage_retail.py` | `psd_retail.csv`, `psdr_cov_*.csv` |
 | Calls per region, each write counted once; reason labels by task | `coverage_summary_v2.py` | `psd_region_calls.csv`, `cancel_reason_task_labels.csv` |
 | Planned confirmatory tests (Holm) and Spearman analysis | `holm_c2_c4.py`, `spearman_c5.py` | `rq4_holm.csv`, `rq4_c5_spearman.csv` |
 | Sensitivity S-e summary | `sensitivity_se.py` | `sensitivity_se.csv` |
 | Meaning vs missing rule, unreached errors per formalisation, chance baseline for rankings, overlap of flagged runs | `robustness_checks.py` | `robustness_checks.csv` |
 | Cancellation clause with finer values (robustness) | `psd_probe_cancel_ext.py` | `psd_cancel_ext.csv` |
-| Author's verdict for each region | — | `adjudication.csv` |
+| Author's verdict for each class, with the policy text and the dates of revisions | — | `adjudication.csv` |
 | Coverage of regions by observed runs | `psd_coverage_cancel.py`, `psd_coverage_flights.py`, `psd_coverage_other.py`, `coverage_summary.py` | `psd_cov_*`, `psdf_cov_*`, `psdo_cov_*` |
 | AgentSuite runs (downloaded, not redistributed) | `agentsuite_to_tau2.py` | (inputs) |
 | Figure 1 | `fig_rates_agreement.py` | PDF |

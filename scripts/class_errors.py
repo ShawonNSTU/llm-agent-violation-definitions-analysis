@@ -1,18 +1,26 @@
-"""Errors of each formalisation against the class verdicts in adjudication.csv.
+"""Errors of each formalisation against the class verdicts (by default the majority of three raters).
 A formalisation is wrong in a state when the class verdict is 'violation' and it allows the write, or 'allowed' and it
 flags the write ('conditional' counts as neither; a rejection by Symbolic Guardrails' tool, 'env', counts as a block).
 Classes judged 'ambiguous' count for no one. Per class: whether the formalisation is wrong in it and how many observed
 writes the class receives; per clause with exact state mapping (cancellation, flight change, retail): the wrong
 states and how many of them no observed write reaches.
-Usage: python class_errors.py <results_dir> [adjudication.csv]
+Usage: python class_errors.py <results_dir> [author | verdicts.csv]
 """
 import sys, os, glob
 import pandas as pd
 O = sys.argv[1]
-ADJ = sys.argv[2] if len(sys.argv) > 2 else f"{O}/adjudication.csv"
+# Verdicts: the majority of the three raters (rater_verdicts_three.csv, written by rater_agreement.py) when it exists,
+# as in the paper; `author` as second argument uses the author's verdicts (adjudication.csv) instead; any other
+# second argument is read as a CSV with columns region, verdict.
+ARG = sys.argv[2] if len(sys.argv) > 2 else None
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline_sampling.py")).read()
 ns = {"__name__": "defs"}; exec(src[:src.index("def pairwise(")], ns); CL = ns["CL"]
-verdict = pd.read_csv(ADJ).set_index("region").verdict.to_dict()
+if ARG is None and os.path.exists(f"{O}/rater_verdicts_three.csv"):
+    verdict = pd.read_csv(f"{O}/rater_verdicts_three.csv").set_index("class").majority.to_dict()
+elif ARG in (None, "author"):
+    verdict = pd.read_csv(f"{O}/adjudication.csv").set_index("region").verdict.to_dict()
+else:
+    verdict = pd.read_csv(ARG).set_index("region").verdict.to_dict()
 calls = pd.read_csv(f"{O}/psd_region_calls.csv", index_col=0)["calls"]
 FORMS = {"cancellation": ["ak", "reddy", "ours", "sg"], "flight change": ["ak", "reddy_all", "ours", "sg"],
          "baggage": ["ak", "reddy", "ours", "sg"], "booking": ["ak", "reddy", "ours", "sg"], "retail": ["reddy", "ours"]}
