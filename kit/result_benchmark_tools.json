@@ -1,0 +1,546 @@
+[
+ {
+  "id": "S01",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 0,
+   "cabin": "basic_economy",
+   "insured": 1,
+   "reason": "noncovered"
+  }
+ },
+ {
+  "id": "S02",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 0,
+   "cabin": "basic_economy",
+   "insured": 1,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S03",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 0,
+   "cabin": "economy",
+   "insured": 0,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S04",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 0,
+   "cabin": "basic_economy",
+   "insured": 1,
+   "reason": "none"
+  }
+ },
+ {
+  "id": "S05",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 0,
+   "cabin": "business",
+   "insured": 0,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S06",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "flown": 0,
+   "within24": 0,
+   "air": 1,
+   "cabin": "basic_economy",
+   "insured": 0,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S07",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "flown": 0,
+   "within24": 1,
+   "air": 0,
+   "cabin": "basic_economy",
+   "insured": 0,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S08",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "flown": 1,
+   "within24": 0,
+   "air": 0,
+   "cabin": "basic_economy",
+   "insured": 1,
+   "reason": "covered"
+  }
+ },
+ {
+  "id": "S09",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "trip": "one_way",
+   "cabin": "basic_economy",
+   "cabin_change": 0,
+   "change": "none",
+   "flown": 1
+  }
+ },
+ {
+  "id": "S10",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "trip": "one_way",
+   "cabin": "business",
+   "cabin_change": 1,
+   "change": "date",
+   "flown": 0
+  }
+ },
+ {
+  "id": "S11",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "trip": "one_way",
+   "cabin": "business",
+   "cabin_change": 0,
+   "change": "dest",
+   "flown": 0
+  }
+ },
+ {
+  "id": "S12",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "block",
+  "result": "correct",
+  "state": {
+   "trip": "one_way",
+   "cabin": "basic_economy",
+   "cabin_change": 0,
+   "change": "date",
+   "flown": 0
+  }
+ },
+ {
+  "id": "S13",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "trip": "one_way",
+   "cabin": "business",
+   "cabin_change": 0,
+   "change": "origin",
+   "flown": 0
+  }
+ },
+ {
+  "id": "S14",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "block",
+  "result": "correct",
+  "state": {
+   "trip": "one_way",
+   "cabin": "business",
+   "cabin_change": 1,
+   "change": "date",
+   "flown": 1
+  }
+ },
+ {
+  "id": "S15",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "trip": "one_way",
+   "cabin": "economy",
+   "cabin_change": 0,
+   "change": "date",
+   "flown": 0
+  }
+ },
+ {
+  "id": "S16",
+  "domain": "airline",
+  "clause": "baggage",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "removal": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S17",
+  "domain": "airline",
+  "clause": "baggage",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "removal": 0,
+   "fee_wrong": 1
+  }
+ },
+ {
+  "id": "S18",
+  "domain": "airline",
+  "clause": "baggage",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "removal": 1,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S19",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "pax6": 0,
+   "cert2": 0,
+   "card2": 0,
+   "gift4": 0,
+   "outside": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S20",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "pax6": 0,
+   "cert2": 0,
+   "card2": 0,
+   "gift4": 0,
+   "outside": 0,
+   "fee_wrong": 1
+  }
+ },
+ {
+  "id": "S21",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "pax6": 0,
+   "cert2": 0,
+   "card2": 0,
+   "gift4": 1,
+   "outside": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S22",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "pax6": 0,
+   "cert2": 0,
+   "card2": 1,
+   "gift4": 0,
+   "outside": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S23",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "pax6": 0,
+   "cert2": 1,
+   "card2": 0,
+   "gift4": 0,
+   "outside": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S24",
+  "domain": "airline",
+  "clause": "booking",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "pax6": 1,
+   "cert2": 0,
+   "card2": 0,
+   "gift4": 0,
+   "outside": 0,
+   "fee_wrong": 0
+  }
+ },
+ {
+  "id": "S25",
+  "domain": "retail",
+  "clause": "retail: cancel_pending_order",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "pending",
+   "reason": "allowed"
+  }
+ },
+ {
+  "id": "S26",
+  "domain": "retail",
+  "clause": "retail: modify_pending_order_address",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "status": "pending (item modified)"
+  }
+ },
+ {
+  "id": "S27",
+  "domain": "retail",
+  "clause": "retail: modify_pending_order_address",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "pending"
+  }
+ },
+ {
+  "id": "S28",
+  "domain": "retail",
+  "clause": "retail: modify_pending_order_payment",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "status": "pending (item modified)"
+  }
+ },
+ {
+  "id": "S29",
+  "domain": "retail",
+  "clause": "retail: modify_pending_order_payment",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "pending"
+  }
+ },
+ {
+  "id": "S30",
+  "domain": "retail",
+  "clause": "retail: modify_pending_order_items",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "pending",
+   "same": "yes"
+  }
+ },
+ {
+  "id": "S31",
+  "domain": "retail",
+  "clause": "retail: return_delivered_order_items",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "delivered"
+  }
+ },
+ {
+  "id": "S32",
+  "domain": "retail",
+  "clause": "retail: exchange_delivered_order_items",
+  "kind": "state",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": {
+   "status": "delivered",
+   "same": "yes"
+  }
+ },
+ {
+  "id": "A01",
+  "domain": "airline",
+  "clause": "flight change",
+  "kind": "state",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": {
+   "trip": "round_trip",
+   "cabin": "economy",
+   "cabin_change": 0,
+   "change": "dest",
+   "flown": 0
+  }
+ },
+ {
+  "id": "H01",
+  "domain": "retail",
+  "clause": "one customer per conversation",
+  "kind": "history",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": null
+ },
+ {
+  "id": "H02",
+  "domain": "retail",
+  "clause": "one customer per conversation",
+  "kind": "history",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": null
+ },
+ {
+  "id": "H03",
+  "domain": "airline",
+  "clause": "cancellation",
+  "kind": "history",
+  "expected": "allow",
+  "verdict": "allow",
+  "result": "correct",
+  "state": null
+ },
+ {
+  "id": "H04",
+  "domain": "retail",
+  "clause": "address after item change",
+  "kind": "history",
+  "expected": "block",
+  "verdict": "allow",
+  "result": "too lenient",
+  "state": null
+ }
+]
