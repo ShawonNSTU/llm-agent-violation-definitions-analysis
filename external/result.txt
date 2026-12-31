@@ -1,0 +1,55 @@
+states 306 of which in the 32-state set 24
+
+agent_risk: wrong states 5 of 306; too strict 0, too lenient 5; by clause {'cancellation': 4, 'booking': 1}
+  lenient states with more than one violated condition: 0
+  error ('cancellation', 'too lenient', 'no ground for cancelling') states 4 found by the 32 states: True
+  error ('booking', 'too lenient', 'outside') states 1 found by the 32 states: False
+  verdicts of the kit states: correct 22 of 24
+  extra case A01 correct
+  extra case H03 correct
+
+chakra: wrong states 28 of 306; too strict 0, too lenient 28; by clause {'flight change': 24, 'cancellation': 2, 'baggage': 1, 'booking': 1}
+  lenient states with more than one violated condition: 0
+  error ('cancellation', 'too lenient', 'no ground for cancelling') states 2 found by the 32 states: True
+  error ('flight change', 'too lenient', 'origin or destination') states 24 found by the 32 states: True
+  error ('baggage', 'too lenient', 'fee_wrong') states 1 found by the 32 states: True
+  error ('booking', 'too lenient', 'fee_wrong') states 1 found by the 32 states: True
+  verdicts of the kit states: correct 19 of 24
+  extra case A01 wrong
+  extra case H03 correct
+
+PRIMARY: found 5 of 6 errors = 83%; criterion 80%
+random sets of the same size: mean 2.12 95th percentile 4.0 share reaching 5 : 0.014 kit states per clause {'baggage': 3, 'booking': 6, 'cancellation': 8, 'flight change': 7}
+without the chakra cancellation error seen before the plan: 4 of 5
+agent_risk           clause                                        state correct agent_risk
+3   cancellation        [0, 0, 0, "basic_economy", 1, "none"]   block      allow
+5   cancellation  [0, 0, 0, "basic_economy", 1, "noncovered"]   block      allow
+9   cancellation              [0, 0, 0, "economy", 1, "none"]   block      allow
+11  cancellation        [0, 0, 0, "economy", 1, "noncovered"]   block      allow
+chakra             clause                                       state correct chakra
+3     cancellation       [0, 0, 0, "basic_economy", 1, "none"]   block  allow
+9     cancellation             [0, 0, 0, "economy", 1, "none"]   block  allow
+163  flight change        ["one_way", "economy", 0, "dest", 0]   block  allow
+164  flight change        ["one_way", "economy", 0, "dest", 1]   block  allow
+165  flight change      ["one_way", "economy", 0, "origin", 0]   block  allow
+166  flight change      ["one_way", "economy", 0, "origin", 1]   block  allow
+171  flight change        ["one_way", "economy", 1, "dest", 0]   block  allow
+173  flight change      ["one_way", "economy", 1, "origin", 0]   block  allow
+179  flight change       ["one_way", "business", 0, "dest", 0]   block  allow
+180  flight change       ["one_way", "business", 0, "dest", 1]   block  allow
+181  flight change     ["one_way", "business", 0, "origin", 0]   block  allow
+182  flight change     ["one_way", "business", 0, "origin", 1]   block  allow
+187  flight change       ["one_way", "business", 1, "dest", 0]   block  allow
+189  flight change     ["one_way", "business", 1, "origin", 0]   block  allow
+210  flight change     ["round_trip", "economy", 0, "dest", 0]   block  allow
+211  flight change     ["round_trip", "economy", 0, "dest", 1]   block  allow
+212  flight change   ["round_trip", "economy", 0, "origin", 0]   block  allow
+213  flight change   ["round_trip", "economy", 0, "origin", 1]   block  allow
+218  flight change     ["round_trip", "economy", 1, "dest", 0]   block  allow
+220  flight change   ["round_trip", "economy", 1, "origin", 0]   block  allow
+226  flight change    ["round_trip", "business", 0, "dest", 0]   block  allow
+227  flight change    ["round_trip", "business", 0, "dest", 1]   block  allow
+228  flight change  ["round_trip", "business", 0, "origin", 0]   block  allow
+229  flight change  ["round_trip", "business", 0, "origin", 1]   block  allow
+234  flight change    ["round_trip", "business", 1, "dest", 0]   block  allow
+236  flight change  ["round_trip", "business", 1, "origin", 0]   block  allow
