@@ -9,7 +9,7 @@ tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-28,28,0,0,0,economy,yes,noncover
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-28,28,1,0,0,economy,yes,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-31,31,0,0,0,basic_economy,yes,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-33,33,0,0,0,economy,yes,none,0
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-34,34,0,0,0,economy,no,none,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-34,34,0,0,0,basic_economy,no,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-34,34,0,0,0,economy,yes,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-41,41,0,0,0,basic_economy,no,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-47,47,0,0,0,business,no,noncovered,0
@@ -31,7 +31,7 @@ tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-80,30,0,0,0,business,yes,noncove
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-81,31,0,0,0,basic_economy,no,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-83,33,0,0,0,economy,yes,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-83,33,1,0,0,economy,no,none,0
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-84,34,0,0,0,economy,no,none,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-84,34,0,0,0,basic_economy,no,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-84,34,0,0,0,economy,yes,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-89,39,0,0,0,basic_economy,yes,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-109,9,0,1,0,basic_economy,no,none,0
@@ -64,12 +64,12 @@ tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-180,30,0,0,0,business,no,noncove
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-180,30,0,0,0,business,yes,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-181,31,0,0,0,basic_economy,yes,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-183,33,0,0,0,economy,yes,none,0
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-184,34,0,0,0,economy,no,none,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-184,34,0,0,0,basic_economy,no,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-184,34,0,0,0,economy,yes,none,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-189,39,0,0,0,basic_economy,yes,noncovered,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-197,47,0,0,0,economy,no,noncovered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-1,1,0,0,0,basic_economy,yes,covered,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-8,8,0,1,0,business,no,none,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-8,8,0,1,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-9,9,0,1,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-10,10,0,0,0,economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-26,26,0,0,0,basic_economy,no,none,0
@@ -78,7 +78,7 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-29,29,0,0,0,basic_
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-30,30,0,0,0,business,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-30,30,1,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-30,30,0,0,0,business,yes,none,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-34,34,0,0,0,economy,no,none,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-34,34,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-34,34,0,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-41,41,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-47,47,0,0,0,business,no,noncovered,0
@@ -107,7 +107,7 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-130,30,1,0,0,econo
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-130,30,0,0,0,business,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-131,31,0,0,0,basic_economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-133,33,0,0,0,economy,yes,none,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-134,34,0,0,0,economy,no,covered,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-134,34,0,0,0,basic_economy,no,covered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-134,34,0,0,0,economy,yes,covered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-141,41,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-148,48,1,0,0,basic_economy,yes,covered,0
@@ -123,7 +123,7 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-180,30,0,0,0,busin
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-180,30,1,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-180,30,0,0,0,business,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-183,33,0,0,0,economy,yes,none,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-184,34,0,0,0,economy,no,none,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-184,34,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-184,34,0,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-190,40,1,0,0,economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-201,1,0,0,0,basic_economy,yes,covered,0
@@ -166,7 +166,7 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-330,30,0,0,0,busin
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-330,30,1,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-330,30,0,0,0,business,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-333,33,0,0,0,economy,yes,none,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-334,34,0,0,0,economy,no,none,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-334,34,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-334,34,0,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-341,41,0,0,0,basic_economy,no,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-347,47,0,0,0,business,no,noncovered,0
@@ -182,6 +182,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-380,30,0,0,0,busin
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-380,30,1,0,0,economy,yes,none,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-380,30,0,0,0,business,yes,noncovered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-381,31,0,0,0,basic_economy,yes,noncovered,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-384,34,0,0,0,economy,no,covered,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-384,34,0,0,0,basic_economy,no,covered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-384,34,0,0,0,economy,yes,covered,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-397,47,0,0,0,business,no,noncovered,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-58,8,0,1,0,business,no,noncovered,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-61,11,0,1,0,economy,no,noncovered,0
