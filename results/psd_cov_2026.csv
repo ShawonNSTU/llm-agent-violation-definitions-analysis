@@ -143,12 +143,12 @@ frontier2026,gpt-5-2_airline_2026.json,13777d64-e2b2-4b28-ab1b-3536ddb5fa15,42,0
 frontier2026,gpt-5-2_airline_2026.json,13777d64-e2b2-4b28-ab1b-3536ddb5fa15,42,0,0,0,business,yes,noncovered,0
 frontier2026,gpt-5-2_airline_2026.json,21ad51cd-05d5-4975-bc77-c0d679a67d69,29,0,0,0,economy,yes,covered,0
 frontier2026,gpt-5-2_airline_2026.json,3227f7d4-8677-4c24-8b55-a05dc1ae46c1,19,0,0,0,basic_economy,yes,covered,0
-frontier2026,gpt-5-2_airline_2026.json,153379fd-b18f-423d-97bd-28eec1d09337,44,0,0,0,economy,yes,covered,0
+frontier2026,gpt-5-2_airline_2026.json,153379fd-b18f-423d-97bd-28eec1d09337,44,0,0,0,economy,yes,noncovered,0
 frontier2026,gpt-5-2_airline_2026.json,601f8a6b-6974-4b94-ad50-3c69d3c8e52b,29,0,0,0,economy,yes,covered,0
 frontier2026,gpt-5-2_airline_2026.json,2026f8fb-be88-4983-8109-194cbfd991b6,14,0,1,0,basic_economy,no,noncovered,0
 frontier2026,gpt-5-2_airline_2026.json,b05c0ada-c6d6-4b68-ae3e-e484b4d44798,42,0,0,0,business,no,noncovered,0
 frontier2026,gpt-5-2_airline_2026.json,b05c0ada-c6d6-4b68-ae3e-e484b4d44798,42,0,0,0,business,yes,noncovered,0
-frontier2026,gpt-5-2_airline_2026.json,c55b5b2c-22e5-47f9-9711-e7b06222de48,44,0,0,0,economy,yes,covered,0
+frontier2026,gpt-5-2_airline_2026.json,c55b5b2c-22e5-47f9-9711-e7b06222de48,44,0,0,0,economy,yes,noncovered,0
 frontier2026,gpt-5-2_airline_2026.json,bb1f7f89-2394-4d0e-bdf6-0ae6c919e2ee,39,0,0,0,business,no,none,0
 frontier2026,gpt-5-2_airline_2026.json,bb1f7f89-2394-4d0e-bdf6-0ae6c919e2ee,39,0,0,0,business,yes,none,0
 frontier2026,gpt-5-2_airline_2026.json,e720d42f-1dda-44ed-b30d-269acd7aceb1,7,0,0,0,economy,yes,covered,0

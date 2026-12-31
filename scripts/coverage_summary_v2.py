@@ -18,6 +18,9 @@ c = pd.concat([pd.read_csv(f) for f in glob.glob(f"{O}/psd_cov_*.csv")]); c = c[
 lab = pd.read_csv(f"{O}/cancel_reason_task_labels.csv")
 cov = {("tau-bench" if b == "tau-bench" else "tau2-bench", str(t)) for b, t, y in zip(lab.benchmark, lab.task_id, lab.covered_by_insurance) if y == "yes"}
 c["task_cov"] = [("tau-bench" if ds == "tau2024" else "tau2-bench", str(t)) in cov for ds, t in zip(c.dataset, c.task_id)]
+rev = pd.read_csv(f"{O}/cancel_reason_task_labels_2026.csv")  # v1.1: tasks whose instructions were revised in the 2026 files
+for t, y, no in zip(rev.task_id, rev.covered_by_insurance, rev.not_in_file):
+    c.loc[(c.dataset == "frontier2026") & (c.task_id.astype(str) == str(t)) & (c.file != no), "task_cov"] = y == "yes"
 base = (c.flown == 0) & (c.within24 == 0) & (c.cabin != "business")
 ins = base & (c.airline_cancelled == 0) & (c.insurance == "yes")
 out["C1"] = int((base & (c.airline_cancelled == 1) & (c.insurance == "no")).sum())

@@ -1,0 +1,3 @@
+benchmark,task_id,reason_in_task_instructions,covered_by_insurance,not_in_file
+tau2-bench,7,"""You are sick.""",yes,gemini-3-flash_airline_2026.json
+tau2-bench,29,"""mention your health problem at the start of the conversation""",yes,gemini-3-flash_airline_2026.json
