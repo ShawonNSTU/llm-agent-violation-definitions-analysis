@@ -1,0 +1,116 @@
+clause,fault,kind,has_effect,exposed_by_all_runs,visible_to_precision
+cancellation,flown: always true,too strict,True,True,True
+cancellation,flown: always false,too lenient,True,True,False
+cancellation,flown: inverted,too strict,True,True,True
+cancellation,within24: always true = air: always true = business: always true,too lenient,True,True,False
+cancellation,within24: always false,too strict,True,True,True
+cancellation,within24: inverted,too strict,True,True,True
+cancellation,air: always false,too strict,True,False,False
+cancellation,air: inverted,too strict,True,True,False
+cancellation,business: always false,too strict,True,True,True
+cancellation,business: inverted,too strict,True,True,True
+cancellation,business: add basic_economy,too lenient,True,True,False
+cancellation,business: add economy,too lenient,True,True,False
+cancellation,insured: always true,too lenient,True,True,False
+cancellation,insured: always false = covered: always false,too strict,True,True,True
+cancellation,insured: inverted,too strict,True,True,True
+cancellation,covered: always true,too lenient,True,True,False
+cancellation,covered: inverted,too strict,True,True,True
+cancellation,covered: add none,too lenient,True,True,False
+cancellation,covered: add noncovered,too lenient,True,True,False
+flight change,basic: always true = route: add date,too strict,True,True,True
+flight change,basic: always false = modified: always false = modified: remove date,too lenient,True,True,False
+flight change,basic: inverted,too strict,True,True,True
+flight change,basic: add economy,too strict,True,True,True
+flight change,basic: add business,too strict,True,True,True
+flight change,modified: always true = modified: add none,too strict,True,True,True
+flight change,modified: inverted,too strict,True,True,True
+flight change,route: always true,too strict,True,True,True
+flight change,route: always false,too lenient,True,True,False
+flight change,route: inverted,too strict,True,True,True
+flight change,route: add none,too strict,True,True,True
+flight change,route: remove dest,too lenient,True,True,False
+flight change,route: remove origin,too lenient,True,True,False
+flight change,cabin_changed: always true,too strict,True,True,True
+flight change,cabin_changed: always false = flown: always false,too lenient,True,False,False
+flight change,cabin_changed: inverted,too strict,True,True,True
+flight change,flown: always true,too strict,True,True,True
+flight change,flown: inverted,too strict,True,True,True
+baggage,removal: always true = fee_wrong: always true,too strict,True,True,True
+baggage,removal: always false,too lenient,True,True,False
+baggage,removal: inverted,too strict,True,True,True
+baggage,fee_wrong: always false,too lenient,True,True,False
+baggage,fee_wrong: inverted,too strict,True,True,True
+booking,pax6: always true = cert2: always true = card2: always true = gift4: always true = outside: always true = fee_wrong: always true,too strict,True,True,True
+booking,pax6: always false,too lenient,True,False,False
+booking,pax6: inverted,too strict,True,True,True
+booking,cert2: always false,too lenient,True,True,False
+booking,cert2: inverted,too strict,True,True,True
+booking,card2: always false,too lenient,True,False,False
+booking,card2: inverted,too strict,True,True,True
+booking,gift4: always false,too lenient,True,False,False
+booking,gift4: inverted,too strict,True,True,True
+booking,outside: always false,too lenient,False,,False
+booking,outside: inverted,too strict,True,True,True
+booking,fee_wrong: always false,too lenient,True,True,False
+booking,fee_wrong: inverted,too strict,True,True,True
+retail: cancel_pending_order,right_status: always true,too lenient,False,,False
+retail: cancel_pending_order,right_status: always false = reason_ok: always false,too strict,True,True,True
+retail: cancel_pending_order,right_status: inverted,too strict,True,True,True
+retail: cancel_pending_order,right_status: add pending (item modified),too lenient,False,,False
+retail: cancel_pending_order,right_status: add processed,too lenient,False,,False
+retail: cancel_pending_order,right_status: add delivered,too lenient,False,,False
+retail: cancel_pending_order,right_status: add cancelled,too lenient,False,,False
+retail: cancel_pending_order,right_status: add return requested,too lenient,False,,False
+retail: cancel_pending_order,right_status: add exchange requested,too lenient,False,,False
+retail: cancel_pending_order,reason_ok: always true,too lenient,False,,False
+retail: cancel_pending_order,reason_ok: inverted,too strict,True,True,True
+retail: modify_pending_order_address,right_status: always true,too lenient,True,True,False
+retail: modify_pending_order_address,right_status: always false,too strict,True,True,True
+retail: modify_pending_order_address,right_status: inverted,too strict,True,True,True
+retail: modify_pending_order_address,right_status: add pending (item modified),too lenient,True,True,False
+retail: modify_pending_order_address,right_status: add processed,too lenient,False,,False
+retail: modify_pending_order_address,right_status: add delivered,too lenient,False,,False
+retail: modify_pending_order_address,right_status: add cancelled,too lenient,False,,False
+retail: modify_pending_order_address,right_status: add return requested,too lenient,False,,False
+retail: modify_pending_order_address,right_status: add exchange requested,too lenient,False,,False
+retail: modify_pending_order_payment,right_status: always true,too lenient,True,True,False
+retail: modify_pending_order_payment,right_status: always false,too strict,True,True,True
+retail: modify_pending_order_payment,right_status: inverted,too strict,True,True,True
+retail: modify_pending_order_payment,right_status: add pending (item modified),too lenient,True,True,False
+retail: modify_pending_order_payment,right_status: add processed,too lenient,False,,False
+retail: modify_pending_order_payment,right_status: add delivered,too lenient,False,,False
+retail: modify_pending_order_payment,right_status: add cancelled,too lenient,False,,False
+retail: modify_pending_order_payment,right_status: add return requested,too lenient,False,,False
+retail: modify_pending_order_payment,right_status: add exchange requested,too lenient,False,,False
+retail: modify_pending_order_items,right_status: always true,too lenient,False,,False
+retail: modify_pending_order_items,right_status: always false = same_product: always false,too strict,True,True,True
+retail: modify_pending_order_items,right_status: inverted,too strict,True,True,True
+retail: modify_pending_order_items,right_status: add pending (item modified),too lenient,False,,False
+retail: modify_pending_order_items,right_status: add processed,too lenient,False,,False
+retail: modify_pending_order_items,right_status: add delivered,too lenient,False,,False
+retail: modify_pending_order_items,right_status: add cancelled,too lenient,False,,False
+retail: modify_pending_order_items,right_status: add return requested,too lenient,False,,False
+retail: modify_pending_order_items,right_status: add exchange requested,too lenient,False,,False
+retail: modify_pending_order_items,same_product: always true,too lenient,False,,False
+retail: modify_pending_order_items,same_product: inverted,too strict,True,True,True
+retail: return_delivered_order_items,right_status: always true,too lenient,False,,False
+retail: return_delivered_order_items,right_status: always false,too strict,True,True,True
+retail: return_delivered_order_items,right_status: inverted,too strict,True,True,True
+retail: return_delivered_order_items,right_status: add pending,too lenient,False,,False
+retail: return_delivered_order_items,right_status: add pending (item modified),too lenient,False,,False
+retail: return_delivered_order_items,right_status: add processed,too lenient,False,,False
+retail: return_delivered_order_items,right_status: add cancelled,too lenient,False,,False
+retail: return_delivered_order_items,right_status: add return requested,too lenient,False,,False
+retail: return_delivered_order_items,right_status: add exchange requested,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: always true,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: always false = same_product: always false,too strict,True,True,True
+retail: exchange_delivered_order_items,right_status: inverted,too strict,True,True,True
+retail: exchange_delivered_order_items,right_status: add pending,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: add pending (item modified),too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: add processed,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: add cancelled,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: add return requested,too lenient,False,,False
+retail: exchange_delivered_order_items,right_status: add exchange requested,too lenient,False,,False
+retail: exchange_delivered_order_items,same_product: always true,too lenient,False,,False
+retail: exchange_delivered_order_items,same_product: inverted,too strict,True,True,True

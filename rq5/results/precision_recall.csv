@@ -1,0 +1,35 @@
+domain,clause,check,writes,forbidden,flagged,correct_flags,wrong_flags,missed,precision,precision_lo,precision_hi,recall,recall_lo,recall_hi
+airline,all,ak,4163,974,647,647,0,327,1.0,1.0,1.0,0.664,0.553,0.767
+airline,baggage,ak,463,117,5,5,0,112,1.0,1.0,1.0,0.043,0.0,0.181
+airline,booking,ak,782,78,37,37,0,41,1.0,1.0,1.0,0.474,0.21,0.642
+airline,cancellation,ak,1252,631,457,457,0,174,1.0,1.0,1.0,0.724,0.594,0.862
+airline,flight change,ak,1666,148,148,148,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+airline,all,ak_cond,4163,974,946,821,125,153,0.868,0.726,0.985,0.843,0.744,0.92
+airline,baggage,ak_cond,463,117,5,5,0,112,1.0,1.0,1.0,0.043,0.0,0.179
+airline,booking,ak_cond,782,78,37,37,0,41,1.0,1.0,1.0,0.474,0.185,0.645
+airline,cancellation,ak_cond,1252,631,756,631,125,0,0.835,0.648,0.977,1.0,1.0,1.0
+airline,flight change,ak_cond,1666,148,148,148,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+airline,all,reddy,4163,974,663,663,0,311,1.0,1.0,1.0,0.681,0.568,0.791
+airline,baggage,reddy,463,117,117,117,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+airline,booking,reddy,782,78,0,0,0,78,,,,0.0,0.0,0.0
+airline,cancellation,reddy,1252,631,457,457,0,174,1.0,1.0,1.0,0.724,0.581,0.844
+airline,flight change,reddy,1666,148,89,89,0,59,1.0,1.0,1.0,0.601,0.292,0.909
+airline,all,ours,4163,974,704,704,0,270,1.0,1.0,1.0,0.723,0.585,0.844
+airline,baggage,ours,463,117,5,5,0,112,1.0,1.0,1.0,0.043,0.0,0.192
+airline,booking,ours,782,78,50,50,0,28,1.0,1.0,1.0,0.641,0.432,0.788
+airline,cancellation,ours,1252,631,629,629,0,2,1.0,1.0,1.0,0.997,0.99,1.0
+airline,flight change,ours,1666,148,20,20,0,128,1.0,1.0,1.0,0.135,0.037,0.329
+retail,all,reddy,8575,279,185,185,0,94,1.0,1.0,1.0,0.663,0.501,0.843
+retail,retail: cancel_pending_order,reddy,1349,5,5,5,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: exchange_delivered_order_items,reddy,1781,124,124,124,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: modify_pending_order_address,reddy,1150,94,3,3,0,91,1.0,1.0,1.0,0.032,0.0,0.13
+retail,retail: modify_pending_order_items,reddy,1953,12,12,12,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: modify_pending_order_payment,reddy,74,4,1,1,0,3,1.0,1.0,1.0,0.25,0.0,1.0
+retail,retail: return_delivered_order_items,reddy,2268,40,40,40,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,all,ours,8575,279,273,273,0,6,1.0,1.0,1.0,0.978,0.951,0.997
+retail,retail: cancel_pending_order,ours,1349,5,5,5,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: exchange_delivered_order_items,ours,1781,124,124,124,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: modify_pending_order_address,ours,1150,94,94,94,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: modify_pending_order_items,ours,1953,12,6,6,0,6,1.0,1.0,1.0,0.5,0.138,0.882
+retail,retail: modify_pending_order_payment,ours,74,4,4,4,0,0,1.0,1.0,1.0,1.0,1.0,1.0
+retail,retail: return_delivered_order_items,ours,2268,40,40,40,0,0,1.0,1.0,1.0,1.0,1.0,1.0

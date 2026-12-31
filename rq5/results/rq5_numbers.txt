@@ -1,0 +1,40 @@
+reference rules agree with the raters' majority on 438/438 states of unambiguous classes, and with all checks on 459/459 states where they agree (orders read first)
+writes 12738 {'F1 ambiguous flight changes left out': 70, 'R2 ambiguous retail retries left out': 108, 'AgentSuite bookings over an unspecified limit, left out': 37}
+ domain   check  writes  forbidden  flagged  correct_flags  wrong_flags  missed  precision  precision_lo  precision_hi  recall  recall_lo  recall_hi
+airline      ak    4163        974      647            647            0     327      1.000         1.000         1.000   0.664      0.553      0.767
+airline ak_cond    4163        974      946            821          125     153      0.868         0.726         0.985   0.843      0.744      0.920
+airline   reddy    4163        974      663            663            0     311      1.000         1.000         1.000   0.681      0.568      0.791
+airline    ours    4163        974      704            704            0     270      1.000         1.000         1.000   0.723      0.585      0.844
+ retail   reddy    8575        279      185            185            0      94      1.000         1.000         1.000   0.663      0.501      0.843
+ retail    ours    8575        279      273            273            0       6      1.000         1.000         1.000   0.978      0.951      0.997
+forbidden airline writes flagged by neither external check: 215 of 974
+if the 70 F1 writes were permitted, The Agent Knew's precision would be 0.902 ; if forbidden, recall AK 0.687 Reddy 0.635 ours 0.674
+distinct seeded faults 115 with an effect 73 too strict 49 too lenient 24
+all runs, correct labels: strict 48 lenient 20 | precision alone: strict 47 lenient 0
+real errors 19 with an effect 15 left out: [('ak', 'K1'), ('reddy', 'K1'), ('ours', 'R1'), ('ours', 'R3')]
+too strict, visible to precision (of 49): 2025 45.0 [45-45], 2026 45.0 [45-45], exact p=1.0000
+too lenient, correct labels (of 24): 2025 15.0 [13-18], 2026 6.4 [2-12], exact p=0.0030
+real errors (of 15): 2025 9.2 [6-13], 2026 3.6 [1-8], exact p=0.0273
+                                 writes  executable_forbidden_writes  too_strict  too_lenient  real_errors
+2025 claude-3-7-sonnet-20250219     950                           97          45           14            6
+     gpt-4.1-2025-04-14             856                           81          45           15           12
+     gpt-4.1-mini-2025-04-14        970                          135          45           18           13
+     o4-mini-2025-04-16             770                           29          45           13            6
+2026 gemini-3-flash                 725                            3          45            4            1
+     gemini-3-pro                   760                            4          45            2            1
+     glm-5                          710                           12          45            6            4
+     gpt-5-2                        781                            3          45            6            1
+     opus-4-5                       749                            7          45            7            5
+     qwen3-5-397b                   830                            9          45            8            5
+     sonnet-4-5                     682                           34          45           12            8
+Spearman, forbidden writes and too-lenient faults exposed: 0.91
+control: 110 unchanged tasks, too lenient (of 24): 2025 10.8 [7-14], 2026 3.7 [0-8], exact p=0.0121
+control: unchanged tasks, real errors (of 15): 2025 5.0 [2-8], 2026 1.9 [0-5], exact p=0.0606
+control: without Claude Sonnet 4.5, too lenient (of 24): 2025 15.0 [13-18], 2026 5.5 [2-8], exact p=0.0048
+control: without Claude Sonnet 4.5, real errors (of 15): 2025 9.2 [6-13], 2026 2.8 [1-5], exact p=0.0048
+control: airline alone, too lenient (of 20): 2025 12.5 [11-14], 2026 4.4 [0-10], exact p=0.0030
+control: retail alone, too lenient (of 4): 2025 2.5 [2-4], 2026 2.0 [0-4], exact p=0.6182
+control: 682 writes per agent, too lenient: 2025 14.6, 2026 6.2
+difference in too-lenient faults, task bootstrap 95%: [6.1 9.8]
+real errors, pooled runs: 2025 13 2026 11 all 14
+state set: 32 of 369 states; real errors 13 of 15, missed [('reddy', 'F2'), ('ours', 'F2')]; random sets of the same size 7.2 [4-11]; share of random sets reaching 13: 0.0065
