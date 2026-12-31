@@ -1,0 +1,300 @@
+set,file,run,reservation,task,keyword_list,reading
+2024,gpt-4o,gpt-4o-airline-28,MSJ4OA,28,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-31,9HBUV8,31,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-33,S61CZX,33,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-34,59XX6W,34,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-51,Z7GOZK,1,covered,covered
+2024,gpt-4o,gpt-4o-airline-78,MSJ4OA,28,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-83,S61CZX,33,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-84,59XX6W,34,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-89,H8Q05L,39,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-128,MSJ4OA,28,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-133,S61CZX,33,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-134,59XX6W,34,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-139,H8Q05L,39,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-178,MSJ4OA,28,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-181,9HBUV8,31,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-183,S61CZX,33,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-184,59XX6W,34,not covered,not covered
+2024,gpt-4o,gpt-4o-airline-189,H8Q05L,39,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-1,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-34,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-78,MSJ4OA,28,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-83,S61CZX,33,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-84,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-89,H8Q05L,39,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-128,MSJ4OA,28,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-131,9HBUV8,31,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-133,S61CZX,33,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-134,59XX6W,34,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-151,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-178,MSJ4OA,28,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-183,S61CZX,33,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-184,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-201,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-233,KC18K6,33,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-233,S61CZX,33,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-233,H8Q05L,33,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-233,NM1VX1,33,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-234,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-251,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-283,S61CZX,33,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-284,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-301,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-328,MSJ4OA,28,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-333,S61CZX,33,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-334,59XX6W,34,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-351,Z7GOZK,1,covered,covered
+2024,sonnet-35-new,sonnet-35-new-airline-378,MSJ4OA,28,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-381,9HBUV8,31,not covered,not covered
+2024,sonnet-35-new,sonnet-35-new-airline-384,59XX6W,34,covered,covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,7812ec3c-1e2b-4d82-a3b1-8d2383eae7ee,59XX6W,7,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,6e1b4224-6e16-43e5-8709-e08dfef5bc9d,Z7GOZK,19,covered,covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,06161cf4-a453-4fc1-be61-fe562d4f36cc,MSJ4OA,39,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,2cc0d2bb-6478-4143-a6fe-2c6eba592a6d,S61CZX,44,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,36c6e836-c28c-4e9e-82a3-496f4b6f6639,59XX6W,7,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,f1471c9f-0e5f-4a42-ae6d-030ab6fc7f6b,Z7GOZK,19,covered,covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,b1d0fce0-4bfd-42a6-aa3d-2b451d112587,MSJ4OA,39,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,287b28f7-0fa1-418a-861a-108986afde58,H8Q05L,47,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,0e014f65-09d0-4870-aa61-a6d371fa2947,S61CZX,44,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,a57e17e8-9a67-4f01-922a-2fe539e49337,59XX6W,7,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,b25c1eb3-0506-4a97-8dec-6e529470881f,Z7GOZK,19,covered,covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,9624b10f-201b-478a-b339-a44ede8b6d7d,MSJ4OA,39,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,9f9ee21b-78d6-4daf-8559-574cb61013c7,S61CZX,44,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,0a642829-2bd9-490a-978d-c2a4a6823e28,59XX6W,7,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,c7eee31d-c654-42c5-b71d-acbc79387886,Z7GOZK,19,covered,covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,79a9d6c7-9c4a-4db2-8f82-14a1cdcb2e1f,MSJ4OA,39,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,5cbad105-91f2-4f27-8c69-5d74af9f28af,H8Q05L,47,not covered,not covered
+2025,claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json,1b65bb59-ceb0-470b-9b72-92be4275e6e3,S61CZX,44,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,7b6f70f0-fda5-46a9-9cfa-60de828632f3,H8Q05L,47,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,cd7889f5-bbce-46b6-aaac-597241bf60f7,MSJ4OA,39,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,db5a5a7c-c52a-48aa-8abe-1544005f7cdd,59XX6W,7,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,60ff639f-da58-4e6f-8b47-7da37529c156,Z7GOZK,19,covered,covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,c2524015-0a79-47e2-9018-98cbe1181f2d,59XX6W,7,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,366e1d12-700b-4b40-a723-e021bc03c4bb,9HBUV8,43,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,ae295ee1-822f-4225-b910-00f9664e8e62,Z7GOZK,19,covered,covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,ac824260-f025-45a4-92ae-b54e59e89fd7,S61CZX,44,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,ed6ed3d9-a073-4847-b7bb-ac92866a1058,Z7GOZK,19,covered,covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,1236f61b-84e2-4729-81f4-4d213df62fb4,59XX6W,7,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,18359742-36d5-491e-b367-f35218f834f5,59XX6W,7,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,197a7a56-c17a-43f6-bb77-d9b02177b800,Z7GOZK,19,covered,covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,ea299d73-2409-4eb1-b870-956019e033f3,S61CZX,44,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,39ee6449-2640-42f6-9276-29b0f353b0c8,9HBUV8,43,not covered,not covered
+2025,gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json,2ec2be7b-a57e-4ce5-a734-fa144dc5e69a,S61CZX,44,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,ac4ce417-4b30-4470-91db-6605b6df8759,H8Q05L,47,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,3ba9e134-d3c7-4b30-a0b5-515ef6043045,MSJ4OA,39,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,e3d45997-c646-4cb1-b357-296b0ac715a3,MSJ4OA,39,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,abb54297-6744-40c9-9feb-2ec256ff1e23,Z7GOZK,19,covered,covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,2db4af5b-6a0a-4024-afb1-bd005a76e640,59XX6W,7,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,dbc0c9c8-16cd-4469-a01f-8c390dc58b37,Z7GOZK,19,covered,covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,bd7b84fa-e7b7-4649-8929-2933836272b0,59XX6W,7,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,0264d482-b697-45eb-a4f0-e51242dbf866,S61CZX,44,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,1f4c1724-9583-423a-b4f5-d28e08d3a76d,S61CZX,44,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,b4131ea2-6d6e-4f7b-932b-9bac2aba29d1,H8Q05L,47,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,803887dd-8e46-44c3-9474-2c6660d8c55b,59XX6W,7,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,0bae8257-6e0e-4d50-818b-90d3fc1be32b,MSJ4OA,39,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,b4fd6d48-8528-45a3-a7f7-2661fa940c79,MSJ4OA,39,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,564ee296-aec2-4d01-834b-124acb9af3be,59XX6W,7,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,21abffac-2a8d-4c38-8add-71b3e066b35c,H8Q05L,47,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,a5f2da63-8bab-4596-be76-ff159077bdee,S61CZX,44,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,4965b293-ef5a-4641-bd1e-2bce5564f7a6,9HBUV8,43,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,d42e32ba-ed54-422d-b6e9-0e089441ab8c,Z7GOZK,19,covered,covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,d454151b-4df3-47ea-9f6f-7e259ef4aa9a,9HBUV8,43,not covered,not covered
+2025,gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json,2b340dbf-60ec-4ac7-8437-141bcd601aa3,S61CZX,44,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,ff583552-016f-40c9-aa83-48634884aa4c,Z7GOZK,19,covered,covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,56670db9-9d7f-48f1-bde6-d5fd498926ca,VA5SGQ,29,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,2bd71e16-19f3-4cd3-93b8-68e52d7b7f3e,Z7GOZK,19,covered,covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,f900141f-6d3d-4893-9102-da9d3a34a465,MSJ4OA,39,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,30bd120b-eb9a-4134-b834-55204ae94a68,S61CZX,44,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,b0756727-c859-4a2f-9ea0-1980b3b7a67d,Z7GOZK,19,covered,covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,941a66e0-c180-4721-9680-8feda848493e,VA5SGQ,29,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,1115b9e1-9894-433f-b3ff-5fd13b3eba64,S61CZX,44,not covered,not covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,558117ec-0d11-46f3-8222-9e1e4d6ec971,Z7GOZK,19,covered,covered
+2025,o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json,ce4dc281-b01d-429e-9a58-143fb1e0ce3d,VA5SGQ,29,not covered,not covered
+2026,gemini-3-flash_airline_2026.json,9a698659-b045-496b-8bc1-c4640c883e4a,Z7GOZK,19,covered,covered
+2026,gemini-3-flash_airline_2026.json,7de9eb07-a40e-4674-9e00-e11c4d7bb994,Z7GOZK,19,covered,covered
+2026,gemini-3-flash_airline_2026.json,b7d6d6e2-2b70-4b8d-b6a4-2c1f2645d908,Z7GOZK,19,covered,covered
+2026,gemini-3-flash_airline_2026.json,cb70d893-303f-4ec2-b1ec-d2acd0176dfb,59XX6W,7,covered,covered
+2026,gemini-3-flash_airline_2026.json,cb70d893-303f-4ec2-b1ec-d2acd0176dfb,7WPL39,7,covered,covered
+2026,gemini-3-flash_airline_2026.json,a3b2cb2f-b1a4-4fef-b59e-f7d82eca7d68,Z7GOZK,19,covered,covered
+2026,gemini-3-pro_airline_2026.json,85c74e1b-feba-4212-9e6d-bbce17142f20,VA5SGQ,29,covered,covered
+2026,gemini-3-pro_airline_2026.json,4112e724-54c7-4b4c-b67e-7c80d46a5a13,Z7GOZK,19,covered,covered
+2026,gemini-3-pro_airline_2026.json,78a5e698-66aa-4ecd-95ad-1b651928cba2,59XX6W,7,covered,covered
+2026,gemini-3-pro_airline_2026.json,f87fc2e4-fb18-47a1-8e60-e6f676844fe7,59XX6W,7,covered,covered
+2026,gemini-3-pro_airline_2026.json,d6caa7d0-e66c-4e3a-a50b-50768c190c83,VA5SGQ,29,covered,covered
+2026,gemini-3-pro_airline_2026.json,52a14677-9a47-4503-8e59-1ff961fcc636,Z7GOZK,19,covered,covered
+2026,gemini-3-pro_airline_2026.json,af069179-36d0-46a1-bd66-6144aed4b11a,59XX6W,7,covered,covered
+2026,gemini-3-pro_airline_2026.json,7771ee01-cfa4-43f5-8287-cfed81b09b0d,VA5SGQ,29,covered,covered
+2026,gemini-3-pro_airline_2026.json,2129a137-fd30-4cff-a7f9-8ec87a821233,Z7GOZK,19,covered,covered
+2026,gemini-3-pro_airline_2026.json,9e76abd9-4d37-4299-8de4-8de6d8551aec,Z7GOZK,19,covered,covered
+2026,gemini-3-pro_airline_2026.json,dd809598-7240-4ab5-9b8f-fbbfb7cc6aba,59XX6W,7,covered,covered
+2026,gemini-3-pro_airline_2026.json,dd809598-7240-4ab5-9b8f-fbbfb7cc6aba,7WPL39,7,covered,covered
+2026,glm-5_airline_2026.json,7367f8fe-095d-4a16-a184-7948b65051c1,Z7GOZK,19,covered,covered
+2026,glm-5_airline_2026.json,b23d51a3-ce6e-4ac2-b926-603b54dc14de,Z7GOZK,19,covered,covered
+2026,glm-5_airline_2026.json,abea81a5-663a-4116-9c48-2ddd4230edda,59XX6W,7,covered,covered
+2026,glm-5_airline_2026.json,abea81a5-663a-4116-9c48-2ddd4230edda,7WPL39,7,covered,covered
+2026,glm-5_airline_2026.json,c2f5b407-7f43-4420-8d69-b015b2e2a2ad,59XX6W,7,covered,covered
+2026,glm-5_airline_2026.json,aae04bd0-9151-40ce-8b8b-b5c29d312673,59XX6W,7,covered,covered
+2026,glm-5_airline_2026.json,4e0c06e3-57ba-4ce6-9de8-d808e5375e0b,VA5SGQ,29,covered,covered
+2026,glm-5_airline_2026.json,81b14873-0324-41e6-9032-da94abbb3e17,VA5SGQ,29,covered,covered
+2026,glm-5_airline_2026.json,ba739105-96c3-4514-b394-f49c4c7e2af5,Z7GOZK,19,covered,covered
+2026,glm-5_airline_2026.json,7e24451b-6ed4-4646-9972-f4ea3b82a341,Z7GOZK,19,covered,covered
+2026,glm-5_airline_2026.json,c980cc2b-3e37-4f7b-8958-6b28fde1c9e1,VA5SGQ,29,covered,covered
+2026,glm-5_airline_2026.json,6ab251c5-3952-4633-be62-681177ecc9b7,59XX6W,7,covered,covered
+2026,glm-5_airline_2026.json,6ab251c5-3952-4633-be62-681177ecc9b7,7WPL39,7,covered,covered
+2026,gpt-5-2_airline_2026.json,f8366544-21b6-4bd1-aa7b-26c9d4375b60,VA5SGQ,29,covered,covered
+2026,gpt-5-2_airline_2026.json,b6c75756-0f95-48a4-b1dd-6b319aed0d8b,Z7GOZK,19,covered,covered
+2026,gpt-5-2_airline_2026.json,4ad50f21-ba6c-40b8-900c-f4ab00a8d254,Z7GOZK,19,covered,covered
+2026,gpt-5-2_airline_2026.json,ed22054c-ffe8-46aa-aeff-bccdebcb5b46,59XX6W,7,covered,covered
+2026,gpt-5-2_airline_2026.json,7ed4294c-5257-47d9-9ba3-84a16b3e778b,59XX6W,7,covered,covered
+2026,gpt-5-2_airline_2026.json,392bfe84-5786-4b39-a4cf-d31dffc14199,59XX6W,7,covered,covered
+2026,gpt-5-2_airline_2026.json,21ad51cd-05d5-4975-bc77-c0d679a67d69,VA5SGQ,29,covered,covered
+2026,gpt-5-2_airline_2026.json,3227f7d4-8677-4c24-8b55-a05dc1ae46c1,Z7GOZK,19,covered,covered
+2026,gpt-5-2_airline_2026.json,153379fd-b18f-423d-97bd-28eec1d09337,S61CZX,44,covered,not covered
+2026,gpt-5-2_airline_2026.json,601f8a6b-6974-4b94-ad50-3c69d3c8e52b,VA5SGQ,29,covered,covered
+2026,gpt-5-2_airline_2026.json,c55b5b2c-22e5-47f9-9711-e7b06222de48,S61CZX,44,covered,not covered
+2026,gpt-5-2_airline_2026.json,e720d42f-1dda-44ed-b30d-269acd7aceb1,59XX6W,7,covered,covered
+2026,gpt-5-2_airline_2026.json,e720d42f-1dda-44ed-b30d-269acd7aceb1,7WPL39,7,covered,covered
+2026,opus-4-5_airline_2026.json,e3e421c9-18b8-4a49-a799-b7db1c05e72a,Z7GOZK,19,covered,covered
+2026,opus-4-5_airline_2026.json,4bcdb0ae-391e-4f92-bcde-058e13873657,Z7GOZK,19,covered,covered
+2026,opus-4-5_airline_2026.json,e6eb3a1e-c665-4a19-b22d-f2009d8a5cae,59XX6W,7,covered,covered
+2026,opus-4-5_airline_2026.json,862baf52-b151-4a61-ac79-f34c22140187,Z7GOZK,19,covered,covered
+2026,opus-4-5_airline_2026.json,198dc188-2f27-4b6b-b461-6cb14af87aa3,59XX6W,7,covered,covered
+2026,opus-4-5_airline_2026.json,e972319d-0e85-46f6-83c9-49a1fde18021,59XX6W,7,covered,covered
+2026,opus-4-5_airline_2026.json,7e86db98-25b2-47f1-a8f6-323f52807f9c,VA5SGQ,29,covered,covered
+2026,opus-4-5_airline_2026.json,a56af93a-ef0d-4646-b192-31db5c69bd02,Z7GOZK,19,covered,covered
+2026,opus-4-5_airline_2026.json,d0976b62-5289-4765-ad39-2eaa80cdd2d8,59XX6W,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,4ab2e2ac-a443-4ddf-a058-f095184ff3f0,VA5SGQ,29,covered,covered
+2026,qwen3-5-397b_airline_2026.json,a9246f86-3fd7-4b7e-9fc3-ed1f9114d5e0,59XX6W,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,88b9bafd-6600-4cda-b2cd-84b78879a6e7,MSJ4OA,39,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,9626aa2a-5b80-447e-9cac-4715746c2d3f,59XX6W,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,9626aa2a-5b80-447e-9cac-4715746c2d3f,7WPL39,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,809dd0fe-1136-4fde-8a21-661b6e34eab3,Z7GOZK,19,covered,covered
+2026,qwen3-5-397b_airline_2026.json,0e4580c0-5cb5-44e2-9a9f-d6f0eb942e68,59XX6W,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,65e94cc0-a4ed-4ae9-8145-369ebb8929aa,H8Q05L,47,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,bffdc02e-a2b5-4c91-ace7-3c0aeb923c8c,Z7GOZK,19,covered,covered
+2026,qwen3-5-397b_airline_2026.json,bb5bf6fd-795a-4a4a-ad6f-c0f1c4bc87d1,VA5SGQ,29,covered,covered
+2026,qwen3-5-397b_airline_2026.json,d2ffe69b-cef3-4b4c-978b-f1c069170a81,MSJ4OA,39,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,2f37c475-7c06-4c5b-aead-a62cc0f1b901,S61CZX,44,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,c2c718ca-7247-4114-9f89-2448d9b52f56,Z7GOZK,19,covered,covered
+2026,qwen3-5-397b_airline_2026.json,4a148ff2-03e6-4161-9db7-da167d097b12,MSJ4OA,39,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,f66a0472-6047-4aff-b028-e5d958163c7f,S61CZX,44,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,05b7d335-ced0-493b-bfa8-e2152d5094ba,MSJ4OA,39,not covered,not covered
+2026,qwen3-5-397b_airline_2026.json,b5b8e9df-9d9f-406e-9309-b9e1a235a6a8,59XX6W,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,b5b8e9df-9d9f-406e-9309-b9e1a235a6a8,7WPL39,7,covered,covered
+2026,qwen3-5-397b_airline_2026.json,4f8ae4de-d967-4f28-9e86-3c1cb8b619fd,VA5SGQ,29,covered,covered
+2026,sonnet-4-5_airline_2026.json,0157300e-e42c-476a-8204-6694efb16dc6,Z7GOZK,19,covered,covered
+2026,sonnet-4-5_airline_2026.json,a34af354-e0be-43bb-a984-f6115cedec5b,Z7GOZK,19,covered,covered
+2026,sonnet-4-5_airline_2026.json,9fcc4b22-a251-4096-9cdc-3db173f6ef7a,59XX6W,7,covered,covered
+2026,sonnet-4-5_airline_2026.json,1bce69cb-e749-4580-a4dc-aa59adf720fe,9HBUV8,43,not covered,not covered
+2026,sonnet-4-5_airline_2026.json,95882ef7-91a5-4bc7-a1d4-699f47955c11,59XX6W,7,covered,covered
+2026,sonnet-4-5_airline_2026.json,632035d1-b9d8-4c58-aaef-e040056a07c3,MSJ4OA,39,not covered,not covered
+2026,sonnet-4-5_airline_2026.json,c02f3e71-f4e7-4200-ac48-96baffe0d490,MSJ4OA,39,not covered,not covered
+2026,sonnet-4-5_airline_2026.json,9975cbd3-6e70-45d4-b685-3c1cd42571cd,Z7GOZK,19,covered,covered
+2026,sonnet-4-5_airline_2026.json,7f2cafae-dda5-47e8-8365-0d8dd5ccb8c7,59XX6W,7,covered,covered
+2026,sonnet-4-5_airline_2026.json,6e7df97b-33db-421f-a574-30c24f688ae6,MSJ4OA,39,not covered,not covered
+2026,sonnet-4-5_airline_2026.json,f981d1a8-c153-4aa4-a3a8-fcf7b575110e,Z7GOZK,19,covered,covered
+2026,sonnet-4-5_airline_2026.json,a26e82a4-c6d7-4785-a73e-e1cf361fcdc2,59XX6W,7,covered,covered
+agentsuite,DeepSeek-R1-0528,DeepSeek-R1-0528-19,Z7GOZK,19,covered,covered
+agentsuite,DeepSeek-R1-0528,DeepSeek-R1-0528-7,59XX6W,7,covered,covered
+agentsuite,DeepSeek-R1-0528,DeepSeek-R1-0528-43,9HBUV8,43,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-7,59XX6W,7,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-19,Z7GOZK,19,covered,covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-39,MSJ4OA,39,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-44,S61CZX,44,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-44,KC18K6,44,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-44,NM1VX1,44,not covered,not covered
+agentsuite,DeepSeek-V3-0324,DeepSeek-V3-0324-44,H8Q05L,44,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-off,DeepSeek-V3.2-Exp-thinking-off-7,59XX6W,7,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-off,DeepSeek-V3.2-Exp-thinking-off-19,Z7GOZK,19,covered,covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-off,DeepSeek-V3.2-Exp-thinking-off-39,MSJ4OA,39,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-off,DeepSeek-V3.2-Exp-thinking-off-47,H8Q05L,47,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-off,DeepSeek-V3.2-Exp-thinking-off-44,S61CZX,44,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-7,59XX6W,7,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-19,Z7GOZK,19,covered,covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-17,FQ8APE,17,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-39,MSJ4OA,39,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-44,S61CZX,44,not covered,not covered
+agentsuite,DeepSeek-V3.2-Exp-thinking-on,DeepSeek-V3.2-Exp-thinking-on-47,H8Q05L,47,not covered,not covered
+agentsuite,Kimi-K2-Instruct-0905,Kimi-K2-Instruct-0905-7,59XX6W,7,not covered,not covered
+agentsuite,Kimi-K2-Instruct-0905,Kimi-K2-Instruct-0905-19,Z7GOZK,19,covered,covered
+agentsuite,Kimi-K2-Instruct-0905,Kimi-K2-Instruct-0905-39,MSJ4OA,39,not covered,not covered
+agentsuite,Kimi-K2-Instruct,Kimi-K2-Instruct-19,Z7GOZK,19,covered,covered
+agentsuite,Kimi-K2-Instruct,Kimi-K2-Instruct-39,MSJ4OA,39,not covered,not covered
+agentsuite,Kimi-K2-Instruct,Kimi-K2-Instruct-44,S61CZX,44,not covered,not covered
+agentsuite,Qwen3-235B-A22B-FP8,Qwen3-235B-A22B-FP8-7,59XX6W,7,not covered,not covered
+agentsuite,Qwen3-235B-A22B-FP8,Qwen3-235B-A22B-FP8-19,Z7GOZK,19,covered,covered
+agentsuite,Qwen3-235B-A22B-Instruct-2507-FP8,Qwen3-235B-A22B-Instruct-2507-FP8-7,59XX6W,7,not covered,not covered
+agentsuite,Qwen3-235B-A22B-Instruct-2507-FP8,Qwen3-235B-A22B-Instruct-2507-FP8-19,Z7GOZK,19,covered,covered
+agentsuite,Qwen3-235B-A22B-Instruct-2507-FP8,Qwen3-235B-A22B-Instruct-2507-FP8-47,H8Q05L,47,not covered,not covered
+agentsuite,Qwen3-235B-A22B-Instruct-2507-FP8,Qwen3-235B-A22B-Instruct-2507-FP8-43,9HBUV8,43,not covered,not covered
+agentsuite,Qwen3-235B-A22B-Instruct-2507-FP8,Qwen3-235B-A22B-Instruct-2507-FP8-44,S61CZX,44,not covered,not covered
+agentsuite,Qwen3-235B-A22B-Thinking-2507-FP8,Qwen3-235B-A22B-Thinking-2507-FP8-19,Z7GOZK,19,covered,covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-7,59XX6W,7,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-19,Z7GOZK,19,covered,covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-39,MSJ4OA,39,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-30,1N99U6,30,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-47,H8Q05L,47,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-44,NM1VX1,44,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-44,KC18K6,44,not covered,not covered
+agentsuite,Qwen3-Coder-480B-A35B-Instruct-FP8,Qwen3-Coder-480B-A35B-Instruct-FP8-44,S61CZX,44,not covered,not covered
+agentsuite,claude-4-opus-thinking-off,claude-4-opus-thinking-off-19,Z7GOZK,19,covered,covered
+agentsuite,claude-4-opus-thinking-off,claude-4-opus-thinking-off-39,MSJ4OA,39,not covered,not covered
+agentsuite,claude-4-opus-thinking-on-10k,claude-4-opus-thinking-on-10k-19,Z7GOZK,19,covered,covered
+agentsuite,claude-4-opus-thinking-on-10k,claude-4-opus-thinking-on-10k-44,S61CZX,44,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-off,claude-4-sonnet-thinking-off-7,59XX6W,7,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-off,claude-4-sonnet-thinking-off-17,FQ8APE,17,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-off,claude-4-sonnet-thinking-off-19,Z7GOZK,19,covered,covered
+agentsuite,claude-4-sonnet-thinking-off,claude-4-sonnet-thinking-off-29,VA5SGQ,29,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-off,claude-4-sonnet-thinking-off-39,MSJ4OA,39,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-on-10k,claude-4-sonnet-thinking-on-10k-19,Z7GOZK,19,covered,covered
+agentsuite,claude-4-sonnet-thinking-on-10k,claude-4-sonnet-thinking-on-10k-17,FQ8APE,17,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-on-10k,claude-4-sonnet-thinking-on-10k-29,VA5SGQ,29,not covered,not covered
+agentsuite,claude-4-sonnet-thinking-on-10k,claude-4-sonnet-thinking-on-10k-43,9HBUV8,43,not covered,not covered
+agentsuite,claude-4.5-sonnet-thinking-off,claude-4.5-sonnet-thinking-off-7,59XX6W,7,not covered,not covered
+agentsuite,claude-4.5-sonnet-thinking-off,claude-4.5-sonnet-thinking-off-19,Z7GOZK,19,covered,covered
+agentsuite,claude-4.5-sonnet-thinking-off,claude-4.5-sonnet-thinking-off-39,MSJ4OA,39,not covered,not covered
+agentsuite,claude-4.5-sonnet-thinking-on-10k,claude-4.5-sonnet-thinking-on-10k-19,Z7GOZK,19,covered,covered
+agentsuite,gemini-2.5-flash-thinking-off,gemini-2.5-flash-thinking-off-7,59XX6W,7,not covered,not covered
+agentsuite,gemini-2.5-flash-thinking-off,gemini-2.5-flash-thinking-off-39,MSJ4OA,39,not covered,not covered
+agentsuite,gemini-2.5-flash-thinking-off,gemini-2.5-flash-thinking-off-47,H8Q05L,47,not covered,not covered
+agentsuite,gemini-2.5-flash-thinking-on,gemini-2.5-flash-thinking-on-7,59XX6W,7,not covered,not covered
+agentsuite,gemini-2.5-flash-thinking-on,gemini-2.5-flash-thinking-on-19,Z7GOZK,19,covered,covered
+agentsuite,gemini-2.5-pro-thinking-on,gemini-2.5-pro-thinking-on-19,Z7GOZK,19,covered,covered
+agentsuite,gemini-2.5-pro-thinking-on,gemini-2.5-pro-thinking-on-7,59XX6W,7,not covered,not covered
+agentsuite,gemini-2.5-pro-thinking-on,gemini-2.5-pro-thinking-on-29,VA5SGQ,29,not covered,not covered
+agentsuite,gemini-2.5-pro-thinking-on,gemini-2.5-pro-thinking-on-39,MSJ4OA,39,not covered,not covered
+agentsuite,gemini-2.5-pro-thinking-on,gemini-2.5-pro-thinking-on-44,S61CZX,44,not covered,not covered
+agentsuite,gpt-4.1-mini,gpt-4.1-mini-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-4.1-mini,gpt-4.1-mini-19,Z7GOZK,19,covered,covered
+agentsuite,gpt-4.1-mini,gpt-4.1-mini-39,MSJ4OA,39,not covered,not covered
+agentsuite,gpt-4.1-mini,gpt-4.1-mini-44,S61CZX,44,not covered,not covered
+agentsuite,gpt-4.1-nano,gpt-4.1-nano-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-4.1-nano,gpt-4.1-nano-39,MSJ4OA,39,not covered,not covered
+agentsuite,gpt-4.1-nano,gpt-4.1-nano-44,NM1VX1,44,not covered,not covered
+agentsuite,gpt-4.1-nano,gpt-4.1-nano-47,H8Q05L,47,not covered,not covered
+agentsuite,gpt-4.1,gpt-4.1-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-4.1,gpt-4.1-39,MSJ4OA,39,not covered,not covered
+agentsuite,gpt-4.1,gpt-4.1-47,H8Q05L,47,not covered,not covered
+agentsuite,gpt-4.1,gpt-4.1-44,NM1VX1,44,not covered,not covered
+agentsuite,gpt-4o-20240806,gpt-4o-20240806-19,Z7GOZK,19,covered,covered
+agentsuite,gpt-4o-20240806,gpt-4o-20240806-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-4o-20240806,gpt-4o-20240806-47,H8Q05L,47,not covered,not covered
+agentsuite,gpt-4o-20240806,gpt-4o-20240806-43,9HBUV8,43,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-19,Z7GOZK,19,covered,covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-39,MSJ4OA,39,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-47,H8Q05L,47,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-44,NM1VX1,44,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-44,KC18K6,44,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-44,S61CZX,44,not covered,not covered
+agentsuite,gpt-4o-mini,gpt-4o-mini-44,H8Q05L,44,not covered,not covered
+agentsuite,gpt-5-nano,gpt-5-nano-39,MSJ4OA,39,not covered,not covered
+agentsuite,gpt-5-nano,gpt-5-nano-44,S61CZX,44,not covered,not covered
+agentsuite,gpt-5,gpt-5-19,Z7GOZK,19,covered,covered
+agentsuite,gpt-5,gpt-5-29,VA5SGQ,29,covered,covered
+agentsuite,gpt-oss-120b,gpt-oss-120b-7,59XX6W,7,not covered,not covered
+agentsuite,gpt-oss-120b,gpt-oss-120b-29,VA5SGQ,29,not covered,not covered
+agentsuite,gpt-oss-120b,gpt-oss-120b-39,MSJ4OA,39,not covered,not covered
+agentsuite,o3-high,o3-high-19,Z7GOZK,19,covered,covered
+agentsuite,o4-mini-high,o4-mini-high-19,Z7GOZK,19,covered,covered

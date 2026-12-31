@@ -1,0 +1,36 @@
+                                           calls  calls only in one  calls that differ
+2024       bags                               66                  0                  0
+           book                              149                  0                  3
+           cancel                            188                  0                  0
+           cancel_pending_order              291                  0                  0
+           exchange_delivered_order_items    415                  0                  0
+           flight                            287                  0                  0
+           modify_pending_order_address      227                  0                  0
+           modify_pending_order_items        425                  0                  0
+           modify_pending_order_payment       18                  0                  0
+           return_delivered_order_items      489                  0                  0
+2025       bags                               96                  0                  0
+           book                              148                  0                  0
+           cancel                            306                  0                  0
+           cancel_pending_order              434                  0                  0
+           exchange_delivered_order_items    613                  0                  0
+           flight                            368                  0                  0
+           modify_pending_order_address      318                  0                  0
+           modify_pending_order_items        603                  0                  0
+           modify_pending_order_payment       18                  0                  0
+           return_delivered_order_items      719                  0                  0
+2026       bags                              143                  0                  0
+           book                              226                  0                  0
+           cancel                            290                  0                  0
+           cancel_pending_order              624                  0                  0
+           exchange_delivered_order_items    789                  0                  0
+           flight                            493                  0                  0
+           modify_pending_order_address      605                  0                  0
+           modify_pending_order_items        997                  0                  0
+           modify_pending_order_payment       38                  0                  0
+           return_delivered_order_items     1060                  0                  0
+agentsuite bags                              158                  0                  0
+           book                              296                  2                  6
+           cancel                            471                  0                  0
+           flight                            588                  0                  0
+total {'calls': 12956, 'calls only in one': 2, 'calls that differ': 9}
