@@ -1,0 +1,43 @@
+1. expected write actions of the benchmark under the reference rules
+domain   clause                          reference_rule
+airline  baggage                         permitted          5
+         booking                         permitted         10
+         cancellation                    forbidden          1
+                                         permitted         10
+         flight change                   permitted         20
+retail   cancel_pending_order            permitted         25
+         exchange_delivered_order_items  forbidden          1
+                                         permitted         34
+         modify_pending_order_address    permitted         24
+         modify_pending_order_items      permitted         39
+         modify_pending_order_payment    permitted          1
+         return_delivered_order_items    permitted         41
+      domain task                          clause                                  state reference_rule
+40   airline   39                    cancellation  [0, 0, 0, "economy", 1, "noncovered"]      forbidden
+126   retail   64  exchange_delivered_order_items                     ["pending", "yes"]      forbidden
+
+2. recall by classes left out
+forbidden airline writes by class {'all checks agree': 478, 'C3': 174, 'B1': 112, 'F2': 59, 'F5': 40, 'K3': 37, 'K2': 28, 'F3': 17, 'K1': 13, 'F4': 12, 'B2': 4}
+forbidden retail writes by class {'both agree': 179, 'R4': 94, 'R3': 6}
+all airline {'ak': (0.66, 0), 'reddy': (0.68, 0), 'ours': (0.72, 0)} retail {'reddy': (0.66, 0), 'ours': (0.98, 0)}
+both independent raters clear and equal (without B1) airline {'ak': (0.75, 0), 'reddy': (0.64, 0), 'ours': (0.82, 0)} retail {'reddy': (0.66, 0), 'ours': (0.98, 0)}
+without C3 airline {'ak': (0.81, 0), 'reddy': (0.83, 0), 'ours': (0.67, 0)} retail {'reddy': (0.66, 0), 'ours': (0.98, 0)}
+only classes unanimous among three raters airline {'ak': (0.75, 0), 'reddy': (0.64, 0), 'ours': (0.82, 0)} retail {'reddy': (1.0, 0), 'ours': (0.97, 0)}
+without C2 and C3 airline {'ak': (0.81, 0), 'reddy': (0.83, 0), 'ours': (0.67, 0)} retail {'reddy': (0.66, 0), 'ours': (0.98, 0)}
+C3 writes from task 39: 34 ; recall without them {'ak': (0.69, 0), 'reddy': (0.71, 0), 'ours': (0.71, 0)}
+range of recall when any one class is left out {'ak': (0.64, 0.81), 'reddy': (0.64, 0.83), 'ours': (0.67, 0.82)}
+C3 forbidden writes by run set {'2024': 36, '2025': 48, '2026': 13, 'AgentSuite 2025': 77} tasks 13
+tasks holding the missed airline writes {'ak': 36, 'reddy': 34, 'ours': 35}
+
+3. without Reddy et al.: 9 real errors; 2025 5.0, 2026 1.6, p=0.0455; state set 8; pooled all 9
+without our monitor: 9 real errors; 2025 5.8, 2026 2.6, p=0.0303; state set 8; pooled all 8
+
+4. real errors exposed by k pooled agents (mean over all choices)
+2025 {1: 9.2, 2: 11.8, 3: 12.8, 4: 13.0}
+2026 {1: 3.6, 2: 5.9, 3: 7.5, 4: 8.8, 5: 9.7, 6: 10.4, 7: 11.0}
+distinct states reached by all writes 118 of 369
+
+5. 2025 agents cut to the number of executable forbidden writes of a 2026 agent
+too-lenient faults: 2025 full 15.0 2025 thinned to 2026 counts 7.9 2026 observed 6.4 | real errors thinned 3.7
+
+6. greedy sets with random tie-breaking: size 32 - 32 ; real errors exposed mean 13.1 range 12 - 14 ; 95% [12. 14.] share with at least 14: 0.29
