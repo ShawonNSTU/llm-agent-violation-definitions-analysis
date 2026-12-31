@@ -1,6 +1,6 @@
 # llm-agent-violation-definitions-analysis
 
-Replication package for the manuscript **"Same Policy, Different Rules: Coverage, Disagreement and Blind Spots of Runtime Policy Checks for LLM Agents"** (Shaon Kanti Dhar; in preparation for the *Journal of Systems and Software*).
+Replication package for the manuscript **"Same Policy, Different Rules: What Runtime Policy Checks for LLM Agents Miss"** (Shaon Kanti Dhar and Md Mazed Hossain; preprint).
 
 The study compares independently written formalisations of the τ-bench / τ²-bench airline and retail policies. It does this in two ways:
 
