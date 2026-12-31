@@ -9,6 +9,12 @@ The study compares independently written formalisations of the τ-bench / τ²-b
 
 Every formalisation is run through **its authors' own code, unchanged**, behind thin adapters.
 
+## Main result in one figure
+
+![Recall of five checks, and errors found by the chosen states and by random states](external/fig_outside.png)
+
+No check blocks a permitted airline write on the clauses studied, so all have perfect precision, yet each lets 19% to 34% of the forbidden ones through (a). The 24 airline states of the test kit found five of six errors in two checks that the study had not used; random sets of the same size found two on average (b). You can test your own check with the [kit](kit/README.md).
+
 ## Quick start
 
 ```
@@ -31,6 +37,9 @@ Recomputing from the released result files needs no third-party code. Rebuilding
 | `FIDELITY.md` | How each formalisation was run and which published numbers were reproduced |
 | `scripts/` | Every script behind every number, table and figure (see below) |
 | `adapters/` | Stub for the MCP decorator and the configuration used to load Symbolic Guardrails' tools |
+| `kit/` | **Test kit: 37 cases for any check of the airline and retail policies, no agent needed** (see `kit/README.md`) |
+| `external/` | Test of the state set on checks that the study had not used: plan written beforehand, scripts, verdicts (see `external/README.md`) |
+| `rq5/` | RQ5: precision and recall of the checks, errors exposed by agent runs, and the 32-state test set (see `rq5/README.md`) |
 | `results/` | All per-run and per-write verdicts, region tables, coverage tables and statistics |
 
 `results/*_agentsuite.csv` hold only run identifiers and the derived attributes used to place each write in a region; no AgentSuite conversation text is included. `results/ak2024/` and `results/ak2026/` keep The Agent Knew labeller's own output columns, including each write's tool arguments.
