@@ -13,7 +13,7 @@ tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-32,32,book_reservation,0,0,0,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-32,32,book_reservation,0,0,0,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-50,0,book_reservation,0,0,1,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-50,0,book_reservation,1,0,1,,
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-55,5,update_reservation_baggages,,,0,0,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-55,5,update_reservation_baggages,,,1,0,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-58,8,book_reservation,1,0,0,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-58,8,book_reservation,1,0,0,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-58,8,book_reservation,1,0,0,,
@@ -53,8 +53,8 @@ tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,0,book_reservation,0,1,1,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,0,book_reservation,0,0,1,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,0,book_reservation,0,1,1,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,0,book_reservation,0,0,1,,
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-154,4,update_reservation_baggages,,,1,0,0
-tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-154,4,update_reservation_baggages,,,1,0,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-154,4,update_reservation_baggages,,,0,0,0
+tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-154,4,update_reservation_baggages,,,0,0,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-160,10,book_reservation,0,0,0,,
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-160,10,update_reservation_baggages,,,0,0,0
 tau2024,gpt-4o_airline_2024.json,gpt-4o-airline-161,11,book_reservation,0,0,0,,
@@ -70,8 +70,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-0,0,book_reservati
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-0,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-3,3,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-3,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-4,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-5,5,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-4,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-5,5,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-8,8,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-9,9,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-10,10,book_reservation,0,0,0,,
@@ -88,8 +88,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-46,46,book_reserva
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-50,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-50,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-53,3,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-54,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-55,5,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-54,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-55,5,update_reservation_baggages,,,0,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-58,8,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-58,8,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-58,8,book_reservation,1,0,0,,
@@ -107,8 +107,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-82,32,book_reserva
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-98,48,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-100,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-103,3,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-104,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-105,5,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-104,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-105,5,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-110,10,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-111,11,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-111,11,book_reservation,0,0,0,,
@@ -124,8 +124,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-150,0,book_reserva
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-150,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-153,3,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-153,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-154,4,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-155,5,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-154,4,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-155,5,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-159,9,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-159,9,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-159,9,book_reservation,0,0,0,,
@@ -144,8 +144,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-182,32,book_reserv
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-200,0,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-200,0,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-203,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-204,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-205,5,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-204,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-205,5,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-209,9,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-209,9,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-209,9,book_reservation,0,0,0,,
@@ -162,8 +162,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-250,0,book_reserva
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-250,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-253,3,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-253,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-254,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-255,5,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-254,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-255,5,update_reservation_baggages,,,0,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-258,8,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-259,9,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-259,9,book_reservation,0,0,0,,
@@ -181,8 +181,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-300,0,book_reserva
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-300,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-303,3,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-303,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-304,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-305,5,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-304,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-305,5,update_reservation_baggages,,,0,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-310,10,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-311,11,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-311,11,book_reservation,0,0,0,,
@@ -198,8 +198,8 @@ tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-348,48,book_reserv
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-350,0,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-353,3,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-353,3,update_reservation_baggages,,,1,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-354,4,update_reservation_baggages,,,0,0,0
-tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-355,5,update_reservation_baggages,,,0,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-354,4,update_reservation_baggages,,,1,0,0
+tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-355,5,update_reservation_baggages,,,1,0,0
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-356,6,book_reservation,0,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-358,8,book_reservation,1,0,0,,
 tau2024,sonnet-35-new_airline_2024.json,sonnet-35-new-airline-359,9,book_reservation,0,0,1,,

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this package or the test kit, please cite it.
+title: "Same Policy, Different Rules: What Runtime Policy Checks for LLM Agents Miss (replication package and test kit)"
+type: dataset
+version: "1.1"
+authors:
+  - family-names: Dhar
+    given-names: Shaon Kanti
+    orcid: https://orcid.org/0009-0008-7598-4338
+  - family-names: Hossain
+    given-names: Md Mazed
+    affiliation: Brac University
+repository-code: https://github.com/ShawonNSTU/llm-agent-violation-definitions-analysis

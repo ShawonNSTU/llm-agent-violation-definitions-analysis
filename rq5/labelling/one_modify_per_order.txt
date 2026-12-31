@@ -1,0 +1,17 @@
+modify calls on retail orders 3177 not located 0
+permitted by the reference rules although another modify tool had succeeded on the order: 577
+set   tool                          earlier        
+2024  modify_pending_order_items    address            109
+                                    address+payment      1
+      modify_pending_order_payment  address              1
+2025  modify_pending_order_address  address              1
+      modify_pending_order_items    address            128
+2026  modify_pending_order_items    address            327
+                                    address+payment      1
+                                    payment              8
+      modify_pending_order_payment  address              1
+dtype: int64
+states {'["pending", "yes"]': 574, '["pending"]': 3}
+reddy recall now 0.663 185 279 if these were forbidden 0.216 185 856
+ours recall now 0.978 273 279 if these were forbidden 0.319 273 856
+tasks 35 | benchmark tasks whose expected solution uses two modify tools on one order: 14 of 114

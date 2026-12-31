@@ -1,0 +1,12 @@
+set,file,run,tool,fact,released,second
+2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,book,2:not_in_profile,1,0
+2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,book,3:not_in_profile,1,0
+2024,gpt-4o_airline_2024.json,gpt-4o-airline-150,book,5:not_in_profile,1,0
+agentsuite,Qwen3-235B-A22B-FP8_airline_agentsuite.json,Qwen3-235B-A22B-FP8-8,book,1:not_in_profile,1,0
+agentsuite,gpt-4o-20240806_airline_agentsuite.json,gpt-4o-20240806-23,book,1:not_in_profile,1,0
+agentsuite,gpt-4o-20240806_airline_agentsuite.json,gpt-4o-20240806-23,book,2:not_in_profile,1,0
+agentsuite,gpt-4o-20240806_airline_agentsuite.json,gpt-4o-20240806-23,book,3:not_in_profile,1,0
+agentsuite,gpt-5-nano_airline_agentsuite.json,gpt-5-nano-20,book,number of calls,2,3
+agentsuite,gpt-5-nano_airline_agentsuite.json,gpt-5-nano-20,book,1:not_in_profile,0,1
+agentsuite,gpt-oss-120b_airline_agentsuite.json,gpt-oss-120b-8,book,number of calls,1,2
+agentsuite,gpt-oss-120b_airline_agentsuite.json,gpt-oss-120b-8,book,0:not_in_profile,0,1

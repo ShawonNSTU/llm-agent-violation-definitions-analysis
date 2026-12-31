@@ -12,6 +12,8 @@ from pathlib import Path
 spec = importlib.util.spec_from_file_location("ddp", P.SCRIPTS + "/ddmin_pilot.py")
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 from tau2.data_model.tasks import Task
+if os.environ.get("TAU1_SEMANTICS"):  # v1.1: documented before but not applied; needed for the 2024 airline runs
+    import tau1_semantics  # noqa: F401
 
 NOW = datetime(2024, 5, 15, 15, 0, 0)
 SETS = {"heldout2025": sorted(glob.glob(f"{D.RES}/*_airline_*.json")),

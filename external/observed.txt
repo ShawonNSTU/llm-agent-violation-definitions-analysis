@@ -1,0 +1,4 @@
+airline writes 4163 without a state in the space 0 []
+reference: forbidden 974
+agent_risk flagged 790 wrong 0 missed 184 precision 1.0 recall 0.81 missed by clause {'cancellation': 174, 'booking': 10}
+chakra flagged 663 wrong 0 missed 311 precision 1.0 recall 0.68 missed by clause {'baggage': 112, 'cancellation': 93, 'flight change': 78, 'booking': 28}

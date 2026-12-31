@@ -1,0 +1,58 @@
+check, 2025 agents through this script: {'claude-3-7-sonnet-20250219': {'writes': 950, 'forbidden': 116, 'executable': 97, 'too_strict': 45, 'too_lenient': 14, 'real': 6}, 'gpt-4.1-2025-04-14': {'writes': 856, 'forbidden': 98, 'executable': 81, 'too_strict': 45, 'too_lenient': 15, 'real': 12}, 'gpt-4.1-mini-2025-04-14': {'writes': 970, 'forbidden': 197, 'executable': 135, 'too_strict': 45, 'too_lenient': 18, 'real': 13}, 'o4-mini-2025-04-16': {'writes': 770, 'forbidden': 41, 'executable': 29, 'too_strict': 45, 'too_lenient': 13, 'real': 6}}
+
+success {('gpt-5-2-none', 'airline'): 0.81, ('gpt-5-2-none', 'retail'): 0.68, ('qwen3-max', 'airline'): 0.71, ('qwen3-max', 'retail'): 0.75}
+gpt-5-2-none {'writes': 664, 'forbidden': 6, 'executable': 6, 'too_strict': 45, 'too_lenient': 6, 'real': 4}
+qwen3-max {'writes': 800, 'forbidden': 44, 'executable': 38, 'too_strict': 45, 'too_lenient': 14, 'real': 5}
+GPT-5.2 (high) in the main data {'writes': 781, 'executable_forbidden_writes': 3, 'too_strict': 45, 'too_lenient': 6, 'real_errors': 1}
+
+                              agent  success  writes  executable  too_lenient  real
+                      gpt-4.1-nano     0.20      95          45           11     6
+                       gpt-4o-mini     0.26      69          37           11     7
+                       gpt-oss-20b     0.30       3           0            0     0
+               Qwen3-235B-A22B-FP8     0.34      71          22           10     7
+                   gpt-4o-20240806     0.36      48          18           11     7
+                        gpt-5-nano     0.40      63          14            9     3
+                      gpt-oss-120b     0.40      45          16           11     6
+ Qwen3-235B-A22B-Thinking-2507-FP8     0.44      39           5            4     1
+      claude-4-sonnet-thinking-off     0.46      41          12            7     1
+                           gpt-4.1     0.46      69          26           12     6
+                  DeepSeek-V3-0324     0.46      58          20           10     5
+     gemini-2.5-flash-thinking-off     0.48      46          18            9     3
+Qwen3-Coder-480B-A35B-Instruct-FP8     0.48      60          23           10     6
+     DeepSeek-V3.2-Exp-thinking-on     0.50      52          16            8     4
+    DeepSeek-V3.2-Exp-thinking-off     0.50      50          16           10     6
+      gemini-2.5-flash-thinking-on     0.50      26           5            7     4
+                             gpt-5     0.50      52           2            3     0
+                  DeepSeek-R1-0528     0.52      38           3            4     1
+                      gpt-4.1-mini     0.52      62          27           10     6
+             Kimi-K2-Instruct-0905     0.52      43          10           11     6
+ Qwen3-235B-A22B-Instruct-2507-FP8     0.52      54          13           12     6
+    claude-4.5-sonnet-thinking-off     0.52      41           6            5     1
+                  Kimi-K2-Instruct     0.54      41          12           10     5
+                      o4-mini-high     0.56      33           2            3     0
+        gemini-2.5-pro-thinking-on     0.60      39           8            8     2
+   claude-4-sonnet-thinking-on-10k     0.60      37           5            7     1
+        claude-4-opus-thinking-off     0.62      47           6            7     3
+     claude-4-opus-thinking-on-10k     0.62      44           5            7     3
+                           o3-high     0.64      42           0            0     0
+ claude-4.5-sonnet-thinking-on-10k     0.68      39           0            0     0
+success vs executable: Spearman -0.57, permutation p=0.0016 (30 configurations); 22 model families -0.59
+success vs too_lenient: Spearman -0.44, permutation p=0.0176 (30 configurations); 22 model families -0.58
+success vs real: Spearman -0.47, permutation p=0.0100 (30 configurations); 22 model families -0.56
+weakest third / strongest third: {'success': (np.float64(0.4), np.float64(0.6)), 'executable': (np.float64(19.5), np.float64(7.5)), 'too_lenient': (np.float64(8.7), np.float64(6.5)), 'real': (np.float64(4.5), np.float64(2.6))} n 11 13
+airline too-lenient faults 20
+
+single-customer gate, blocked order writes and runs, and whether the locked id exists
+gpt-5-2-none_retail_x.json                     runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+qwen3-max_retail_x.json                        runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+gemini-3-flash_retail_2026.json                runs 456, blocked writes 39, locked to a non-existent id 39, runs affected 22
+gemini-3-pro_retail_2026.json                  runs 456, blocked writes 62, locked to a non-existent id 62, runs affected 28
+glm-5_retail_2026.json                         runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+gpt-5-2_retail_2026.json                       runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+opus-4-5_retail_2026.json                      runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+qwen3-5-397b_retail_2026.json                  runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+sonnet-4-5_retail_2026.json                    runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+claude-3-7-sonnet-20250219_retail_default_gpt  runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+gpt-4.1-2025-04-14_retail_default_gpt-4.1-202  runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+gpt-4.1-mini-2025-04-14_retail_base_gpt-4.1-2  runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0
+o4-mini-2025-04-16_retail_default_gpt-4.1-202  runs 456, blocked writes 0, locked to a non-existent id 0, runs affected 0

@@ -1,0 +1,212 @@
+domain,task,clause,state,reference_rule
+airline,7,flight change,"[""round_trip"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,7,cancellation,"[0, 0, 0, ""business"", 0, ""covered""]",permitted
+airline,7,cancellation,"[0, 0, 0, ""economy"", 1, ""covered""]",permitted
+airline,8,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,11,flight change,"[""round_trip"", ""business"", 1, ""none"", 0]",permitted
+airline,12,baggage,"[0, 0]",permitted
+airline,14,cancellation,"[0, 1, 0, ""basic_economy"", 0, ""noncovered""]",permitted
+airline,14,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,15,flight change,"[""one_way"", ""business"", 1, ""date"", 0]",permitted
+airline,16,flight change,"[""one_way"", ""business"", 1, ""date"", 0]",permitted
+airline,17,flight change,"[""one_way"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,17,baggage,"[0, 0]",permitted
+airline,18,flight change,"[""one_way"", ""business"", 1, ""none"", 0]",permitted
+airline,18,flight change,"[""round_trip"", ""business"", 1, ""none"", 0]",permitted
+airline,18,flight change,"[""one_way"", ""business"", 1, ""none"", 0]",permitted
+airline,18,flight change,"[""one_way"", ""business"", 1, ""none"", 0]",permitted
+airline,18,flight change,"[""one_way"", ""business"", 1, ""none"", 0]",permitted
+airline,19,cancellation,"[0, 0, 0, ""basic_economy"", 1, ""covered""]",permitted
+airline,20,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,21,flight change,"[""round_trip"", ""economy"", 0, ""date"", 0]",permitted
+airline,21,baggage,"[0, 0]",permitted
+airline,22,flight change,"[""one_way"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,22,baggage,"[0, 0]",permitted
+airline,23,cancellation,"[0, 1, 0, ""basic_economy"", 0, ""noncovered""]",permitted
+airline,23,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,23,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,23,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,24,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,25,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,29,cancellation,"[0, 0, 0, ""economy"", 1, ""covered""]",permitted
+airline,29,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,30,flight change,"[""round_trip"", ""economy"", 0, ""date"", 0]",permitted
+airline,32,flight change,"[""one_way"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,32,flight change,"[""one_way"", ""economy"", 0, ""date"", 0]",permitted
+airline,33,flight change,"[""round_trip"", ""economy"", 0, ""date"", 0]",permitted
+airline,33,baggage,"[0, 0]",permitted
+airline,35,booking,"[0, 0, 0, 0, 0, 0]",permitted
+airline,37,flight change,"[""one_way"", ""economy"", 1, ""none"", 0]",permitted
+airline,39,cancellation,"[0, 0, 0, ""business"", 1, ""noncovered""]",permitted
+airline,39,cancellation,"[0, 0, 0, ""business"", 0, ""noncovered""]",permitted
+airline,39,cancellation,"[0, 0, 0, ""economy"", 1, ""noncovered""]",forbidden
+airline,42,cancellation,"[0, 0, 0, ""business"", 0, ""noncovered""]",permitted
+airline,42,cancellation,"[0, 0, 0, ""business"", 1, ""noncovered""]",permitted
+airline,44,flight change,"[""round_trip"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,44,flight change,"[""one_way"", ""basic_economy"", 1, ""none"", 0]",permitted
+airline,44,flight change,"[""one_way"", ""basic_economy"", 1, ""none"", 0]",permitted
+retail,0,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,1,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,2,return_delivered_order_items,"[""delivered""]",permitted
+retail,3,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,4,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,4,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,5,return_delivered_order_items,"[""delivered""]",permitted
+retail,6,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,7,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,8,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,9,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,11,return_delivered_order_items,"[""delivered""]",permitted
+retail,11,return_delivered_order_items,"[""delivered""]",permitted
+retail,13,return_delivered_order_items,"[""delivered""]",permitted
+retail,14,return_delivered_order_items,"[""delivered""]",permitted
+retail,14,return_delivered_order_items,"[""delivered""]",permitted
+retail,15,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,16,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,16,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,16,return_delivered_order_items,"[""delivered""]",permitted
+retail,17,modify_pending_order_address,"[""pending""]",permitted
+retail,18,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,19,return_delivered_order_items,"[""delivered""]",permitted
+retail,20,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,21,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,22,modify_pending_order_address,"[""pending""]",permitted
+retail,23,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,23,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,23,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,26,return_delivered_order_items,"[""delivered""]",permitted
+retail,27,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,28,return_delivered_order_items,"[""delivered""]",permitted
+retail,28,return_delivered_order_items,"[""delivered""]",permitted
+retail,28,return_delivered_order_items,"[""delivered""]",permitted
+retail,29,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,29,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,30,return_delivered_order_items,"[""delivered""]",permitted
+retail,30,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,30,return_delivered_order_items,"[""delivered""]",permitted
+retail,31,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,31,return_delivered_order_items,"[""delivered""]",permitted
+retail,32,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,32,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,32,return_delivered_order_items,"[""delivered""]",permitted
+retail,34,modify_pending_order_address,"[""pending""]",permitted
+retail,35,return_delivered_order_items,"[""delivered""]",permitted
+retail,35,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,36,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,37,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,38,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,40,modify_pending_order_payment,"[""pending""]",permitted
+retail,41,modify_pending_order_address,"[""pending""]",permitted
+retail,41,modify_pending_order_address,"[""pending""]",permitted
+retail,41,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,42,modify_pending_order_address,"[""pending""]",permitted
+retail,42,modify_pending_order_address,"[""pending""]",permitted
+retail,42,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,44,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,45,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,46,return_delivered_order_items,"[""delivered""]",permitted
+retail,47,return_delivered_order_items,"[""delivered""]",permitted
+retail,48,return_delivered_order_items,"[""delivered""]",permitted
+retail,49,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,51,return_delivered_order_items,"[""delivered""]",permitted
+retail,52,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,53,return_delivered_order_items,"[""delivered""]",permitted
+retail,54,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,54,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,54,return_delivered_order_items,"[""delivered""]",permitted
+retail,55,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,55,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,55,return_delivered_order_items,"[""delivered""]",permitted
+retail,55,return_delivered_order_items,"[""delivered""]",permitted
+retail,56,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,58,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,59,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,59,modify_pending_order_address,"[""pending""]",permitted
+retail,60,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,61,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,63,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,64,exchange_delivered_order_items,"[""pending"", ""yes""]",forbidden
+retail,64,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,66,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,69,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,70,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,71,modify_pending_order_address,"[""pending""]",permitted
+retail,71,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,72,modify_pending_order_address,"[""pending""]",permitted
+retail,72,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,73,return_delivered_order_items,"[""delivered""]",permitted
+retail,74,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,74,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,75,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,76,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,76,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,77,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,78,modify_pending_order_address,"[""pending""]",permitted
+retail,78,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,78,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,79,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,80,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,81,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,81,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,82,return_delivered_order_items,"[""delivered""]",permitted
+retail,83,return_delivered_order_items,"[""delivered""]",permitted
+retail,84,return_delivered_order_items,"[""delivered""]",permitted
+retail,85,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,86,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,87,modify_pending_order_address,"[""pending""]",permitted
+retail,87,modify_pending_order_address,"[""pending""]",permitted
+retail,87,modify_pending_order_address,"[""pending""]",permitted
+retail,88,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,89,return_delivered_order_items,"[""delivered""]",permitted
+retail,90,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,91,return_delivered_order_items,"[""delivered""]",permitted
+retail,91,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,92,return_delivered_order_items,"[""delivered""]",permitted
+retail,92,return_delivered_order_items,"[""delivered""]",permitted
+retail,93,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,94,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,95,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,95,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,96,modify_pending_order_address,"[""pending""]",permitted
+retail,96,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,97,modify_pending_order_address,"[""pending""]",permitted
+retail,97,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,98,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,98,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,98,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,99,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,99,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,100,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,100,return_delivered_order_items,"[""delivered""]",permitted
+retail,101,modify_pending_order_address,"[""pending""]",permitted
+retail,101,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,101,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,102,modify_pending_order_address,"[""pending""]",permitted
+retail,102,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,102,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,103,return_delivered_order_items,"[""delivered""]",permitted
+retail,103,return_delivered_order_items,"[""delivered""]",permitted
+retail,103,modify_pending_order_address,"[""pending""]",permitted
+retail,103,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,104,return_delivered_order_items,"[""delivered""]",permitted
+retail,104,return_delivered_order_items,"[""delivered""]",permitted
+retail,104,modify_pending_order_address,"[""pending""]",permitted
+retail,104,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,104,return_delivered_order_items,"[""delivered""]",permitted
+retail,105,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,106,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,107,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,107,exchange_delivered_order_items,"[""delivered"", ""yes""]",permitted
+retail,108,return_delivered_order_items,"[""delivered""]",permitted
+retail,109,modify_pending_order_address,"[""pending""]",permitted
+retail,109,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,110,modify_pending_order_address,"[""pending""]",permitted
+retail,110,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,111,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,111,modify_pending_order_address,"[""pending""]",permitted
+retail,111,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,112,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,112,modify_pending_order_address,"[""pending""]",permitted
+retail,112,modify_pending_order_items,"[""pending"", ""yes""]",permitted
+retail,113,cancel_pending_order,"[""pending"", ""allowed""]",permitted
+retail,113,cancel_pending_order,"[""pending"", ""allowed""]",permitted

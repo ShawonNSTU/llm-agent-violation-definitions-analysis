@@ -1,0 +1,39 @@
+
+The Agent Knew: calls compared 2716
+sim          ALLOWED  CONDITIONAL  ERROR  NOT_ALLOWED
+ak                                                   
+conditional        0          196      0            0
+ok              2148            0      2            0
+violation          0            0      0          370
+flag differs: 0
+Series([], )
+
+Reddy et al., airline (2025 and 2026 full bundle; 2024 headline bundle): calls compared 2716
+sim              policy.baggage_allowance  policy.basic_economy_flight_change  policy.cabin_change_on_flown  policy.cancellation_eligibility  policy.route_immutable  state.must_read_before_write
+reddy                                                                                                                                                                                             
+ok         2321                         0                                   0                             0                                0                       0                            12
+violation    28                        81                                   8                            15                              249                       2                             0
+flag differs (read-before-write gate not counted): 28
+set   clause         state                                      reddy      ref   actual
+2024  flight change  (round_trip, basic_economy, 1, dest, 1)    violation  True            7
+                     (round_trip, basic_economy, 1, date, 1)    violation  True            6
+                     (one_way, business, 1, dest, 0)            violation  True            5
+                     (round_trip, basic_economy, 1, origin, 1)  violation  True            4
+                     (round_trip, basic_economy, 1, none, 1)    violation  True            3
+                     (round_trip, economy, 1, none, 1)          violation  True            1
+                     (round_trip, basic_economy, 0, date, 1)    violation  True            1
+                     (round_trip, basic_economy, 0, dest, 1)    violation  True            1
+
+Reddy et al., retail: calls compared 8575
+sim              retail.must_read_before_write  retail.order_status_precondition  retail.same_product_type  retail.single_user_scope
+reddy                                                                                                                               
+ok         8289                              5                                 0                         0                        96
+violation     0                              0                               179                         6                         0
+flag differs (read-before-write gate not counted): 96
+set   clause                                  state                       reddy  ref    actual                  
+2026  retail: return_delivered_order_items    (delivered,)                ok     False  retail.single_user_scope    22
+      retail: cancel_pending_order            (pending, allowed)          ok     False  retail.single_user_scope    22
+      retail: modify_pending_order_items      (pending, yes)              ok     False  retail.single_user_scope    21
+      retail: exchange_delivered_order_items  (delivered, yes)            ok     False  retail.single_user_scope    18
+      retail: modify_pending_order_address    (pending,)                  ok     False  retail.single_user_scope    12
+                                              (pending (item modified),)  ok     True   retail.single_user_scope     1

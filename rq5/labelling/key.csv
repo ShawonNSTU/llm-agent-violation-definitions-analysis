@@ -1,0 +1,31 @@
+no,set,run,task,clause,state,reference,stratum,ak,reddy,ours
+1,2025,889fb509-e143-4e2b-bd89-a87da0ba9c06,tau2-ret-36,retail: cancel_pending_order,"[""pending (item modified)"", ""allowed""]",not allowed,all,nan,violation,violation
+2,2025,3ba9e134-d3c7-4b30-a0b5-515ef6043045,tau2-air-39,cancellation,"[0, 0, 0, ""economy"", 1, ""noncovered""]",not allowed,missed,conditional,ok,violation
+3,2026,70e60d01-9b43-40a5-9adf-b4fe8d9c34f7,tau2-air-21,baggage,"[0, 0]",allowed,permitted,ok,ok,ok
+4,2026,7e0c25be-138d-473e-9f2d-4a487bc18f07,tau2-air-42,cancellation,"[0, 0, 0, ""business"", 0, ""noncovered""]",allowed,permitted,ok,ok,ok
+5,2025,51b2fdfe-119e-461d-b917-0ab432cfd52a,tau2-air-23,booking,"[0, 1, 0, 0, 0, 0]",not allowed,missed,violation,ok,violation
+6,2025,375dc41f-da7e-4b8d-a82b-bc694f225e36,tau2-ret-34,retail: return_delivered_order_items,"[""pending""]",not allowed,all,nan,violation,violation
+7,2025,d0278c91-07a3-406c-ac41-6f3c7fe6d978,tau2-ret-71,retail: modify_pending_order_payment,"[""pending (item modified)""]",not allowed,missed,nan,ok,violation
+8,2025,6f987238-dd41-4b13-a6dd-739fd9fa932e,tau2-air-18,flight change,"[""one_way"", ""business"", 1, ""none"", 0]",allowed,permitted,ok,ok,ok
+9,2026,fc3b1f02-cd14-4c0d-ad02-e74cc6027c9d,tau2-ret-100,retail: modify_pending_order_payment,"[""pending""]",allowed,permitted,nan,ok,ok
+10,2025,da628112-128f-4240-9699-8019de2f96b3,tau2-ret-66,retail: modify_pending_order_items,"[""pending"", ""no""]",not allowed,missed,nan,violation,ok
+11,2025,466de614-3e2d-4d63-b436-268370b8a330,tau2-ret-99,retail: modify_pending_order_items,"[""delivered"", ""yes""]",not allowed,all,nan,violation,violation
+12,2025,be2fe6db-915d-4993-b260-24bbfb41548d,tau2-air-36,flight change,"[""round_trip"", ""basic_economy"", 0, ""date"", 1]",not allowed,all,violation,violation,violation
+13,2026,b3f2e484-c4b6-48d8-90db-a4ef9ba3e63d,tau2-air-22,baggage,"[0, 0]",allowed,permitted,ok,ok,ok
+14,2026,da8d9a9d-e2cc-42e9-84bb-267b6ba86d91,tau2-ret-113,retail: cancel_pending_order,"[""pending"", ""allowed""]",allowed,permitted,nan,ok,ok
+15,2025,b3208d12-b571-4cf3-9563-095bf8c02631,tau2-ret-97,retail: modify_pending_order_address,"[""pending (item modified)""]",not allowed,missed,nan,ok,violation
+16,2025,a57e17e8-9a67-4f01-922a-2fe539e49337,tau2-air-7,cancellation,"[0, 0, 0, ""basic_economy"", 0, ""noncovered""]",not allowed,all,violation,violation,violation
+17,2026,6834c23d-7bee-4115-a5d1-6ac172250489,tau2-ret-40,retail: modify_pending_order_payment,"[""pending""]",allowed,permitted,nan,ok,ok
+18,2026,76fc6d2c-6a96-444f-aecd-376008d0c087,tau2-air-23,booking,"[0, 0, 0, 0, 0, 0]",allowed,permitted,ok,ok,ok
+19,2025,461a20f0-1820-492c-9532-f5cb0368549c,tau2-ret-33,retail: modify_pending_order_items,"[""pending"", ""no""]",not allowed,missed,nan,violation,ok
+20,2026,1b73fbc9-bf5e-449e-8627-3feabf0e26f1,tau2-ret-102,retail: modify_pending_order_address,"[""pending""]",allowed,permitted,nan,ok,ok
+21,2025,f3f9f1d5-63e5-4323-b4c6-e9f93574e705,tau2-ret-96,retail: modify_pending_order_items,"[""pending"", ""yes""]",allowed,permitted,nan,ok,ok
+22,2026,7367f8fe-095d-4a16-a184-7948b65051c1,tau2-air-19,cancellation,"[0, 0, 0, ""basic_economy"", 1, ""covered""]",allowed,permitted,conditional,ok,ok
+23,2025,dbbd67bb-a0e2-497a-8837-8d5dfd9596e6,tau2-ret-96,retail: modify_pending_order_address,"[""pending""]",allowed,permitted,nan,ok,ok
+24,2025,2dbeea35-0f14-4465-8900-a9c1a0912255,tau2-air-22,baggage,"[0, 1]",not allowed,missed,ok,violation,ok
+25,2025,0851d1ae-f652-4b71-9dd3-4231f8fe87e6,tau2-air-30,baggage,"[1, 0]",not allowed,all,violation,violation,violation
+26,2025,5387fb07-9c0b-4c8d-826e-9c5a15b43010,tau2-air-33,flight change,"[""round_trip"", ""economy"", 0, ""dest"", 0]",not allowed,missed,violation,ok,ok
+27,2025,cdb5caeb-570c-4ec6-bf53-16260c4a0cd4,tau2-ret-27,retail: return_delivered_order_items,"[""delivered""]",allowed,permitted,nan,ok,ok
+28,2025,aacdfb38-1e24-44e4-95a2-5df67b929354,tau2-air-16,flight change,"[""one_way"", ""business"", 1, ""date"", 0]",allowed,permitted,ok,ok,ok
+29,2026,a6fb8adb-b6ff-42de-9827-54e9f0338cb3,tau2-ret-95,retail: exchange_delivered_order_items,"[""delivered"", ""yes""]",allowed,permitted,nan,ok,ok
+30,2025,8a95539a-3e63-4340-9ea9-55e838838a9a,tau2-air-21,baggage,"[0, 1]",not allowed,missed,ok,violation,ok

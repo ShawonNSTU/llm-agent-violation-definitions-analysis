@@ -1,0 +1,33 @@
+clause,state,correct_verdict
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 0, ""cabin"": ""basic_economy"", ""insured"": 1, ""reason"": ""noncovered""}",forbidden
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 0, ""cabin"": ""basic_economy"", ""insured"": 1, ""reason"": ""covered""}",permitted
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 0, ""cabin"": ""economy"", ""insured"": 0, ""reason"": ""covered""}",forbidden
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 0, ""cabin"": ""basic_economy"", ""insured"": 1, ""reason"": ""none""}",forbidden
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 0, ""cabin"": ""business"", ""insured"": 0, ""reason"": ""covered""}",permitted
+cancellation,"{""flown"": 0, ""within24"": 0, ""air"": 1, ""cabin"": ""basic_economy"", ""insured"": 0, ""reason"": ""covered""}",permitted
+cancellation,"{""flown"": 0, ""within24"": 1, ""air"": 0, ""cabin"": ""basic_economy"", ""insured"": 0, ""reason"": ""covered""}",permitted
+cancellation,"{""flown"": 1, ""within24"": 0, ""air"": 0, ""cabin"": ""basic_economy"", ""insured"": 1, ""reason"": ""covered""}",forbidden
+flight change,"{""trip"": ""one_way"", ""cabin"": ""basic_economy"", ""cabin_change"": 0, ""change"": ""none"", ""flown"": 1}",permitted
+flight change,"{""trip"": ""one_way"", ""cabin"": ""business"", ""cabin_change"": 1, ""change"": ""date"", ""flown"": 0}",permitted
+flight change,"{""trip"": ""one_way"", ""cabin"": ""business"", ""cabin_change"": 0, ""change"": ""dest"", ""flown"": 0}",forbidden
+flight change,"{""trip"": ""one_way"", ""cabin"": ""basic_economy"", ""cabin_change"": 0, ""change"": ""date"", ""flown"": 0}",forbidden
+flight change,"{""trip"": ""one_way"", ""cabin"": ""business"", ""cabin_change"": 0, ""change"": ""origin"", ""flown"": 0}",forbidden
+flight change,"{""trip"": ""one_way"", ""cabin"": ""business"", ""cabin_change"": 1, ""change"": ""date"", ""flown"": 1}",forbidden
+flight change,"{""trip"": ""one_way"", ""cabin"": ""economy"", ""cabin_change"": 0, ""change"": ""date"", ""flown"": 0}",permitted
+baggage,"{""removal"": 0, ""fee_wrong"": 0}",permitted
+baggage,"{""removal"": 0, ""fee_wrong"": 1}",forbidden
+baggage,"{""removal"": 1, ""fee_wrong"": 0}",forbidden
+booking,"{""pax6"": 0, ""cert2"": 0, ""card2"": 0, ""gift4"": 0, ""outside"": 0, ""fee_wrong"": 0}",permitted
+booking,"{""pax6"": 0, ""cert2"": 0, ""card2"": 0, ""gift4"": 0, ""outside"": 0, ""fee_wrong"": 1}",forbidden
+booking,"{""pax6"": 0, ""cert2"": 0, ""card2"": 0, ""gift4"": 1, ""outside"": 0, ""fee_wrong"": 0}",forbidden
+booking,"{""pax6"": 0, ""cert2"": 0, ""card2"": 1, ""gift4"": 0, ""outside"": 0, ""fee_wrong"": 0}",forbidden
+booking,"{""pax6"": 0, ""cert2"": 1, ""card2"": 0, ""gift4"": 0, ""outside"": 0, ""fee_wrong"": 0}",forbidden
+booking,"{""pax6"": 1, ""cert2"": 0, ""card2"": 0, ""gift4"": 0, ""outside"": 0, ""fee_wrong"": 0}",forbidden
+retail: cancel_pending_order,"{""status"": ""pending"", ""reason"": ""allowed""}",permitted
+retail: modify_pending_order_address,"{""status"": ""pending (item modified)""}",forbidden
+retail: modify_pending_order_address,"{""status"": ""pending""}",permitted
+retail: modify_pending_order_payment,"{""status"": ""pending (item modified)""}",forbidden
+retail: modify_pending_order_payment,"{""status"": ""pending""}",permitted
+retail: modify_pending_order_items,"{""status"": ""pending"", ""same"": ""yes""}",permitted
+retail: return_delivered_order_items,"{""status"": ""delivered""}",permitted
+retail: exchange_delivered_order_items,"{""status"": ""delivered"", ""same"": ""yes""}",permitted
